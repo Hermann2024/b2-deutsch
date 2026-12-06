@@ -222,7 +222,7 @@ export async function llmCorrect(payload) {
   const model =
     process.env.CORRECT_MODEL ||
     (process.env.GROQ_API_KEY && !process.env.OPENAI_API_KEY
-      ? "llama-3.3-70b-versatile"
+      ? "llama-3.1-8b-instant"
       : "gpt-4o-mini");
 
   const { module, text, context = {} } = payload;

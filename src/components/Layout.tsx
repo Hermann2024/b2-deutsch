@@ -1,40 +1,43 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { useEffect, useId, useState } from "react";
+import { NavLink, Outlet, useLocation } from "react-router-dom";
 import {
   BookOpen,
   ClipboardCheck,
   Headphones,
   Home,
+  Menu,
   MessageCircle,
   PenLine,
   Sparkles,
   Trophy,
+  X,
 } from "lucide-react";
 
 const NAV = [
-  { to: "/", label: "Accueil", short: "Home", icon: Home, end: true },
-  { to: "/vocab", label: "Vocab", short: "Vocab", icon: Sparkles },
-  { to: "/grammaire", label: "Grammaire", short: "Gram", icon: BookOpen },
-  { to: "/lesen", label: "Lesen", short: "Lesen", icon: BookOpen },
-  { to: "/horen", label: "Hören", short: "Hören", icon: Headphones },
-  { to: "/schreiben", label: "Schreiben", short: "Write", icon: PenLine },
-  { to: "/sprechen", label: "Sprechen", short: "Oral", icon: MessageCircle },
-  { to: "/examen", label: "Examen", short: "Exam", icon: ClipboardCheck },
-  { to: "/progres", label: "Progrès", short: "XP", icon: Trophy },
+  { to: "/", label: "Accueil", icon: Home, end: true },
+  { to: "/vocab", label: "Vocabulaire", icon: Sparkles },
+  { to: "/grammaire", label: "Grammaire", icon: BookOpen },
+  { to: "/lesen", label: "Lesen", icon: BookOpen },
+  { to: "/horen", label: "Hören", icon: Headphones },
+  { to: "/schreiben", label: "Schreiben", icon: PenLine },
+  { to: "/sprechen", label: "Sprechen", icon: MessageCircle },
+  { to: "/examen", label: "Examen blanc", icon: ClipboardCheck },
+  { to: "/progres", label: "Progrès", icon: Trophy },
 ];
 
-function NavItems({ compact = false }: { compact?: boolean }) {
+function NavItems({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <>
-      {NAV.map(({ to, label, short, icon: Icon, end }) => (
+      {NAV.map(({ to, label, icon: Icon, end }) => (
         <NavLink
           key={to}
           to={to}
           end={end}
           className={({ isActive }) => `nav-item ${isActive ? "active" : ""}`}
+          onClick={onNavigate}
         >
-          <Icon size={compact ? 18 : 20} strokeWidth={2.2} />
+          <Icon size={20} strokeWidth={2.2} />
           <span className="nav-label-full">{label}</span>
-          <span className="nav-label-short">{short}</span>
         </NavLink>
       ))}
     </>
@@ -42,8 +45,29 @@ function NavItems({ compact = false }: { compact?: boolean }) {
 }
 
 export function Layout() {
+  const [open, setOpen] = useState(false);
+  const location = useLocation();
+  const panelId = useId();
+
+  useEffect(() => {
+    setOpen(false);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
   return (
-    <div className="app-shell">
+    <div className={`app-shell ${open ? "menu-open" : ""}`}>
       <aside className="side-nav" aria-label="Navigation principale">
         <div className="brand side-brand">
           <span className="brand-mark">B2</span>
@@ -66,6 +90,16 @@ export function Layout() {
               <p className="brand-sub">Goethe · telc</p>
             </div>
           </div>
+          <button
+            type="button"
+            className="menu-toggle"
+            aria-expanded={open}
+            aria-controls={panelId}
+            aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
+            onClick={() => setOpen((v) => !v)}
+          >
+            {open ? <X size={22} strokeWidth={2.4} /> : <Menu size={22} strokeWidth={2.4} />}
+          </button>
         </header>
 
         <main className="main">
@@ -73,8 +107,32 @@ export function Layout() {
         </main>
       </div>
 
-      <nav className="bottom-nav" aria-label="Navigation">
-        <NavItems compact />
+      <div
+        className={`menu-backdrop ${open ? "show" : ""}`}
+        onClick={() => setOpen(false)}
+        aria-hidden={!open}
+      />
+
+      <nav
+        id={panelId}
+        className={`mobile-drawer ${open ? "open" : ""}`}
+        aria-label="Menu"
+        aria-hidden={!open}
+      >
+        <div className="mobile-drawer-head">
+          <p className="eyebrow">Navigation</p>
+          <button
+            type="button"
+            className="menu-toggle"
+            aria-label="Fermer"
+            onClick={() => setOpen(false)}
+          >
+            <X size={22} strokeWidth={2.4} />
+          </button>
+        </div>
+        <div className="mobile-drawer-list">
+          <NavItems onNavigate={() => setOpen(false)} />
+        </div>
       </nav>
     </div>
   );

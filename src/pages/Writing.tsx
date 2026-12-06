@@ -7,29 +7,10 @@ import { shuffle } from "../lib/shuffle";
 
 type Filter = "all" | "todo" | "done" | "review" | "random";
 
-const DRAFT_MAX_WORDS = 1000;
+const DRAFT_CAPACITY = 1000;
 
 function countWords(text: string) {
   return text.trim().split(/\s+/).filter(Boolean).length;
-}
-
-/** Keep at most `max` words; trailing space after a full word is preserved. */
-function clampToWords(text: string, max: number) {
-  if (countWords(text) <= max) return text;
-  const parts = text.trimStart().split(/(\s+)/);
-  let words = 0;
-  let out = "";
-  for (const part of parts) {
-    if (/^\s+$/.test(part)) {
-      if (words > 0) out += part;
-      continue;
-    }
-    if (!part) continue;
-    if (words >= max) break;
-    out += part;
-    words += 1;
-  }
-  return out;
 }
 
 export function WritingPage() {
@@ -56,7 +37,6 @@ export function WritingPage() {
   const prompt = WRITING.find((w) => w.id === id) || WRITING[0];
   const done = doneIds.includes(id);
   const words = countWords(draft);
-  const atLimit = words >= DRAFT_MAX_WORDS;
 
   useEffect(() => {
     if (!pool.find((x) => x.id === id) && pool[0]) setId(pool[0].id);
@@ -138,12 +118,11 @@ export function WritingPage() {
             Brouillon
           </label>
           <p
-            className={`draft-count ${atLimit ? "at-limit" : words >= 150 ? "ok" : ""}`}
+            className={`draft-count ${words >= 150 ? "ok" : ""}`}
             aria-live="polite"
           >
-            {words} / {DRAFT_MAX_WORDS} mots
-            {words >= 150 && words < DRAFT_MAX_WORDS ? " · longueur B2 OK" : ""}
-            {atLimit ? " · limite atteinte" : words < 150 ? " · vise ~150–180" : ""}
+            {words} / {DRAFT_CAPACITY} mots
+            {words >= 150 ? " · longueur B2 OK" : " · vise ~150–180"}
           </p>
         </div>
         <textarea
@@ -151,9 +130,8 @@ export function WritingPage() {
           className="draft draft-xl"
           rows={18}
           value={draft}
-          onChange={(e) => setDraft(clampToWords(e.target.value, DRAFT_MAX_WORDS))}
-          placeholder="Schreib hier deinen Text… (bis 1000 Wörter)"
-          maxLength={12000}
+          onChange={(e) => setDraft(e.target.value)}
+          placeholder="Schreib hier deinen Text…"
         />
 
         <div className="rate-row">

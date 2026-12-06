@@ -835,11 +835,6 @@ svg {
   color: var(--mint);
 }
 
-.draft-count.at-limit {
-  color: #b45309;
-  font-weight: 650;
-}
-
 .draft,
 .item-select {
   width: 100%;

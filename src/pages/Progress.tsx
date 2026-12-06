@@ -114,13 +114,24 @@ export function ProgressPage() {
 
       {p.examScores?.length > 0 && (
         <section className="quiz-card">
-          <h3>Examens blancs</h3>
+          <h3>Ergebnisbogen (simulations)</h3>
           <ul className="checklist">
             {p.examScores.slice(0, 5).map((e) => (
               <li key={e.at}>
-                {new Date(e.at).toLocaleDateString("fr-FR")} — {e.score}/{e.max}{" "}
-                ({Math.round((e.score / Math.max(e.max, 1)) * 100)}%) · ~{e.minutes}{" "}
-                min
+                {new Date(e.at).toLocaleDateString("fr-FR")} —{" "}
+                <strong>
+                  {e.bestanden ? "Bestanden" : "Nicht bestanden"}
+                </strong>
+                {" · "}
+                {e.schriftlich != null
+                  ? `Schriftlich ${e.schriftlich}/225`
+                  : `${e.score}/${e.max}`}
+                {e.muendlich != null ? ` · Mündlich ${e.muendlich}/75` : ""}
+                {e.breakdown
+                  ? ` (L ${e.breakdown.lesen} · B ${e.breakdown.bausteine} · H ${e.breakdown.horen} · S ${e.breakdown.schreiben})`
+                  : ""}
+                {" · ~"}
+                {e.minutes} min
               </li>
             ))}
           </ul>

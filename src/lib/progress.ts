@@ -28,7 +28,24 @@ export type ProgressState = {
   xp: number;
   dailyXp: Record<string, number>;
   agentHistory: AgentHistoryItem[];
-  examScores: { at: number; score: number; max: number; minutes: number }[];
+  examScores: {
+    at: number;
+    score: number;
+    max: number;
+    minutes: number;
+    bestanden?: boolean;
+    schriftlich?: number;
+    muendlich?: number;
+    breakdown?: {
+      lesen: number;
+      bausteine: number;
+      horen: number;
+      schreiben: number;
+      erfahren: number;
+      diskussion: number;
+      planen: number;
+    };
+  }[];
 };
 
 const empty = (): ProgressState => ({
@@ -215,15 +232,32 @@ export function pushAgentHistory(
 
 export function pushExamScore(
   state: ProgressState,
-  score: number,
-  max: number,
-  minutes: number
+  entry: {
+    score: number;
+    max: number;
+    minutes: number;
+    bestanden?: boolean;
+    schriftlich?: number;
+    muendlich?: number;
+    breakdown?: {
+      lesen: number;
+      bausteine: number;
+      horen: number;
+      schreiben: number;
+      erfahren: number;
+      diskussion: number;
+      planen: number;
+    };
+  }
 ): ProgressState {
-  const examScores = [
-    { at: Date.now(), score, max, minutes },
-    ...(state.examScores || []),
-  ].slice(0, 20);
-  return addXp({ ...state, examScores }, Math.round((score / Math.max(max, 1)) * 25));
+  const examScores = [{ at: Date.now(), ...entry }, ...(state.examScores || [])].slice(
+    0,
+    20
+  );
+  const xp = entry.bestanden
+    ? 50
+    : Math.round((entry.score / Math.max(entry.max, 1)) * 30);
+  return addXp({ ...state, examScores }, xp);
 }
 
 export function reviewQueueCount(state: ProgressState): number {

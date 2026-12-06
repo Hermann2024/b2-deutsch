@@ -335,4 +335,166 @@ Digitales Lernen ergänzt Treffen: gemeinsame Dokumente, kurze Calls, Karteikart
       { id: "r20q4", question: "Welche Mischung gilt als wirksam?", questionFr: "Quel mix est efficace ?", options: ["Allein üben und gemeinsam anwenden", "Nur in der Gruppe ohne Solo", "Nur digital ohne Treffen", "Nur einmal im Jahr lernen"], correct: 0 },
     ],
   },
+
+  {
+    id: "r21",
+    title: "Vier-Tage-Woche",
+    level: "B2",
+    text: `Immer mehr Unternehmen testen die Vier-Tage-Woche bei gleichem Gehalt. Befürworter argumentieren mit höherer Motivation, weniger Krankheitstagen und besserer Vereinbarkeit von Beruf und Familie. Erste Studien zeigen, dass die Produktivität oft nicht sinkt — vorausgesetzt, Meetings werden effizienter und Prioritäten klarer gesetzt.
+
+Kritiker warnen vor Mehrbelastung an den verbleibenden Tagen und vor Branchen, in denen Schichtsysteme schwer anpassbar sind: Pflege, Verkehr, Einzelhandel. Auch kleinere Betriebe fürchten organisatorischen Aufwand.
+
+Experten raten zu Pilotprojekten mit klaren Zielen und ehrlicher Auswertung. Eine pauschale Pflichtlösung sei unrealistisch. Entscheidend bleibe, ob Mitarbeitende und Kunden die neue Struktur langfristig mittragen.`,
+    questions: [
+      { id: "r21q1", question: "Was versprechen Befürworter?", questionFr: "Que promettent les partisans ?", options: ["Mehr Motivation und bessere Vereinbarkeit", "Niedrigere Gehälter", "Längere Meetings", "Weniger Freizeit"], correct: 0 },
+      { id: "r21q2", question: "Wann bleibt die Produktivität oft stabil?", questionFr: "Quand la productivité reste stable ?", options: ["Wenn Meetings effizienter und Prioritäten klarer sind", "Wenn niemand arbeitet", "Wenn man Überstunden verdoppelt", "Wenn man Kunden ignoriert"], correct: 0 },
+      { id: "r21q3", question: "Welche Branchen gelten als schwierig?", questionFr: "Quels secteurs sont difficiles ?", options: ["Pflege, Verkehr, Einzelhandel", "Nur IT-Start-ups", "Nur Schulen ohne Personal", "Nur Museen"], correct: 0 },
+      { id: "r21q4", question: "Was empfehlen Experten?", questionFr: "Que recommandent les experts ?", options: ["Pilotprojekte mit Auswertung statt Pauschalpflicht", "Sofortige Pflicht für alle", "Keine Tests", "Gehälter halbieren"], correct: 0 },
+    ],
+  },
+  {
+    id: "r22",
+    title: "Wohnungsnot in Großstädten",
+    level: "B2",
+    text: `In vielen deutschen Großstädten fehlen bezahlbare Wohnungen. Steigende Mieten treffen Studierende, Familien und Menschen mit mittlerem Einkommen besonders hart. Spekulation, langsame Genehmigungen und fehlender Neubau verschärfen die Lage.
+
+Politik diskutiert Mietpreisbremsen, sozialen Wohnungsbau und die Umwandlung von Büroflächen. Jede Maßnahme hat Grenzen: Zu strenge Regeln können Investitionen hemmen, zu wenig Regulierung treibt Preise weiter.
+
+Mietervereine fordern mehr Transparenz bei Nebenkosten und stärkeren Schutz vor Eigenbedarfskündigungen. Langfristig brauche es mehr Wohnraum und bessere Anbindung des Umlands per ÖPNV, damit Alternativen zum Stadtzentrum attraktiv werden.`,
+    questions: [
+      { id: "r22q1", question: "Wen treffen hohe Mieten besonders?", questionFr: "Qui est particulièrement touché ?", options: ["Studierende, Familien, mittlere Einkommen", "Nur Millionäre", "Nur Touristen", "Niemanden"], correct: 0 },
+      { id: "r22q2", question: "Was verschärft die Lage?", questionFr: "Qu’est-ce qui aggrave la situation ?", options: ["Spekulation, langsame Genehmigungen, wenig Neubau", "Zu viele Wohnungen", "Zu niedrige Mieten", "Zu schneller ÖPNV"], correct: 0 },
+      { id: "r22q3", question: "Welches Risiko haben zu strenge Regeln?", questionFr: "Quel risque ont des règles trop strictes ?", options: ["Sie können Investitionen hemmen", "Sie senken immer die Preise garantiert", "Sie schaffen sofort Wohnraum", "Sie lösen alles"], correct: 0 },
+      { id: "r22q4", question: "Was gilt langfristig als nötig?", questionFr: "Qu’est-ce qui est nécessaire à long terme ?", options: ["Mehr Wohnraum und bessere ÖPNV-Anbindung", "Nur Spekulation fördern", "ÖPNV abschaffen", "Nur Büros bauen"], correct: 0 },
+    ],
+  },
+  {
+    id: "r23",
+    title: "Handyfreie Schulen?",
+    level: "B2",
+    text: `Einige Schulen verbieten Handys während des Unterrichts oder sogar den ganzen Schultag. Befürworter berichten von mehr Konzentration, weniger Cybermobbing und intensiveren Pausen ohne Bildschirm. Lehrkräfte fühlen sich entlastet, weil weniger Konflikte um Geräte entstehen.
+
+Gegner argumentieren, digitale Kompetenz sei Teil der Bildung. Ein Totalverbot verpasse die Chance, Medienkompetenz praktisch zu üben. Außerdem nutzen viele Schüler Apps für Fahrpläne, Notizen oder Übersetzungen.
+
+Kompromisse sind verbreitet: Handys in der Tasche, Nutzung nur mit Erlaubnis oder in klaren Zeitfenstern. Entscheidend sei die konsequente und faire Umsetzung — und Gespräche mit Eltern, damit Regeln zu Hause nicht komplett widersprochen werden.`,
+    questions: [
+      { id: "r23q1", question: "Welche Vorteile nennen Befürworter?", questionFr: "Quels avantages citent les partisans ?", options: ["Mehr Konzentration und weniger Cybermobbing", "Mehr Ablenkung", "Mehr Werbung", "Weniger Lernen"], correct: 0 },
+      { id: "r23q2", question: "Was kritisieren Gegner?", questionFr: "Que critiquent les opposants ?", options: ["Fehlende Übung von Medienkompetenz", "Zu viel Sport", "Zu wenig Handys im Laden", "Zu hohe Noten"], correct: 0 },
+      { id: "r23q3", question: "Welcher Kompromiss ist verbreitet?", questionFr: "Quel compromis est répandu ?", options: ["Nutzung nur mit Erlaubnis oder in Zeitfenstern", "Handy 24 Stunden Pflicht", "Kein Unterricht mehr", "Nur Lehrer ohne Regeln"], correct: 0 },
+      { id: "r23q4", question: "Was ist laut Text entscheidend?", questionFr: "Qu’est-ce qui est décisif ?", options: ["Konsequente Umsetzung und Austausch mit Eltern", "Nur Verbote ohne Erklärung", "Nur Apps ohne Schule", "Keine Gespräche"], correct: 0 },
+    ],
+  },
+  {
+    id: "r24",
+    title: "Ehrenamt und Gesellschaft",
+    level: "B2",
+    text: `Ohne Ehrenamt würden viele Angebote fehlen: Sportvereine, Nachbarschaftshilfe, Feuerwehr, Kulturfeste. Freiwillige bringen Zeit, Wissen und soziale Netze ein. Für junge Menschen kann Engagement auch den Lebenslauf stärken und neue Freundschaften schaffen.
+
+Dennoch sinkt in manchen Bereichen die Zahl der Aktiven. Berufliche Belastung, Umzüge und digitale Freizeit konkurrieren mit festen Terminen. Vereine experimentieren deshalb mit flexiblen Einsätzen und kürzeren Projekten statt jahrelanger Verpflichtung.
+
+Politik kann unterstützen: Anerkennung, Versicherungsschutz, Freistellung für bestimmte Einsätze. Am wichtigsten bleibt aber, dass Engagement Spaß macht und Wirkung zeigt — sonst bleibt die Motivation aus.`,
+    questions: [
+      { id: "r24q1", question: "Was würde ohne Ehrenamt fehlen?", questionFr: "Que manquerait sans bénévolat ?", options: ["Viele Angebote wie Vereine und Hilfe", "Nur Unternehmen", "Nur Schulen ohne Lehrer", "Nichts"], correct: 0 },
+      { id: "r24q2", question: "Warum sinkt die Zahl der Aktiven?", questionFr: "Pourquoi le nombre d’actifs baisse-t-il ?", options: ["Belastung, Umzüge, digitale Freizeit", "Zu viel Freizeit überall", "Zu hohe Gehälter im Ehrenamt", "Zu wenig Digitalisierung"], correct: 0 },
+      { id: "r24q3", question: "Wie reagieren Vereine?", questionFr: "Comment réagissent les associations ?", options: ["Mit flexiblen und kürzeren Projekten", "Mit längeren Pflichtjahren", "Mit Verboten", "Mit weniger Kommunikation"], correct: 0 },
+      { id: "r24q4", question: "Was hält Motivation aufrecht?", questionFr: "Qu’est-ce qui maintient la motivation ?", options: ["Spaß und sichtbare Wirkung", "Nur Druck", "Nur Geld", "Keine Anerkennung"], correct: 0 },
+    ],
+  },
+  {
+    id: "r25",
+    title: "KI in Bewerbungen",
+    level: "B2",
+    text: `Bewerber nutzen zunehmend KI, um Anschreiben zu formulieren und Lebensläufe zu optimieren. Das spart Zeit und verbessert manchmal die Sprache. Gleichzeitig erkennen Personaler Muster: generische Texte ohne konkrete Beispiele wirken unglaubwürdig.
+
+Unternehmen setzen selbst KI ein, um Unterlagen vorzusortieren. Das wirft Fragen der Fairness auf: Wer kennt die Kriterien? Können Bewerber mit ungewöhnlichen Profilen benachteiligt werden?
+
+Experten empfehlen Transparenz und menschliche Endentscheidung. Für Kandidaten gilt: KI als Werkzeug nutzen, aber eigene Erfahrungen klar machen. Ein Gespräch kann sowieso nicht von einer Maschine ersetzt werden.`,
+    questions: [
+      { id: "r25q1", question: "Welchen Vorteil hat KI für Bewerber?", questionFr: "Quel avantage pour les candidats ?", options: ["Zeitersparnis und bessere Sprache", "Garantierte Einstellung", "Keine Vorbereitung nötig", "Kein Gespräch mehr"], correct: 0 },
+      { id: "r25q2", question: "Wann wirken Texte unglaubwürdig?", questionFr: "Quand les textes paraissent peu crédibles ?", options: ["Wenn sie generisch ohne Beispiele sind", "Wenn sie zu konkret sind", "Wenn man anruft", "Wenn man lächelt"], correct: 0 },
+      { id: "r25q3", question: "Welches Fairness-Problem entsteht?", questionFr: "Quel problème d’équité ?", options: ["Undurchsichtige Vorsortierung ungewöhnlicher Profile", "Zu viele Gespräche", "Zu hohe Gehälter", "Zu wenig KI"], correct: 0 },
+      { id: "r25q4", question: "Was raten Experten Kandidaten?", questionFr: "Que conseillent les experts ?", options: ["KI nutzen, aber eigene Erfahrungen zeigen", "Nur KI ohne Inhalt", "Nie bewerben", "Gespräche vermeiden"], correct: 0 },
+    ],
+  },
+  {
+    id: "r26",
+    title: "Öffentlicher Nahverkehr",
+    level: "B2",
+    text: `Ein zuverlässiger ÖPNV gilt als Schlüssel für klimafreundliche Mobilität. Pünktlichkeit, Taktfrequenz und Sicherheit entscheiden darüber, ob Menschen das Auto stehen lassen. In ländlichen Regionen fehlen oft Abend- und Wochenendverbindungen.
+
+Ticketpreise und Tarifzonen sind für Neuankömmlinge kompliziert. Digitale Apps helfen, schaffen aber Hürden für ältere Menschen ohne Smartphone. Einheitliche Tarife und Sozialtickets werden deshalb diskutiert.
+
+Investitionen in Bus und Bahn brauchen Zeit. Kurzfristig können On-Demand-Shuttles Lücken füllen. Langfristig zählt ein Netz, das Arbeit, Schule und Freizeit verlässlich verbindet — sonst bleibt das Auto die bequemere Wahl.`,
+    questions: [
+      { id: "r26q1", question: "Was entscheidet über den Umstieg vom Auto?", questionFr: "Qu’est-ce qui décide du report modal ?", options: ["Pünktlichkeit, Takt und Sicherheit", "Nur die Farbe der Busse", "Nur Werbung", "Nur Autopreise ohne ÖPNV"], correct: 0 },
+      { id: "r26q2", question: "Welches Problem gibt es auf dem Land?", questionFr: "Quel problème à la campagne ?", options: ["Fehlende Abend- und Wochenendverbindungen", "Zu viele Züge", "Zu billige Tickets überall", "Keine Autos"], correct: 0 },
+      { id: "r26q3", question: "Warum sind Tarife ein Thema?", questionFr: "Pourquoi les tarifs sont un sujet ?", options: ["Komplexität und Hürden ohne Smartphone", "Weil niemand fährt", "Weil Busse zu schnell sind", "Weil es keine Apps gibt"], correct: 0 },
+      { id: "r26q4", question: "Was können On-Demand-Shuttles?", questionFr: "Que peuvent faire les navettes à la demande ?", options: ["Kurzfristig Lücken füllen", "Das gesamte Netz ersetzen dauerhaft ohne Investition", "Autos verbieten", "Schulen schließen"], correct: 0 },
+    ],
+  },
+  {
+    id: "r27",
+    title: "Schlaf und Leistung",
+    level: "B2",
+    text: `Schlaf ist keine verschwendete Zeit, sondern Grundlage für Gedächtnis, Immunsystem und emotionale Stabilität. Wer chronisch zu wenig schläft, macht mehr Fehler und reagiert gereizter — im Beruf wie in der Ausbildung.
+
+Dennoch gilt Nachtarbeit oder spätes Lernen vor Prüfungen in manchen Kreisen als „fleißig“. Forschung zeigt das Gegenteil: gezielte Pausen und ausreichend Schlaf verbessern die Leistung. Blaulicht am Abend und spätes Koffein stören den Rhythmus.
+
+Kleine Routinen helfen: feste Zeiten, dunkles Zimmer, Bildschirme früher weglegen. Bei anhaltenden Problemen sollte man ärztlichen Rat suchen statt nur Energydrinks zu erhöhen.`,
+    questions: [
+      { id: "r27q1", question: "Wofür ist Schlaf wichtig?", questionFr: "Pourquoi le sommeil est important ?", options: ["Gedächtnis, Immunsystem, Stabilität", "Nur für Sportler", "Nur am Wochenende", "Gar nicht"], correct: 0 },
+      { id: "r27q2", question: "Was zeigt die Forschung zu „durchlernen“?", questionFr: "Que dit la recherche sur le bachotage nocturne ?", options: ["Schlaf und Pausen verbessern die Leistung", "Nie schlafen ist besser", "Nur Kaffee hilft", "Bildschirme nachts sind ideal"], correct: 0 },
+      { id: "r27q3", question: "Was stört den Schlaf?", questionFr: "Qu’est-ce qui perturbe le sommeil ?", options: ["Blaulicht und spätes Koffein", "Dunkle Zimmer", "Feste Zeiten", "Frühes Weglegen des Handys"], correct: 0 },
+      { id: "r27q4", question: "Was tun bei anhaltenden Problemen?", questionFr: "Que faire si ça dure ?", options: ["Ärztlichen Rat suchen", "Nur mehr Energydrinks", "Ignorieren", "Noch später lernen"], correct: 0 },
+    ],
+  },
+  {
+    id: "r28",
+    title: "Second-Hand-Boom",
+    level: "B2",
+    text: `Second-Hand-Mode und Flohmärkte erleben einen Boom. Junge Konsumenten wollen Kosten sparen und gleichzeitig Ressourcen schonen. Online-Plattformen machen den Handel einfach — mit Bewertungen, Versand und Rückgabeoptionen.
+
+Kritik gibt es trotzdem: Manche Plattformen verdienen stark an Gebühren, und der Versand vieler Einzelpakete belastet die Umwelt. Außerdem ersetzen Second-Hand-Käufe nicht immer neue Käufe, sondern kommen „obendrauf“.
+
+Nachhaltiger wird es, wenn man bewusst auswählt, lokal tauscht und Qualität vor Quantität stellt. Reparieren und Upcycling ergänzen den Trend besser als bloßes Anhäufen gebrauchter Dinge.`,
+    questions: [
+      { id: "r28q1", question: "Warum boomt Second Hand?", questionFr: "Pourquoi le seconde main boom ?", options: ["Sparen und Ressourcen schonen", "Weil neu immer billiger ist", "Weil Versand verboten ist", "Weil niemand online kauft"], correct: 0 },
+      { id: "r28q2", question: "Welche Kritik wird genannt?", questionFr: "Quelle critique ?", options: ["Gebühren und Versandbelastung, Zusatzkäufe", "Zu wenig Plattformen", "Zu hohe Qualität immer", "Kein Interesse der Jugend"], correct: 0 },
+      { id: "r28q3", question: "Wann wird Second Hand nachhaltiger?", questionFr: "Quand est-ce plus durable ?", options: ["Bei bewusster Auswahl und Qualität vor Quantität", "Bei maximal vielen Paketen", "Bei nur Impulskäufen", "Bei Ignorieren von Reparatur"], correct: 0 },
+      { id: "r28q4", question: "Was ergänzt den Trend gut?", questionFr: "Qu’est-ce qui complète bien ?", options: ["Reparieren und Upcycling", "Nur Anhäufen", "Nur Neuware", "Kein Tausch"], correct: 0 },
+    ],
+  },
+  {
+    id: "r29",
+    title: "Prüfungsangst meistern",
+    level: "B2",
+    text: `Prüfungsangst ist weit verbreitet und kein Zeichen von Schwäche. Körperliche Symptome wie Herzklopfen oder Blackouts lassen sich durch Vorbereitung und Strategien reduzieren. Wer den Ablauf der Prüfung kennt, fühlt sich sicherer.
+
+Hilfreich sind realistische Zeitpläne, aktive Wiederholung und Simulationen unter Zeitdruck. Atemübungen und kurze Bewegungspausen senken Stress unmittelbar vor dem Start. Negatives Selbstgespräch („Ich schaffe das nie“) sollte durch konkrete nächste Schritte ersetzt werden.
+
+Wichtig: Bei starker Angst, die den Alltag blockiert, ist professionelle Unterstützung sinnvoll. Freunde und Familie können zuhören, ersetzen aber keine gezielte Hilfe.`,
+    questions: [
+      { id: "r29q1", question: "Was ist Prüfungsangst laut Text?", questionFr: "Qu’est-ce que le stress d’examen ?", options: ["Verbreitet und kein Zeichen von Schwäche", "Selten und peinlich", "Nur bei Kindern", "Unheilbar immer"], correct: 0 },
+      { id: "r29q2", question: "Was hilft bei der Vorbereitung?", questionFr: "Qu’est-ce qui aide ?", options: ["Zeitpläne, aktive Wiederholung, Simulationen", "Nur hoffen", "Nie üben", "Nur die Nacht vorher lernen"], correct: 0 },
+      { id: "r29q3", question: "Was senkt Stress unmittelbar?", questionFr: "Qu’est-ce qui baisse le stress tout de suite ?", options: ["Atemübungen und Bewegungspausen", "Mehr Kaffee", "Negatives Selbstgespräch", "Handy ohne Pause"], correct: 0 },
+      { id: "r29q4", question: "Wann ist professionelle Hilfe sinnvoll?", questionFr: "Quand une aide pro est utile ?", options: ["Wenn Angst den Alltag blockiert", "Nie", "Nur bei Sportlern", "Nur ohne Symptome"], correct: 0 },
+    ],
+  },
+  {
+    id: "r30",
+    title: "Nachbarschaftshilfe",
+    level: "B2",
+    text: `In vielen Vierteln organisieren sich Nachbarn über Chats: Pakete annehmen, Pflanzen gießen, Werkzeug leihen. Solche Netze entlasten besonders ältere Menschen und Eltern mit kleinen Kindern. Sie schaffen Vertrauen, das in anonymen Städten oft fehlt.
+
+Grenzen sind nötig: Nicht jeder möchte private Daten teilen, und Konflikte um Lautstärke oder Müll bleiben. Klare Absprachen und Respekt vor Privatsphäre verhindern Enttäuschungen.
+
+Städte können Nachbarschaftszentren und Feste fördern, ohne alles zu regulieren. Das Beste an Nachbarschaftshilfe bleibt freiwillig — gerade deshalb wirkt sie oft authentischer als anonyme Dienstleistungen.`,
+    questions: [
+      { id: "r30q1", question: "Wozu dienen Nachbarschaftschats oft?", questionFr: "À quoi servent souvent les chats de voisinage ?", options: ["Pakete, Pflanzen, Werkzeug teilen", "Nur Werbung", "Nur Politik", "Nur Reisen"], correct: 0 },
+      { id: "r30q2", question: "Wen entlasten sie besonders?", questionFr: "Qui soulage-t-ils surtout ?", options: ["Ältere Menschen und Eltern", "Nur Unternehmen", "Nur Touristen", "Niemanden"], correct: 0 },
+      { id: "r30q3", question: "Was ist wichtig bei Grenzen?", questionFr: "Qu’est-ce qui compte pour les limites ?", options: ["Absprachen und Privatsphäre", "Alles teilen ohne Regel", "Keine Kommunikation", "Nur Konflikte suchen"], correct: 0 },
+      { id: "r30q4", question: "Warum wirkt Hilfe oft authentisch?", questionFr: "Pourquoi l’aide paraît authentique ?", options: ["Weil sie freiwillig bleibt", "Weil sie Pflicht ist", "Weil sie anonym und teuer ist", "Weil niemand mithilft"], correct: 0 },
+    ],
+  },
+
 ];

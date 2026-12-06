@@ -315,4 +315,151 @@ Chefin: Hybrid — wer mag, kommt rein, die anderen per Video um 15 Uhr.`,
       { id: "h20q3", question: "Wie findet das Meeting statt?", questionFr: "Comment se passe la réunion ?", options: ["Hybrid um 15 Uhr", "Nur offline um Mitternacht", "Nur per Brief", "Gar nicht"], correct: 0 },
     ],
   },
+
+  {
+    id: "h21",
+    title: "Apotheke Beratung",
+    titleFr: "Conseil en pharmacie",
+    type: "Dialog",
+    script: `Kundin: Guten Tag, ich habe seit zwei Tagen starke Halsschmerzen und leichtes Fieber.
+Apotheker: Haben Sie Allergien gegen Medikamente?
+Kundin: Nein. Ich brauche etwas zum Arbeiten, nichts, das müde macht.
+Apotheker: Dann empfehle ich Lutschtabletten und ein Fiebersaft ohne stark sedierende Wirkung. Viel trinken, und wenn das Fieber über 39 steigt oder länger als drei Tage bleibt, bitte zum Arzt.
+Kundin: Kann ich trotzdem Sport machen?
+Apotheker: Besser nicht — schonen Sie sich heute und morgen.`,
+    questions: [
+      { id: "h21q1", question: "Welche Symptome hat die Kundin?", questionFr: "Quels symptômes ?", options: ["Halsschmerzen und leichtes Fieber", "Nur Beinbruch", "Nur Allergie gegen alles", "Keine Beschwerden"], correct: 0 },
+      { id: "h21q2", question: "Was wünscht sie vom Medikament?", questionFr: "Que souhaite-t-elle ?", options: ["Dass es nicht müde macht", "Dass es stark sediert", "Nur Sportbooster", "Kein Rat"], correct: 0 },
+      { id: "h21q3", question: "Wann soll sie zum Arzt?", questionFr: "Quand aller chez le médecin ?", options: ["Fieber über 39 oder länger als drei Tage", "Nie", "Nur nach dem Sport", "Sofort ohne Symptome"], correct: 0 },
+    ],
+  },
+  {
+    id: "h22",
+    title: "Jobcenter Termin",
+    titleFr: "Rendez-vous Jobcenter",
+    type: "Dialog",
+    script: `Berater: Guten Tag. Sie suchen eine Stelle im Lager. Haben Sie einen Staplerschein?
+Bewerber: Noch nicht, aber ich kann den Kurs in zwei Wochen machen.
+Berater: Gut. Bringen Sie zum nächsten Termin Lebenslauf, Zeugnisse und die Kursbestätigung mit. Wir haben auch eine Maßnahme zur Bewerbungsunterstützung dienstags.
+Bewerber: Bekomme ich Fahrtkosten erstattet?
+Berater: Ja, wenn Sie die Belege innerhalb von vierzehn Tagen einreichen.`,
+    questions: [
+      { id: "h22q1", question: "Was fehlt dem Bewerber noch?", questionFr: "Que lui manque-t-il ?", options: ["Der Staplerschein", "Der Lebenslauf komplett unmöglich", "Eine Wohnung", "Ein Visum"], correct: 0 },
+      { id: "h22q2", question: "Was soll er zum nächsten Termin mitbringen?", questionFr: "Que doit-il apporter ?", options: ["Lebenslauf, Zeugnisse, Kursbestätigung", "Nur ein Foto", "Nur Bargeld", "Nichts"], correct: 0 },
+      { id: "h22q3", question: "Wann Fahrtkosten erstatten?", questionFr: "Quand rembourser les frais ?", options: ["Belege in vierzehn Tagen einreichen", "Nie", "Nach einem Jahr", "Nur mündlich ohne Beleg"], correct: 0 },
+    ],
+  },
+  {
+    id: "h23",
+    title: "Museumführung",
+    titleFr: "Visite guidée musée",
+    type: "Monolog",
+    script: `Herzlich willkommen im Stadtmuseum. Die heutige Führung dauert 45 Minuten und endet in der Sonderausstellung zur Industriegeschichte. Fotografieren ohne Blitz ist erlaubt, bitte aber keine Selfie-Sticks. Toiletten finden Sie im Erdgeschoss links. Nach der Führung können Sie bis 18 Uhr frei durch die Sammlungen gehen. Fragen gerne am Ende jeder Station.`,
+    questions: [
+      { id: "h23q1", question: "Wie lange dauert die Führung?", questionFr: "Quelle durée ?", options: ["45 Minuten", "Zwei Stunden", "Fünf Minuten", "Den ganzen Tag ohne Ende"], correct: 0 },
+      { id: "h23q2", question: "Was gilt für Fotos?", questionFr: "Quelle règle photos ?", options: ["Ohne Blitz, keine Selfie-Sticks", "Blitz Pflicht", "Keine Fotos je", "Nur Selfie-Sticks"], correct: 0 },
+      { id: "h23q3", question: "Bis wann darf man danach bleiben?", questionFr: "Jusqu’à quand rester ?", options: ["Bis 18 Uhr", "Nur bis 12 Uhr", "Nur eine Minute", "Über Nacht"], correct: 0 },
+    ],
+  },
+  {
+    id: "h24",
+    title: "Paketshop",
+    titleFr: "Point relais colis",
+    type: "Dialog",
+    script: `Mitarbeiter: Guten Tag, Abholung oder Versand?
+Kundin: Abholung. Hier ist der Code.
+Mitarbeiter: Moment … Das Paket ist da, aber es braucht einen Ausweis. Unterschreiben Sie bitte hier.
+Kundin: Kann ich auch das Nachbarpaket für Herrn Klein mitnehmen? Ich habe seine Vollmacht.
+Mitarbeiter: Ja, mit Vollmacht und Ihrem Ausweis. Bitte innerhalb von sieben Tagen abholen, sonst geht es zurück.`,
+    questions: [
+      { id: "h24q1", question: "Was braucht man zur Abholung?", questionFr: "Que faut-il pour retirer ?", options: ["Code, Ausweis und Unterschrift", "Nur den Vornamen", "Nur Bargeld", "Nichts"], correct: 0 },
+      { id: "h24q2", question: "Kann sie das Paket für Herrn Klein mitnehmen?", questionFr: "Peut-elle prendre le colis de M. Klein ?", options: ["Ja, mit Vollmacht und Ausweis", "Nein nie", "Nur ohne Ausweis", "Nur nach einem Monat"], correct: 0 },
+      { id: "h24q3", question: "Was passiert nach sieben Tagen?", questionFr: "Que se passe-t-il après 7 jours ?", options: ["Das Paket geht zurück", "Es wird teurer unbegrenzt gelagert", "Es wird vernichtet ohne Info", "Nichts"], correct: 0 },
+    ],
+  },
+  {
+    id: "h25",
+    title: "Uni-Mensa Ansage",
+    titleFr: "Annonce cantine univ.",
+    type: "Durchsage",
+    script: `Achtung in der Mensa: Wegen einer Störung der Spülstraße gibt es heute nur Einweggeschirr. Das vegetarische Menü ist ausverkauft, alternativ gibt es Pasta mit Tomatensauce. Ab 14 Uhr schließen wir früher, um aufzuräumen. Studierendenausweis nicht vergessen — ohne Ausweis zahlen Sie den Gästepreis.`,
+    questions: [
+      { id: "h25q1", question: "Warum Einweggeschirr?", questionFr: "Pourquoi vaisselle jetable ?", options: ["Störung der Spülstraße", "Feiertag", "Zu viel Porzellan", "Nur zum Spaß"], correct: 0 },
+      { id: "h25q2", question: "Was ist ausverkauft?", questionFr: "Qu’est-ce qui est épuisé ?", options: ["Das vegetarische Menü", "Alles", "Nur Wasser", "Nur Brot"], correct: 0 },
+      { id: "h25q3", question: "Was ohne Studierendenausweis?", questionFr: "Sans carte étudiante ?", options: ["Gästepreis zahlen", "Essen gratis", "Kein Eintritt ins Gebäude überhaupt", "Extra Menü"], correct: 0 },
+    ],
+  },
+  {
+    id: "h26",
+    title: "Bank Telefonat",
+    titleFr: "Appel banque",
+    type: "Dialog",
+    script: `Bank: Guten Tag, Sicherheitshotline. Haben Sie gerade eine Kartenzahlung in Madrid versucht?
+Kundin: Nein, ich bin in Köln. Bitte sperren Sie die Karte.
+Bank: Erledigt. Eine neue Karte kommt in drei Werktagen per Post. Bis dahin können Sie mit der App bezahlen, Limit 500 Euro am Tag.
+Kundin: Fallen Gebühren an?
+Bank: Für die Sperrung und Ersatzkarte nein, wenn Betrug vorliegt.`,
+    questions: [
+      { id: "h26q1", question: "Warum ruft die Bank an?", questionFr: "Pourquoi la banque appelle ?", options: ["Verdächtige Zahlung in Madrid", "Nur Werbung", "Kreditangebot", "Konto schließen ohne Grund"], correct: 0 },
+      { id: "h26q2", question: "Wann kommt die neue Karte?", questionFr: "Quand arrive la nouvelle carte ?", options: ["In drei Werktagen", "Sofort heute per Drohne", "In einem Jahr", "Nie"], correct: 0 },
+      { id: "h26q3", question: "Wie hoch ist das App-Limit?", questionFr: "Quelle limite app ?", options: ["500 Euro am Tag", "Unbegrenzt", "5 Euro", "Kein Bezahlen möglich"], correct: 0 },
+    ],
+  },
+  {
+    id: "h27",
+    title: "Wetterwarnung",
+    titleFr: "Alerte météo",
+    type: "Durchsage",
+    script: `Unwetterwarnung für den Großraum: Am Nachmittag sind starke Böen und lokal Hagel möglich. Sichern Sie Gartenmöbel und vermeiden Sie Waldspaziergänge. Im Straßenverkehr rechnen Sie mit Behinderungen auf der A3. Die Warnung gilt bis 21 Uhr, danach lässt der Wind nach.`,
+    questions: [
+      { id: "h27q1", question: "Was droht am Nachmittag?", questionFr: "Que menace l’après-midi ?", options: ["Starke Böen und lokal Hagel", "Nur Sonne", "Schneechaos im Juli", "Erdbeben"], correct: 0 },
+      { id: "h27q2", question: "Was soll man vermeiden?", questionFr: "Que faut-il éviter ?", options: ["Waldspaziergänge", "Das Sichern von Möbeln", "Radio hören", "Zu Hause bleiben ohne Grund"], correct: 0 },
+      { id: "h27q3", question: "Bis wann gilt die Warnung?", questionFr: "Jusqu’à quand l’alerte ?", options: ["Bis 21 Uhr", "Bis morgen früh unklar", "Nur eine Minute", "Für immer"], correct: 0 },
+    ],
+  },
+  {
+    id: "h28",
+    title: "WG-Casting",
+    titleFr: "Casting colocation",
+    type: "Dialog",
+    script: `Bewohner: Also, die Miete beträgt 420 Euro warm, Kaution zwei Monatsmieten. Rauchen auf dem Balkon okay, in den Zimmern nicht.
+Bewerberin: Ich studiere und arbeite samstags. Wie ist es mit Ruhezeiten?
+Bewohner: Nach 23 Uhr bitte leise. Küche putzen wir im Wechselplan.
+Bewerberin: Wann könnte ich einziehen?
+Bewohner: Ab dem Ersten. Schick uns bis Sonntag eine kurze Nachricht, ob du die Zusage willst.`,
+    questions: [
+      { id: "h28q1", question: "Wie hoch ist die Warmmiete?", questionFr: "Quel loyer charges comprises ?", options: ["420 Euro", "100 Euro", "1000 Euro", "Kostenlos"], correct: 0 },
+      { id: "h28q2", question: "Ab wann Ruhe?", questionFr: "Silence à partir de ?", options: ["Nach 23 Uhr", "Nach 12 Uhr mittags nur", "Nie", "Nur am Wochenende"], correct: 0 },
+      { id: "h28q3", question: "Ab wann Einzug möglich?", questionFr: "Emménagement possible dès ?", options: ["Ab dem Ersten", "Sofort heute Nacht", "In zwei Jahren", "Nur im Sommer ohne Datum"], correct: 0 },
+    ],
+  },
+  {
+    id: "h29",
+    title: "Fitnesskurs Absage",
+    titleFr: "Annulation cours sport",
+    type: "Monolog",
+    script: `Hallo zusammen, hier ist das Studio Move. Der Yogakurs heute um 18 Uhr fällt wegen Erkrankung der Trainerin aus. Ihr könnt kostenlos auf den Kurs morgen 10 Uhr oder auf Pilates um 19 Uhr wechseln. Bitte sagt uns in der App bis 16 Uhr Bescheid. Wer nicht umbucht, erhält ein Guthaben für nächste Woche.`,
+    questions: [
+      { id: "h29q1", question: "Warum fällt Yoga aus?", questionFr: "Pourquoi yoga annulé ?", options: ["Erkrankung der Trainerin", "Zu schönes Wetter", "Studio geschlossen für immer", "Keine Anmeldungen je"], correct: 0 },
+      { id: "h29q2", question: "Welche Alternativen gibt es?", questionFr: "Quelles alternatives ?", options: ["Morgen 10 Uhr Yoga oder Pilates 19 Uhr", "Nur Schwimmen nachts", "Keine Alternative", "Nur Refund in bar sofort ohne App"], correct: 0 },
+      { id: "h29q3", question: "Bis wann in der App melden?", questionFr: "Répondre dans l’app avant ?", options: ["Bis 16 Uhr", "Bis Mitternacht nächste Woche", "Sofort ohne App", "Nie"], correct: 0 },
+    ],
+  },
+  {
+    id: "h30",
+    title: "Praktikum Feedback",
+    titleFr: "Feedback stage",
+    type: "Dialog",
+    script: `Chefin: Dein Bericht war klar strukturiert. Besonders gut: die Kundenstatistik.
+Praktikant: Danke. Woran soll ich noch arbeiten?
+Chefin: Präsentationen kürzer halten — maximal acht Folien — und E-Mails formeller an externe Partner.
+Praktikant: Bekomme ich eine Empfehlung für die Uni?
+Chefin: Ja, wenn du die nächsten zwei Wochen so weiterarbeitest. Das Abschlussgespräch ist Freitag um 11.`,
+    questions: [
+      { id: "h30q1", question: "Was war besonders gut?", questionFr: "Qu’est-ce qui était particulièrement bien ?", options: ["Die Kundenstatistik", "Nur die Länge der E-Mails", "Zu viele Folien", "Unpünktlichkeit"], correct: 0 },
+      { id: "h30q2", question: "Was soll verbessert werden?", questionFr: "Que faut-il améliorer ?", options: ["Kürzere Präsentationen und formellere externe Mails", "Längere Folien ohne Ende", "Keine Berichte mehr", "Nur Smalltalk"], correct: 0 },
+      { id: "h30q3", question: "Wann ist das Abschlussgespräch?", questionFr: "Quand l’entretien de fin ?", options: ["Freitag um 11", "Montag um Mitternacht", "In einem Jahr", "Gar nicht"], correct: 0 },
+    ],
+  },
+
 ];

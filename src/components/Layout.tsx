@@ -10,45 +10,69 @@ import {
 } from "lucide-react";
 
 const NAV = [
-  { to: "/", label: "Accueil", icon: Home, end: true },
-  { to: "/vocab", label: "Vocab", icon: Sparkles },
-  { to: "/grammaire", label: "Grammaire", icon: BookOpen },
-  { to: "/lesen", label: "Lesen", icon: BookOpen },
-  { to: "/horen", label: "Hören", icon: Headphones },
-  { to: "/schreiben", label: "Schreiben", icon: PenLine },
-  { to: "/sprechen", label: "Sprechen", icon: MessageCircle },
-  { to: "/progres", label: "Progrès", icon: Trophy },
+  { to: "/", label: "Accueil", short: "Home", icon: Home, end: true },
+  { to: "/vocab", label: "Vocab", short: "Vocab", icon: Sparkles },
+  { to: "/grammaire", label: "Grammaire", short: "Gram", icon: BookOpen },
+  { to: "/lesen", label: "Lesen", short: "Lesen", icon: BookOpen },
+  { to: "/horen", label: "Hören", short: "Hören", icon: Headphones },
+  { to: "/schreiben", label: "Schreiben", short: "Write", icon: PenLine },
+  { to: "/sprechen", label: "Sprechen", short: "Oral", icon: MessageCircle },
+  { to: "/progres", label: "Progrès", short: "XP", icon: Trophy },
 ];
+
+function NavItems({ compact = false }: { compact?: boolean }) {
+  return (
+    <>
+      {NAV.map(({ to, label, short, icon: Icon, end }) => (
+        <NavLink
+          key={to}
+          to={to}
+          end={end}
+          className={({ isActive }) => `nav-item ${isActive ? "active" : ""}`}
+        >
+          <Icon size={compact ? 18 : 20} strokeWidth={2.2} />
+          <span className="nav-label-full">{label}</span>
+          <span className="nav-label-short">{short}</span>
+        </NavLink>
+      ))}
+    </>
+  );
+}
 
 export function Layout() {
   return (
     <div className="app-shell">
-      <header className="topbar">
-        <div className="brand">
+      <aside className="side-nav" aria-label="Navigation principale">
+        <div className="brand side-brand">
           <span className="brand-mark">B2</span>
           <div>
             <p className="brand-name">Deutsch Trainer</p>
             <p className="brand-sub">Goethe · telc</p>
           </div>
         </div>
-      </header>
+        <nav className="side-nav-list">
+          <NavItems />
+        </nav>
+      </aside>
 
-      <main className="main">
-        <Outlet />
-      </main>
+      <div className="app-main-col">
+        <header className="topbar">
+          <div className="brand">
+            <span className="brand-mark">B2</span>
+            <div>
+              <p className="brand-name">Deutsch Trainer</p>
+              <p className="brand-sub">Goethe · telc</p>
+            </div>
+          </div>
+        </header>
+
+        <main className="main">
+          <Outlet />
+        </main>
+      </div>
 
       <nav className="bottom-nav" aria-label="Navigation">
-        {NAV.map(({ to, label, icon: Icon, end }) => (
-          <NavLink
-            key={to}
-            to={to}
-            end={end}
-            className={({ isActive }) => `nav-item ${isActive ? "active" : ""}`}
-          >
-            <Icon size={18} strokeWidth={2.2} />
-            <span>{label}</span>
-          </NavLink>
-        ))}
+        <NavItems compact />
       </nav>
     </div>
   );

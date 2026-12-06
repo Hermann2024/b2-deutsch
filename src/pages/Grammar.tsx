@@ -2,23 +2,35 @@ import { useMemo, useState } from "react";
 import { AgentPanel } from "../components/AgentPanel";
 import { GRAMMAR, GRAMMAR_TOPICS } from "../data/grammar";
 import { loadProgress, markGrammar, saveProgress } from "../lib/progress";
+import { shuffle, shuffleMcq } from "../lib/shuffle";
+
+type Mode = "all" | "review" | "random";
 
 export function GrammarPage() {
   const [topic, setTopic] = useState<string>("Tous");
+  const [mode, setMode] = useState<Mode>("all");
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [tick, setTick] = useState(0);
 
   const questions = useMemo(() => {
-    const list =
-      topic === "Tous" ? GRAMMAR : GRAMMAR.filter((q) => q.topic === topic);
     const progress = loadProgress();
-    return [...list].sort((a, b) => {
-      const aw = progress.grammarWrong.includes(a.id) ? -1 : 0;
-      const bw = progress.grammarWrong.includes(b.id) ? -1 : 0;
-      return aw - bw;
-    });
-  }, [topic, tick]);
+    let list =
+      topic === "Tous" ? [...GRAMMAR] : GRAMMAR.filter((q) => q.topic === topic);
+    if (mode === "review") {
+      list = list.filter((q) => progress.grammarWrong.includes(q.id));
+      if (!list.length) list = [...GRAMMAR].filter((q) => progress.grammarWrong.includes(q.id));
+    }
+    if (mode === "random") list = shuffle(list);
+    else {
+      list.sort((a, b) => {
+        const aw = progress.grammarWrong.includes(a.id) ? -1 : 0;
+        const bw = progress.grammarWrong.includes(b.id) ? -1 : 0;
+        return aw - bw;
+      });
+    }
+    return list.map((q) => shuffleMcq(q));
+  }, [topic, mode, tick]);
 
   const q = questions[index % Math.max(questions.length, 1)];
 
@@ -27,12 +39,12 @@ export function GrammarPage() {
     setPicked(i);
     const ok = i === q.correct;
     saveProgress(markGrammar(loadProgress(), q.id, ok));
-    setTick((t) => t + 1);
   };
 
   const next = () => {
     setPicked(null);
     setIndex((i) => i + 1);
+    setTick((t) => t + 1);
   };
 
   return (
@@ -40,8 +52,34 @@ export function GrammarPage() {
       <header className="page-head">
         <p className="eyebrow">Grammatik</p>
         <h1>Exercices B2</h1>
-        <p className="lead">Choisis la bonne forme — l’explication s’affiche après.</p>
+        <p className="lead">
+          Options mélangées — filtre « À revoir » pour tes erreurs.
+        </p>
       </header>
+
+      <div className="chips">
+        {(
+          [
+            ["all", "Suite"],
+            ["review", "À revoir"],
+            ["random", "Aléa"],
+          ] as const
+        ).map(([k, label]) => (
+          <button
+            key={k}
+            type="button"
+            className={`chip ${mode === k ? "on" : ""}`}
+            onClick={() => {
+              setMode(k);
+              setIndex(0);
+              setPicked(null);
+              setTick((t) => t + 1);
+            }}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
 
       <div className="chips">
         <button
@@ -71,9 +109,12 @@ export function GrammarPage() {
         ))}
       </div>
 
-      {q && (
+      {q ? (
         <article className="quiz-card">
           <span className="tag">{q.topic}</span>
+          <p className="muted">
+            {index % questions.length + 1}/{questions.length}
+          </p>
           <h2>{q.prompt}</h2>
           <p className="muted">{q.promptFr}</p>
           <div className="options">
@@ -85,7 +126,7 @@ export function GrammarPage() {
               }
               return (
                 <button
-                  key={opt}
+                  key={`${q.id}-${i}`}
                   type="button"
                   className={cls}
                   onClick={() => choose(i)}
@@ -118,6 +159,8 @@ export function GrammarPage() {
             </div>
           )}
         </article>
+      ) : (
+        <p className="lead">Aucune question dans ce filtre — bravo !</p>
       )}
     </div>
   );

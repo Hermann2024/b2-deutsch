@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import {
   BookOpen,
+  ClipboardCheck,
   Flame,
   Headphones,
   MessageCircle,
@@ -16,7 +17,13 @@ import { READING } from "../data/reading";
 import { LISTENING } from "../data/listening";
 import { WRITING } from "../data/writing";
 import { SPEAKING } from "../data/speaking";
-import { loadProgress } from "../lib/progress";
+import {
+  DAILY_GOAL_XP,
+  dailyGoalReached,
+  loadProgress,
+  reviewQueueCount,
+  todayXp,
+} from "../lib/progress";
 
 const MODULES = [
   {
@@ -62,6 +69,13 @@ const MODULES = [
     count: `${SPEAKING.length} thèmes`,
   },
   {
+    to: "/examen",
+    title: "Examen",
+    fr: "Simulation 45 min",
+    icon: ClipboardCheck,
+    count: "Lesen · Hören · Gram",
+  },
+  {
     to: "/progres",
     title: "Fortschritt",
     fr: "Ton suivi",
@@ -78,6 +92,9 @@ export function HomePage() {
     (p.listeningDone?.length || 0) +
     p.writingDone.length +
     p.speakingDone.length;
+  const daily = todayXp(p);
+  const review = reviewQueueCount(p);
+  const goalOk = dailyGoalReached(p);
 
   return (
     <div className="page">
@@ -86,7 +103,7 @@ export function HomePage() {
         <h1>Entraîne-toi comme à l’examen</h1>
         <p className="lead">
           Pack dense Goethe / telc : vocabulaire, grammaire, Lesen, Hören,
-          Schreiben et Sprechen.
+          Schreiben, Sprechen + examen blanc.
         </p>
         <div className="stat-row">
           <div className="stat">
@@ -107,6 +124,37 @@ export function HomePage() {
         </div>
       </section>
 
+      <section className="quiz-card compact home-goal">
+        <h3>Aujourd’hui</h3>
+        <p className="muted">
+          {daily}/{DAILY_GOAL_XP} XP
+          {goalOk ? " · objectif atteint ✓" : " · objectif du jour"}
+          {review > 0 ? ` · ${review} à revoir` : ""}
+        </p>
+        <div className="bar">
+          <div
+            className="bar-fill"
+            style={{
+              width: `${Math.min(100, Math.round((daily / DAILY_GOAL_XP) * 100))}%`,
+            }}
+          />
+        </div>
+        <div className="rate-row" style={{ marginTop: "0.75rem" }}>
+          <Link className="btn primary" to="/examen">
+            Examen blanc
+          </Link>
+          {review > 0 ? (
+            <Link className="btn ghost" to="/grammaire">
+              Revoir erreurs →
+            </Link>
+          ) : (
+            <Link className="btn ghost" to="/vocab">
+              Vocabulaire →
+            </Link>
+          )}
+        </div>
+      </section>
+
       <section className="module-grid">
         {MODULES.map((m) => (
           <Link key={m.to} to={m.to} className="module-card">
@@ -123,12 +171,9 @@ export function HomePage() {
       <section className="tip-box">
         <h3>Conseil du jour</h3>
         <p>
-          Session dense : 15 flashcards → 8 grammaire → 1 texte Lesen → 1 Hören.
-          Tous les jours, même 25 minutes.
+          Session dense : 15 flashcards → 8 grammaire → 1 Lesen → 1 Hören. Une
+          fois par semaine : examen blanc 45 min.
         </p>
-        <Link className="btn primary" to="/vocab">
-          Démarrer le vocabulaire →
-        </Link>
       </section>
     </div>
   );

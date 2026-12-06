@@ -1,16 +1,34 @@
 const KEY = "b2-deutsch-progress-v1";
 
+export const DAILY_GOAL_MINUTES = 25;
+export const DAILY_GOAL_XP = 40;
+
+export type AgentHistoryItem = {
+  id: string;
+  at: number;
+  module: string;
+  score: number;
+  summary: string;
+  improved?: string;
+  mode?: string;
+};
+
 export type ProgressState = {
   vocabSeen: Record<string, { box: number; next: number }>;
   grammarCorrect: string[];
   grammarWrong: string[];
   readingDone: string[];
+  readingWrong: string[];
   listeningDone: string[];
+  listeningWrong: string[];
   writingDone: string[];
   speakingDone: string[];
   streak: number;
   lastDay: string;
   xp: number;
+  dailyXp: Record<string, number>;
+  agentHistory: AgentHistoryItem[];
+  examScores: { at: number; score: number; max: number; minutes: number }[];
 };
 
 const empty = (): ProgressState => ({
@@ -18,15 +36,20 @@ const empty = (): ProgressState => ({
   grammarCorrect: [],
   grammarWrong: [],
   readingDone: [],
+  readingWrong: [],
   listeningDone: [],
+  listeningWrong: [],
   writingDone: [],
   speakingDone: [],
   streak: 0,
   lastDay: "",
   xp: 0,
+  dailyXp: {},
+  agentHistory: [],
+  examScores: [],
 });
 
-function today() {
+export function today() {
   return new Date().toISOString().slice(0, 10);
 }
 
@@ -44,6 +67,22 @@ export function saveProgress(state: ProgressState) {
   localStorage.setItem(KEY, JSON.stringify(state));
 }
 
+export function exportProgress(): string {
+  return JSON.stringify(
+    { version: 1, exportedAt: new Date().toISOString(), data: loadProgress() },
+    null,
+    2
+  );
+}
+
+export function importProgress(json: string): ProgressState {
+  const parsed = JSON.parse(json);
+  const data = parsed?.data ?? parsed;
+  const next = { ...empty(), ...data };
+  saveProgress(next);
+  return next;
+}
+
 export function touchStreak(state: ProgressState): ProgressState {
   const d = today();
   if (state.lastDay === d) return state;
@@ -55,7 +94,17 @@ export function touchStreak(state: ProgressState): ProgressState {
 }
 
 export function addXp(state: ProgressState, amount: number): ProgressState {
-  return touchStreak({ ...state, xp: state.xp + amount });
+  const d = today();
+  const dailyXp = { ...state.dailyXp, [d]: (state.dailyXp[d] || 0) + amount };
+  return touchStreak({ ...state, xp: state.xp + amount, dailyXp });
+}
+
+export function todayXp(state: ProgressState): number {
+  return state.dailyXp[today()] || 0;
+}
+
+export function dailyGoalReached(state: ProgressState): boolean {
+  return todayXp(state) >= DAILY_GOAL_XP;
 }
 
 /** Leitner-ish: box 0..4, intervals in days */
@@ -106,13 +155,38 @@ export function markGrammar(
   );
 }
 
+export function markQuizItem(
+  state: ProgressState,
+  kind: "reading" | "listening",
+  id: string,
+  allOk: boolean,
+  xpOk = 12,
+  xpPartial = 4
+): ProgressState {
+  const doneKey = kind === "reading" ? "readingDone" : "listeningDone";
+  const wrongKey = kind === "reading" ? "readingWrong" : "listeningWrong";
+  const done = new Set(state[doneKey]);
+  const wrong = new Set(state[wrongKey]);
+  done.add(id);
+  if (allOk) wrong.delete(id);
+  else wrong.add(id);
+  return addXp(
+    {
+      ...state,
+      [doneKey]: [...done],
+      [wrongKey]: [...wrong],
+    },
+    allOk ? xpOk : xpPartial
+  );
+}
+
 export function markDone(
   state: ProgressState,
   kind: "readingDone" | "listeningDone" | "writingDone" | "speakingDone",
   id: string,
   xp = 8
 ): ProgressState {
-  if (state[kind].includes(id)) return state;
+  if (state[kind].includes(id)) return addXp(state, 1);
   return addXp({ ...state, [kind]: [...state[kind], id] }, xp);
 }
 
@@ -124,4 +198,38 @@ export function dueVocabIds(state: ProgressState, allIds: string[]): string[] {
     return v.next <= now;
   });
   return due.length ? due : allIds;
+}
+
+export function pushAgentHistory(
+  state: ProgressState,
+  item: Omit<AgentHistoryItem, "id" | "at">
+): ProgressState {
+  const entry: AgentHistoryItem = {
+    ...item,
+    id: `a${Date.now()}`,
+    at: Date.now(),
+  };
+  const agentHistory = [entry, ...(state.agentHistory || [])].slice(0, 30);
+  return { ...state, agentHistory };
+}
+
+export function pushExamScore(
+  state: ProgressState,
+  score: number,
+  max: number,
+  minutes: number
+): ProgressState {
+  const examScores = [
+    { at: Date.now(), score, max, minutes },
+    ...(state.examScores || []),
+  ].slice(0, 20);
+  return addXp({ ...state, examScores }, Math.round((score / Math.max(max, 1)) * 25));
+}
+
+export function reviewQueueCount(state: ProgressState): number {
+  return (
+    (state.grammarWrong?.length || 0) +
+    (state.readingWrong?.length || 0) +
+    (state.listeningWrong?.length || 0)
+  );
 }

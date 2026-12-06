@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Sparkles } from "lucide-react";
 import { askAgent, type AgentResult } from "../lib/correctApi";
+import { loadProgress, pushAgentHistory, saveProgress } from "../lib/progress";
 
 type Props = {
   module: string;
@@ -32,6 +33,15 @@ export function AgentPanel({
     try {
       const data = await askAgent({ module, text, context });
       setResult(data);
+      saveProgress(
+        pushAgentHistory(loadProgress(), {
+          module,
+          score: data.score,
+          summary: data.summary,
+          improved: data.improved,
+          mode: data.mode,
+        })
+      );
     } catch {
       setError("L’agent ne répond pas. Réessaie dans un instant.");
     } finally {

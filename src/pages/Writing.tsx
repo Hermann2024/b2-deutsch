@@ -1,15 +1,40 @@
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { AgentPanel } from "../components/AgentPanel";
+import { ItemBrowser } from "../components/ItemBrowser";
 import { WRITING } from "../data/writing";
 import { loadProgress, markDone, saveProgress } from "../lib/progress";
+import { shuffle } from "../lib/shuffle";
+
+type Filter = "all" | "todo" | "done" | "review" | "random";
 
 export function WritingPage() {
-  const [id, setId] = useState(WRITING[0].id);
+  const [filter, setFilter] = useState<Filter>("all");
+  const [typeFilter, setTypeFilter] = useState<"Tous" | "Forum" | "E-Mail" | "Stellungnahme">("Tous");
+  const [seed, setSeed] = useState(0);
+  const progress = loadProgress();
+
+  const pool = useMemo(() => {
+    let list = [...WRITING];
+    if (typeFilter !== "Tous") list = list.filter((w) => w.type === typeFilter);
+    if (filter === "todo") list = list.filter((w) => !progress.writingDone.includes(w.id));
+    if (filter === "done") list = list.filter((w) => progress.writingDone.includes(w.id));
+    if (filter === "random") list = shuffle(list);
+    return list;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [filter, typeFilter, seed]);
+
+  const [id, setId] = useState(pool[0]?.id || WRITING[0].id);
   const [draft, setDraft] = useState("");
   const [showModel, setShowModel] = useState(false);
   const [doneIds, setDoneIds] = useState(() => loadProgress().writingDone);
-  const prompt = WRITING.find((w) => w.id === id)!;
+
+  const prompt = WRITING.find((w) => w.id === id) || WRITING[0];
   const done = doneIds.includes(id);
+  const words = draft.trim().split(/\s+/).filter(Boolean).length;
+
+  useEffect(() => {
+    if (!pool.find((x) => x.id === id) && pool[0]) setId(pool[0].id);
+  }, [pool, id]);
 
   const mark = () => {
     const next = markDone(loadProgress(), "writingDone", id, 10);
@@ -22,25 +47,44 @@ export function WritingPage() {
       <header className="page-head">
         <p className="eyebrow">Schreiben</p>
         <h1>Expression écrite</h1>
-        <p className="lead">Sujets type examen + phrases utiles + début modèle.</p>
+        <p className="lead">Sujets type examen + phrases utiles + agent.</p>
       </header>
 
       <div className="chips">
-        {WRITING.map((w) => (
+        {(["Tous", "Forum", "E-Mail", "Stellungnahme"] as const).map((t) => (
           <button
-            key={w.id}
+            key={t}
             type="button"
-            className={`chip ${id === w.id ? "on" : ""}`}
+            className={`chip ${typeFilter === t ? "on" : ""}`}
             onClick={() => {
-              setId(w.id);
-              setDraft("");
-              setShowModel(false);
+              setTypeFilter(t);
+              setSeed((s) => s + 1);
             }}
           >
-            {w.type}
+            {t}
           </button>
         ))}
       </div>
+
+      <ItemBrowser
+        items={pool.map((w) => ({
+          id: w.id,
+          label: w.titleFr,
+          meta: w.type,
+          done: doneIds.includes(w.id),
+        }))}
+        currentId={id}
+        onChange={(nextId) => {
+          setId(nextId);
+          setDraft("");
+          setShowModel(false);
+        }}
+        filter={filter}
+        onFilter={(f) => {
+          setFilter(f);
+          setSeed((s) => s + 1);
+        }}
+      />
 
       <article className="quiz-card">
         <span className="tag">{prompt.type}</span>
@@ -74,7 +118,7 @@ export function WritingPage() {
           onChange={(e) => setDraft(e.target.value)}
           placeholder="Schreib hier deinen Text…"
         />
-        <p className="muted">{draft.trim().split(/\s+/).filter(Boolean).length} mots</p>
+        <p className="muted">{words} mots {words >= 150 ? "· longueur B2 OK" : "· vise ~150–180"}</p>
 
         <div className="rate-row">
           <button
@@ -88,15 +132,13 @@ export function WritingPage() {
             type="button"
             className="btn primary"
             onClick={mark}
-            disabled={done || draft.trim().split(/\s+/).filter(Boolean).length < 40}
+            disabled={done || words < 40}
           >
             {done ? "Marqué comme fait ✓" : "Marquer comme fait"}
           </button>
         </div>
 
-        {showModel && (
-          <pre className="model-box">{prompt.modelStart}</pre>
-        )}
+        {showModel && <pre className="model-box">{prompt.modelStart}</pre>}
 
         <AgentPanel
           module="schreiben"

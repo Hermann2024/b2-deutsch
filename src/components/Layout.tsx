@@ -1,6 +1,7 @@
 import { NavLink, Outlet } from "react-router-dom";
 import {
   BookOpen,
+  ClipboardCheck,
   Headphones,
   Home,
   MessageCircle,
@@ -17,6 +18,7 @@ const NAV = [
   { to: "/horen", label: "Hören", short: "Hören", icon: Headphones },
   { to: "/schreiben", label: "Schreiben", short: "Write", icon: PenLine },
   { to: "/sprechen", label: "Sprechen", short: "Oral", icon: MessageCircle },
+  { to: "/examen", label: "Examen", short: "Exam", icon: ClipboardCheck },
   { to: "/progres", label: "Progrès", short: "XP", icon: Trophy },
 ];
 

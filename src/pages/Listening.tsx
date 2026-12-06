@@ -1,18 +1,53 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Headphones, Pause, Play } from "lucide-react";
 import { AgentPanel } from "../components/AgentPanel";
+import { ItemBrowser } from "../components/ItemBrowser";
 import { LISTENING } from "../data/listening";
-import { loadProgress, markDone, saveProgress } from "../lib/progress";
+import {
+  loadProgress,
+  markQuizItem,
+  saveProgress,
+} from "../lib/progress";
+import { shuffle, shuffleMcq } from "../lib/shuffle";
+
+type Filter = "all" | "todo" | "done" | "review" | "random";
 
 export function ListeningPage() {
-  const [id, setId] = useState(LISTENING[0].id);
+  const [filter, setFilter] = useState<Filter>("all");
+  const [seed, setSeed] = useState(0);
+  const progress = loadProgress();
+
+  const pool = useMemo(() => {
+    let list = [...LISTENING];
+    if (filter === "todo") list = list.filter((h) => !progress.listeningDone.includes(h.id));
+    if (filter === "done") list = list.filter((h) => progress.listeningDone.includes(h.id));
+    if (filter === "review")
+      list = list.filter((h) => (progress.listeningWrong || []).includes(h.id));
+    if (filter === "random") list = shuffle(list);
+    return list;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [filter, seed]);
+
+  const [id, setId] = useState(pool[0]?.id || LISTENING[0].id);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
-  const [showScript, setShowScript] = useState(false);
+  const [listened, setListened] = useState(false);
   const [speaking, setSpeaking] = useState(false);
+  const [rate, setRate] = useState(0.92);
   const utterRef = useRef<SpeechSynthesisUtterance | null>(null);
 
-  const item = LISTENING.find((x) => x.id === id)!;
+  const item = LISTENING.find((x) => x.id === id) || LISTENING[0];
+
+  const questions = useMemo(
+    () => item.questions.map((q) => shuffleMcq(q)),
+    // reshuffle when item changes
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [item.id, seed]
+  );
+
+  useEffect(() => {
+    if (!pool.find((x) => x.id === id) && pool[0]) setId(pool[0].id);
+  }, [pool, id]);
 
   useEffect(() => {
     return () => {
@@ -27,17 +62,20 @@ export function ListeningPage() {
 
   const play = () => {
     if (!window.speechSynthesis) {
-      setShowScript(true);
+      setListened(true);
       return;
     }
     stop();
     const u = new SpeechSynthesisUtterance(item.script);
     u.lang = "de-DE";
-    u.rate = 0.92;
+    u.rate = rate;
     const voices = window.speechSynthesis.getVoices();
     const de = voices.find((v) => v.lang.startsWith("de"));
     if (de) u.voice = de;
-    u.onend = () => setSpeaking(false);
+    u.onend = () => {
+      setSpeaking(false);
+      setListened(true);
+    };
     u.onerror = () => setSpeaking(false);
     utterRef.current = u;
     setSpeaking(true);
@@ -49,18 +87,32 @@ export function ListeningPage() {
     setId(nextId);
     setAnswers({});
     setSubmitted(false);
-    setShowScript(false);
+    setListened(false);
+  };
+
+  const onFilter = (f: Filter) => {
+    setFilter(f);
+    setSeed((s) => s + 1);
+    setAnswers({});
+    setSubmitted(false);
+    setListened(false);
   };
 
   const submit = () => {
     setSubmitted(true);
-    const allOk = item.questions.every((q) => answers[q.id] === q.correct);
-    saveProgress(
-      markDone(loadProgress(), "listeningDone", item.id, allOk ? 12 : 4)
-    );
+    const allOk = questions.every((q) => answers[q.id] === q.correct);
+    saveProgress(markQuizItem(loadProgress(), "listening", item.id, allOk));
   };
 
-  const score = item.questions.filter((q) => answers[q.id] === q.correct).length;
+  const score = questions.filter((q) => answers[q.id] === q.correct).length;
+
+  const browserItems = pool.map((h) => ({
+    id: h.id,
+    label: h.title,
+    meta: h.type,
+    done: progress.listeningDone.includes(h.id),
+    wrong: (progress.listeningWrong || []).includes(h.id),
+  }));
 
   return (
     <div className="page">
@@ -68,22 +120,19 @@ export function ListeningPage() {
         <p className="eyebrow">Hören</p>
         <h1>Compréhension orale</h1>
         <p className="lead">
-          Écoute (synthèse vocale DE), puis réponds — comme à l’examen.
+          Écoute d’abord — le script reste masqué jusqu’à la correction (comme à
+          l’examen).
         </p>
       </header>
 
-      <div className="chips">
-        {LISTENING.map((h) => (
-          <button
-            key={h.id}
-            type="button"
-            className={`chip ${id === h.id ? "on" : ""}`}
-            onClick={() => change(h.id)}
-          >
-            {h.title}
-          </button>
-        ))}
-      </div>
+      <ItemBrowser
+        items={browserItems}
+        currentId={id}
+        onChange={change}
+        filter={filter}
+        onFilter={onFilter}
+        showReview
+      />
 
       <article className="quiz-card">
         <span className="tag">
@@ -109,20 +158,42 @@ export function ListeningPage() {
               </>
             )}
           </button>
-          <button
-            type="button"
-            className="btn ghost"
-            onClick={() => setShowScript((s) => !s)}
-          >
-            {showScript ? "Masquer le script" : "Voir le script"}
-          </button>
+          <div className="chips">
+            {[
+              [0.75, "Lent"],
+              [0.92, "Normal"],
+              [1.05, "Rapide"],
+            ].map(([r, label]) => (
+              <button
+                key={String(r)}
+                type="button"
+                className={`chip ${rate === r ? "on" : ""}`}
+                onClick={() => setRate(Number(r))}
+              >
+                {label as string}
+              </button>
+            ))}
+          </div>
         </div>
 
-        {showScript && <pre className="model-box">{item.script}</pre>}
+        {!submitted && (
+          <p className="tip-inline">
+            {listened
+              ? "Tu as écouté — réponds sans lire le script."
+              : "Écoute au moins une fois avant de répondre."}
+          </p>
+        )}
+
+        {submitted && (
+          <>
+            <h3>Script</h3>
+            <pre className="model-box">{item.script}</pre>
+          </>
+        )}
       </article>
 
       <div className="quiz-stack">
-        {item.questions.map((q, qi) => (
+        {questions.map((q, qi) => (
           <article key={q.id} className="quiz-card compact">
             <h3>
               {qi + 1}. {q.question}
@@ -137,7 +208,7 @@ export function ListeningPage() {
                 } else if (answers[q.id] === oi) cls += " selected";
                 return (
                   <button
-                    key={opt}
+                    key={`${q.id}-${oi}`}
                     type="button"
                     className={cls}
                     onClick={() =>
@@ -157,7 +228,9 @@ export function ListeningPage() {
         <button
           type="button"
           className="btn primary block"
-          disabled={item.questions.some((q) => answers[q.id] === undefined)}
+          disabled={
+            !listened || questions.some((q) => answers[q.id] === undefined)
+          }
           onClick={submit}
         >
           Corriger
@@ -165,14 +238,14 @@ export function ListeningPage() {
       ) : (
         <>
           <div className="result-banner">
-            Score : {score}/{item.questions.length}
+            Score : {score}/{questions.length}
           </div>
           <AgentPanel
             module="horen"
             label="Analyser mes erreurs (agent)"
             getText={() =>
               `Script:\n${item.script}\n\n` +
-              item.questions
+              questions
                 .map((q, i) => {
                   const mine = q.options[answers[q.id]];
                   const good = q.options[q.correct];
@@ -182,7 +255,7 @@ export function ListeningPage() {
             }
             context={{
               title: item.title,
-              explanation: `Audio ${item.title}. Score ${score}/${item.questions.length}.`,
+              explanation: `Audio ${item.title}. Score ${score}/${questions.length}.`,
             }}
           />
         </>

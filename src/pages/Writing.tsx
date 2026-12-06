@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { AgentPanel } from "../components/AgentPanel";
 import { WRITING } from "../data/writing";
 import { loadProgress, markDone, saveProgress } from "../lib/progress";
 
@@ -96,6 +97,19 @@ export function WritingPage() {
         {showModel && (
           <pre className="model-box">{prompt.modelStart}</pre>
         )}
+
+        <AgentPanel
+          module="schreiben"
+          getText={() => draft}
+          minChars={40}
+          label="Corriger mon texte (agent)"
+          context={{
+            type: prompt.type,
+            title: prompt.title,
+            situation: prompt.situation,
+            points: prompt.points,
+          }}
+        />
       </article>
     </div>
   );

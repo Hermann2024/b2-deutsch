@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { AgentPanel } from "../components/AgentPanel";
 import { SPEAKING } from "../data/speaking";
 import { loadProgress, markDone, saveProgress } from "../lib/progress";
 
@@ -6,6 +7,7 @@ export function SpeakingPage() {
   const [id, setId] = useState(SPEAKING[0].id);
   const [seconds, setSeconds] = useState(0);
   const [running, setRunning] = useState(false);
+  const [notes, setNotes] = useState("");
   const [doneIds, setDoneIds] = useState(() => loadProgress().speakingDone);
   const topic = SPEAKING.find((s) => s.id === id)!;
   const done = doneIds.includes(id);
@@ -37,6 +39,7 @@ export function SpeakingPage() {
               setId(s.id);
               setSeconds(0);
               setRunning(false);
+              setNotes("");
             }}
           >
             {s.titleFr}
@@ -97,6 +100,30 @@ export function SpeakingPage() {
             </li>
           ))}
         </ul>
+
+        <label className="field-label" htmlFor="speak-notes">
+          Notes / ce que tu dirais (en allemand)
+        </label>
+        <textarea
+          id="speak-notes"
+          className="draft"
+          rows={6}
+          value={notes}
+          onChange={(e) => setNotes(e.target.value)}
+          placeholder="Schreib auf, was du sagen würdest…"
+        />
+
+        <AgentPanel
+          module="sprechen"
+          getText={() => notes}
+          minChars={20}
+          label="Corriger mon oral (agent)"
+          context={{
+            title: topic.title,
+            monologue: topic.monologue,
+            tip: topic.tip,
+          }}
+        />
 
         <button
           type="button"

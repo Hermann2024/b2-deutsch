@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { AgentPanel } from "../components/AgentPanel";
 import { READING } from "../data/reading";
 import { loadProgress, markDone, saveProgress } from "../lib/progress";
 
@@ -98,9 +99,28 @@ export function ReadingPage() {
           Corriger
         </button>
       ) : (
-        <div className="result-banner">
-          Score : {score}/{text.questions.length}
-        </div>
+        <>
+          <div className="result-banner">
+            Score : {score}/{text.questions.length}
+          </div>
+          <AgentPanel
+            module="lesen"
+            label="Analyser mes erreurs (agent)"
+            getText={() =>
+              text.questions
+                .map((q, i) => {
+                  const mine = q.options[answers[q.id]];
+                  const good = q.options[q.correct];
+                  return `${i + 1}. ${q.question}\nMa réponse: ${mine}\nCorrect: ${good}`;
+                })
+                .join("\n\n")
+            }
+            context={{
+              title: text.title,
+              explanation: `Texte: ${text.title}. Score ${score}/${text.questions.length}.`,
+            }}
+          />
+        </>
       )}
     </div>
   );

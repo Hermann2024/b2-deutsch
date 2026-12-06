@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { AgentPanel } from "../components/AgentPanel";
 import { GRAMMAR, GRAMMAR_TOPICS } from "../data/grammar";
 import { loadProgress, markGrammar, saveProgress } from "../lib/progress";
 
@@ -98,6 +99,19 @@ export function GrammarPage() {
           {picked !== null && (
             <div className="explain">
               <p>{q.explanation}</p>
+              <AgentPanel
+                module="grammaire"
+                getText={() =>
+                  `Frage: ${q.prompt}\nMeine Antwort: ${q.options[picked]}\nRichtig: ${q.options[q.correct]}\nErklärung: ${q.explanation}`
+                }
+                label="Expliquer avec l’agent"
+                context={{
+                  userAnswer: q.options[picked],
+                  correctAnswer: q.options[q.correct],
+                  explanation: q.explanation,
+                  topic: q.topic,
+                }}
+              />
               <button type="button" className="btn primary" onClick={next}>
                 Suivant →
               </button>

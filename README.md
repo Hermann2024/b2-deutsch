@@ -11,6 +11,16 @@ Appliation d’entraînement **Goethe / telc Deutsch B2** pour révisions quotid
 - **Schreiben** — 24 sujets Forum / E-Mail / Stellungnahme
 - **Sprechen** — 24 thèmes + timer
 - **Fortschritt** — XP, série de jours, suivi local
+- **Agent de correction** — sur tous les volets (local B2 ; IA si clé API)
+
+## Agent (optionnel IA)
+
+Sans clé : correction locale (connecteurs, registre, longueur, conseils B2).
+
+Avec IA plus fine, sur Render ajoute une variable d’environnement :
+
+- `GROQ_API_KEY` (recommandé, gratuit) **ou** `OPENAI_API_KEY`
+- optionnel : `CORRECT_MODEL`, `CORRECT_API_URL`
 
 ## Lancer
 

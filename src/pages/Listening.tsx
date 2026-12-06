@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Headphones, Pause, Play } from "lucide-react";
+import { AgentPanel } from "../components/AgentPanel";
 import { LISTENING } from "../data/listening";
 import { loadProgress, markDone, saveProgress } from "../lib/progress";
 
@@ -162,9 +163,29 @@ export function ListeningPage() {
           Corriger
         </button>
       ) : (
-        <div className="result-banner">
-          Score : {score}/{item.questions.length}
-        </div>
+        <>
+          <div className="result-banner">
+            Score : {score}/{item.questions.length}
+          </div>
+          <AgentPanel
+            module="horen"
+            label="Analyser mes erreurs (agent)"
+            getText={() =>
+              `Script:\n${item.script}\n\n` +
+              item.questions
+                .map((q, i) => {
+                  const mine = q.options[answers[q.id]];
+                  const good = q.options[q.correct];
+                  return `${i + 1}. ${q.question}\nMa réponse: ${mine}\nCorrect: ${good}`;
+                })
+                .join("\n\n")
+            }
+            context={{
+              title: item.title,
+              explanation: `Audio ${item.title}. Score ${score}/${item.questions.length}.`,
+            }}
+          />
+        </>
       )}
     </div>
   );

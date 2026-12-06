@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { AgentPanel } from "../components/AgentPanel";
 import { VOCAB, VOCAB_TOPICS } from "../data/vocab";
 import {
   dueVocabIds,
@@ -110,6 +111,18 @@ export function VocabPage() {
           <p className="center muted">
             Carte {(index % pool.length) + 1} / {pool.length} · {card.topic}
           </p>
+
+          <AgentPanel
+            module="vocab"
+            getText={() =>
+              `Wort: ${card.de}\nFR: ${card.fr}\nBeispiel: ${card.example}\n(${card.exampleFr})\nThema: ${card.topic}`
+            }
+            label="Astuces agent sur ce mot"
+            context={{
+              correctAnswer: card.de,
+              explanation: `Traduction : ${card.fr}. Exemple : ${card.example}`,
+            }}
+          />
         </>
       ) : (
         <p className="empty">Aucun mot dans ce thème.</p>

@@ -150,9 +150,7 @@ export function localCorrect({ module, text, context = {} }) {
     }
   }
 
-  // Simple surface checks
   if (/\bweil\b.+\./i.test(raw) && !/weil[^.]+\b(bin|ist|sind|habe|hat|kann|muss|will|soll|darf|möchte)\b/i.test(raw)) {
-    // soft hint only
     tips.push("Rappel : après „weil“, le verbe conjugué va à la fin de la subordonnée.");
   }
   if (/\b(ich denke dass|ich glaube dass)\b/i.test(raw)) {
@@ -199,6 +197,16 @@ export function localCorrect({ module, text, context = {} }) {
   };
 }
 
+function parseJsonLoose(content) {
+  try {
+    return JSON.parse(content);
+  } catch {
+    const match = String(content).match(/\{[\s\S]*\}/);
+    if (match) return JSON.parse(match[0]);
+    throw new Error("Invalid JSON from model");
+  }
+}
+
 export async function llmCorrect(payload) {
   const key =
     process.env.CORRECT_API_KEY ||
@@ -208,19 +216,33 @@ export async function llmCorrect(payload) {
 
   const base =
     process.env.CORRECT_API_URL ||
-    (process.env.GROQ_API_KEY
+    (process.env.GROQ_API_KEY && !process.env.OPENAI_API_KEY
       ? "https://api.groq.com/openai/v1"
       : "https://api.openai.com/v1");
   const model =
     process.env.CORRECT_MODEL ||
-    (process.env.GROQ_API_KEY ? "llama-3.3-70b-versatile" : "gpt-4o-mini");
+    (process.env.GROQ_API_KEY && !process.env.OPENAI_API_KEY
+      ? "llama-3.3-70b-versatile"
+      : "gpt-4o-mini");
 
   const { module, text, context = {} } = payload;
   const system = `Tu es un examinateur Goethe/telc Deutsch B2 bienveillant.
 Réponds en FRANÇAIS, concis et actionnable.
-Retourne UNIQUEMENT un JSON valide:
+Retourne UNIQUEMENT un JSON valide avec exactement ces clés:
 {"score":0-100,"summary":"...","strengths":["..."],"corrections":["..."],"tips":["..."],"improved":"version allemande améliorée courte ou vide"}
 Module: ${module}. Contexte: ${JSON.stringify(context).slice(0, 1200)}`;
+
+  const body = {
+    model,
+    temperature: 0.3,
+    messages: [
+      { role: "system", content: system },
+      { role: "user", content: String(text || "").slice(0, 4000) || "(pas de texte)" },
+    ],
+  };
+
+  // Groq/OpenAI json mode when available
+  body.response_format = { type: "json_object" };
 
   const res = await fetch(`${base}/chat/completions`, {
     method: "POST",
@@ -228,24 +250,38 @@ Module: ${module}. Contexte: ${JSON.stringify(context).slice(0, 1200)}`;
       Authorization: `Bearer ${key}`,
       "Content-Type": "application/json",
     },
-    body: JSON.stringify({
-      model,
-      temperature: 0.3,
-      messages: [
-        { role: "system", content: system },
-        { role: "user", content: String(text || "").slice(0, 4000) },
-      ],
-      response_format: { type: "json_object" },
-    }),
+    body: JSON.stringify(body),
   });
 
   if (!res.ok) {
-    const err = await res.text();
-    throw new Error(`LLM error ${res.status}: ${err.slice(0, 200)}`);
+    // retry without response_format (some models reject it)
+    const retryBody = { ...body };
+    delete retryBody.response_format;
+    const retry = await fetch(`${base}/chat/completions`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${key}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(retryBody),
+    });
+    if (!retry.ok) {
+      const err = await retry.text();
+      throw new Error(`LLM error ${retry.status}: ${err.slice(0, 300)}`);
+    }
+    const data = await retry.json();
+    const content = data.choices?.[0]?.message?.content || "{}";
+    const parsed = parseJsonLoose(content);
+    return normalizeLlm(parsed);
   }
+
   const data = await res.json();
   const content = data.choices?.[0]?.message?.content || "{}";
-  const parsed = JSON.parse(content);
+  const parsed = parseJsonLoose(content);
+  return normalizeLlm(parsed);
+}
+
+function normalizeLlm(parsed) {
   return {
     ok: true,
     mode: "llm",

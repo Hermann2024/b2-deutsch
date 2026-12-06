@@ -32,13 +32,16 @@ app.post("/api/agent/correct", async (req, res) => {
     const context = req.body?.context || {};
 
     let result = null;
+    let llmError = "";
     try {
       result = await llmCorrect({ module, text, context });
     } catch (err) {
-      console.error("LLM correct failed, fallback local:", err.message);
+      llmError = err.message || String(err);
+      console.error("LLM correct failed, fallback local:", llmError);
     }
     if (!result) {
       result = localCorrect({ module, text, context });
+      if (llmError) result.llmError = llmError.slice(0, 180);
     }
     res.json(result);
   } catch (err) {

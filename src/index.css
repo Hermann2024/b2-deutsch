@@ -811,6 +811,35 @@ svg {
   font-size: 0.85rem;
 }
 
+.draft-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  margin-top: 0.85rem;
+}
+
+.draft-head .field-label {
+  margin: 0;
+}
+
+.draft-count {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.draft-count.ok {
+  color: var(--mint);
+}
+
+.draft-count.at-limit {
+  color: #b45309;
+  font-weight: 650;
+}
+
 .draft,
 .item-select {
   width: 100%;
@@ -832,6 +861,12 @@ svg {
 .draft {
   resize: vertical;
   min-height: 10rem;
+}
+
+.draft-xl {
+  min-height: 18rem;
+  line-height: 1.55;
+  font-size: 1rem;
 }
 
 .model-box {

@@ -1,0 +1,338 @@
+export type ReadingQuestion = {
+  id: string;
+  question: string;
+  questionFr: string;
+  options: string[];
+  correct: number;
+};
+
+export type ReadingText = {
+  id: string;
+  title: string;
+  level: "B2";
+  text: string;
+  questions: ReadingQuestion[];
+};
+
+export const READING: ReadingText[] = [
+  {
+    id: "r1",
+    title: "Homeoffice — Fluch oder Segen?",
+    level: "B2",
+    text: `Seit der Corona-Pandemie hat sich die Arbeitswelt stark verändert. Viele Unternehmen bieten ihren Mitarbeitern die Möglichkeit, ganz oder teilweise von zu Hause aus zu arbeiten. Für die einen bedeutet das mehr Flexibilität und weniger Stress durch den Arbeitsweg. Sie können ihre Zeit freier einteilen und Beruf und Familie besser vereinbaren.
+
+Andere dagegen vermissen den direkten Kontakt zu den Kollegen. Sie klagen über Isolation und die Schwierigkeit, Arbeit und Freizeit klar zu trennen. Studien zeigen, dass die Produktivität im Homeoffice oft gleich bleibt oder sogar steigt — vorausgesetzt, die technischen Voraussetzungen stimmen und die Kommunikation im Team gut organisiert ist.
+
+Experten raten zu einem hybriden Modell: einige Tage im Büro, einige Tage zu Hause. So können die Vorteile beider Welten genutzt werden. Entscheidend sei, so die Forscher, dass die Mitarbeitenden selbst mitentscheiden dürfen, wann und wo sie arbeiten.`,
+    questions: [
+      { id: "r1q1", question: "Was ist ein Vorteil des Homeoffice laut Text?", questionFr: "Quel avantage est cité ?", options: ["Mehr Flexibilität und weniger Pendelstress", "Mehr direkte Kontakte", "Weniger technische Probleme", "Höhere Gehälter"], correct: 0 },
+      { id: "r1q2", question: "Worüber klagen manche Mitarbeiter?", questionFr: "De quoi se plaignent certains ?", options: ["Von Isolation und fehlender Trennung Arbeit/Freizeit", "Von zu vielen Meetings", "Von zu hohen Mieten", "Von zu wenig Arbeit"], correct: 0 },
+      { id: "r1q3", question: "Was empfehlen die Experten?", questionFr: "Que recommandent les experts ?", options: ["Ein hybrides Modell mit Mitbestimmung", "Nur noch im Büro zu arbeiten", "Homeoffice abzuschaffen", "Nur junge Mitarbeiter im Homeoffice"], correct: 0 },
+      { id: "r1q4", question: "Wann steigt die Produktivität laut Text eher?", questionFr: "Quand la productivité augmente-t-elle plutôt ?", options: ["Wenn Technik und Kommunikation stimmen", "Wenn niemand im Team spricht", "Wenn man nie ins Büro geht", "Wenn Überstunden Pflicht sind"], correct: 0 },
+    ],
+  },
+  {
+    id: "r2",
+    title: "Plastikvermeidung im Alltag",
+    level: "B2",
+    text: `Jedes Jahr gelangen Millionen Tonnen Plastik in die Meere. Viele Verbraucher möchten ihren Beitrag zur Umwelt leisten, wissen aber nicht, wo sie anfangen sollen. Dabei gibt es einfache Möglichkeiten: Mehrwegbecher statt Einwegbecher, Stoffbeutel statt Plastiktüten und unverpackte Lebensmittel auf dem Markt.
+
+Supermärkte reagieren inzwischen auf die Nachfrage. Immer mehr Geschäfte bieten Unverpackt-Stationen und Pfandsysteme an. Dennoch bleibt Kritik: Bio-Produkte sind oft teurer, und nicht jeder hat Zeit oder Geld für den nachhaltigen Einkauf.
+
+Umweltorganisationen fordern deshalb klarere Gesetze. Ein Verbot bestimmter Einwegprodukte allein reiche nicht aus. Notwendig seien bessere Recyclingstrukturen und die Verantwortung der Hersteller. Jeder Einzelne könne trotzdem etwas bewirken — auch kleine Schritte zählen.`,
+    questions: [
+      { id: "r2q1", question: "Welche Alltagsmaßnahme wird genannt?", questionFr: "Quelle mesure quotidienne ?", options: ["Stoffbeutel statt Plastiktüten", "Nur online einkaufen", "Kein Obst kaufen", "Täglich Auto fahren"], correct: 0 },
+      { id: "r2q2", question: "Was kritisieren manche Menschen?", questionFr: "Que critiquent certains ?", options: ["Nachhaltige Produkte sind oft teurer", "Es gibt zu viele Unverpackt-Läden", "Recycling ist verboten", "Plastik ist zu billig"], correct: 0 },
+      { id: "r2q3", question: "Was fordern Umweltorganisationen?", questionFr: "Que demandent les ONG ?", options: ["Bessere Gesetze, Recycling und Herstellerverantwortung", "Dass niemand mehr kauft", "Nur Bio zu verbieten", "Mehr Plastikproduktion"], correct: 0 },
+      { id: "r2q4", question: "Welche Haltung vertritt der Text am Ende?", questionFr: "Quelle attitude à la fin ?", options: ["Auch kleine Schritte einzelner Personen zählen", "Nur die Politik kann etwas ändern", "Verbraucher können nichts tun", "Recycling ist nutzlos"], correct: 0 },
+    ],
+  },
+  {
+    id: "r3",
+    title: "Sprachenlernen im Erwachsenenalter",
+    level: "B2",
+    text: `Viele Erwachsene glauben, Sprachen könne man nur als Kind richtig lernen. Neuere Forschungen widersprechen diesem Mythos. Zwar lernen Kinder Aussprache oft leichter, doch Erwachsene bringen wichtige Vorteile mit: Strategie, Motivation und die Fähigkeit, Grammatik bewusst zu verstehen.
+
+Entscheidend ist die regelmäßige Praxis. Wer jeden Tag nur 20 Minuten übt, macht langfristig mehr Fortschritte als jemand, der einmal pro Woche stundenlang lernt. Auch der Austausch mit anderen Lernenden oder Muttersprachlern hilft enorm.
+
+Apps und Online-Kurse haben das Lernen demokratisiert. Allerdings ersetzen sie den echten Kontakt nicht vollständig. Die besten Ergebnisse entstehen, wenn digitale Tools mit Gesprächen, Lesen und Schreiben kombiniert werden. Fehler sind dabei kein Rückschritt — sie sind Teil des Lernprozesses.`,
+    questions: [
+      { id: "r3q1", question: "Was sagt der Text über Erwachsene?", questionFr: "Que dit le texte sur les adultes ?", options: ["Sie haben Vorteile wie Strategie und Motivation", "Sie können keine Sprachen mehr lernen", "Sie lernen Aussprache immer besser", "Sie brauchen keine Übung"], correct: 0 },
+      { id: "r3q2", question: "Welche Methode gilt als besonders wirksam?", questionFr: "Quelle méthode est efficace ?", options: ["Tägliche kurze Übungseinheiten", "Nur einmal pro Woche intensiv", "Nur Apps ohne Sprechen", "Grammatik ignorieren"], correct: 0 },
+      { id: "r3q3", question: "Wie sollen digitale Tools eingesetzt werden?", questionFr: "Comment utiliser les outils numériques ?", options: ["In Kombination mit Gespräch, Lesen und Schreiben", "Als alleinige Methode", "Nur für Kinder", "Gar nicht"], correct: 0 },
+      { id: "r3q4", question: "Wie werden Fehler bewertet?", questionFr: "Comment les erreurs sont-elles vues ?", options: ["Als Teil des Lernprozesses", "Als Beweis für Versagen", "Als Grund aufzuhören", "Als unwichtig"], correct: 0 },
+    ],
+  },
+  {
+    id: "r4",
+    title: "Wohnen in der Großstadt",
+    level: "B2",
+    text: `In deutschen Großstädten steigen die Mieten seit Jahren. Besonders junge Menschen und Familien haben Schwierigkeiten, eine bezahlbare Wohnung zu finden. Manche ziehen deshalb in die Vororte oder sogar in kleinere Städte. Andere teilen sich eine Wohnung in einer WG, um Kosten zu sparen.
+
+Die Politik diskutiert verschiedene Lösungen: Mietpreisbremsen, mehr sozialen Wohnungsbau und die Umwandlung von Büroflächen in Wohnraum. Kritiker argumentieren, dass Vorschriften allein nicht ausreichen, wenn zu wenig gebaut wird.
+
+Trotz hoher Kosten bleiben Großstädte attraktiv: bessere Jobchancen, kulturelles Angebot und öffentliche Verkehrsmittel. Viele Menschen nehmen die teure Miete in Kauf, weil sie die Vorteile des urbanen Lebens nicht missen möchten.`,
+    questions: [
+      { id: "r4q1", question: "Warum ziehen manche aus der Großstadt?", questionFr: "Pourquoi quitter la grande ville ?", options: ["Wegen zu hoher Mieten", "Wegen zu vieler Parks", "Weil es keine Jobs gibt", "Weil Wohnungen verboten sind"], correct: 0 },
+      { id: "r4q2", question: "Welche Maßnahme wird genannt?", questionFr: "Quelle mesure est citée ?", options: ["Sozialer Wohnungsbau und Mietpreisbremse", "Verbot von WGs", "Abschaffung des ÖPNV", "Nur Büros bauen"], correct: 0 },
+      { id: "r4q3", question: "Warum bleiben Städte attraktiv?", questionFr: "Pourquoi restent-elles attrayantes ?", options: ["Wegen Jobs, Kultur und Verkehr", "Wegen niedriger Mieten", "Weil niemand dort wohnt", "Weil es keine Probleme gibt"], correct: 0 },
+      { id: "r4q4", question: "Was sagen Kritiker zu Vorschriften?", questionFr: "Que disent les critiques ?", options: ["Sie reichen nicht, wenn zu wenig gebaut wird", "Sie lösen alles sofort", "Sie sind überflüssig", "Sie senken automatisch die Mieten"], correct: 0 },
+    ],
+  },
+  {
+    id: "r5",
+    title: "Sport im Beruf",
+    level: "B2",
+    text: `Immer mehr Firmen bieten ihren Mitarbeitenden Sportangebote an: Yogakurse in der Mittagspause, Firmenläufe oder Zuschüsse fürs Fitnessstudio. Die Idee dahinter: Wer sich bewegt, ist gesünder, motivierter und fällt seltener aus.
+
+Studien bestätigen positive Effekte — allerdings nur, wenn das Angebot wirklich genutzt wird. Manche Beschäftigte haben so viel Arbeit, dass sie die Kurse nicht wahrnehmen können. Andere fühlen sich unter Druck gesetzt, „fit“ wirken zu müssen.
+
+Personalverantwortliche betonen deshalb, dass Sportangebote freiwillig bleiben müssen. Sinnvoller sei ein Gesamtkonzept: ergonomische Arbeitsplätze, realistische Arbeitszeiten und echte Pausen. Sport allein ersetze keine gesunde Arbeitskultur.`,
+    questions: [
+      { id: "r5q1", question: "Warum bieten Firmen Sport an?", questionFr: "Pourquoi les entreprises proposent-elles du sport ?", options: ["Für Gesundheit, Motivation und weniger Ausfälle", "Um Gehälter zu senken", "Weil es gesetzlich Pflicht ist", "Nur für Führungskräfte"], correct: 0 },
+      { id: "r5q2", question: "Welches Problem wird genannt?", questionFr: "Quel problème est cité ?", options: ["Manche haben keine Zeit für die Kurse", "Es gibt zu viele Studios", "Sport ist verboten", "Niemand mag Yoga"], correct: 0 },
+      { id: "r5q3", question: "Was fordern Personalverantwortliche?", questionFr: "Que demandent les RH ?", options: ["Freiwilligkeit und ein Gesamtkonzept", "Pflichtsport jeden Tag", "Abschaffung aller Pausen", "Nur Online-Fitness"], correct: 0 },
+      { id: "r5q4", question: "Was ersetzt Sport laut Text nicht?", questionFr: "Que le sport ne remplace-t-il pas ?", options: ["Eine gesunde Arbeitskultur", "Das Fitnessstudio", "Firmenläufe", "Mittagsyoga"], correct: 0 },
+    ],
+  },
+  {
+    id: "r6",
+    title: "Offline-Zeiten",
+    level: "B2",
+    text: `Viele Menschen checken ihr Smartphone über 100 Mal am Tag. Nachrichten, soziale Medien und berufliche E-Mails erzeugen das Gefühl, ständig erreichbar sein zu müssen. Psychologen warnen vor Dauerstress und Schlafproblemen.
+
+Deshalb experimentieren immer mehr Personen mit digitalen Auszeiten: ein Abend ohne Handy, ein Wochenende offline oder Apps, die die Nutzungszeit begrenzen. Erste Erfahrungen zeigen: Wer bewusst pausiert, fühlt sich oft konzentrierter und entspannter.
+
+Kritiker halten solche Maßnahmen für unrealistisch, besonders im Beruf. Wer Kunden betreut oder im Schichtdienst arbeitet, kann sich nicht einfach abmelden. Wichtiger sei deshalb eine klare Trennung: feste Zeiten für Erreichbarkeit und echte Erholungsphasen.`,
+    questions: [
+      { id: "r6q1", question: "Worauf weisen Psychologen hin?", questionFr: "Que signalent les psychologues ?", options: ["Auf Dauerstress und Schlafprobleme", "Auf mehr Produktivität durch Smartphones", "Auf weniger Nachrichten", "Auf kostenlose Apps"], correct: 0 },
+      { id: "r6q2", question: "Was bewirken Offline-Zeiten oft?", questionFr: "Que provoquent souvent les temps offline ?", options: ["Mehr Konzentration und Entspannung", "Mehr Stress", "Schlechtere Noten", "Weniger Freunde"], correct: 0 },
+      { id: "r6q3", question: "Warum sind Auszeiten im Beruf schwierig?", questionFr: "Pourquoi c’est difficile au travail ?", options: ["Weil manche ständig erreichbar sein müssen", "Weil Handys verboten sind", "Weil es kein Internet gibt", "Weil niemand E-Mails schreibt"], correct: 0 },
+      { id: "r6q4", question: "Welche Lösung wird vorgeschlagen?", questionFr: "Quelle solution est proposée ?", options: ["Klare Zeiten für Erreichbarkeit und Erholung", "Nie wieder Smartphone nutzen", "Nur nachts arbeiten", "Alle Apps löschen"], correct: 0 },
+    ],
+  },
+  {
+    id: "r7",
+    title: "Ehrenamt in Deutschland",
+    level: "B2",
+    text: `Millionen Menschen in Deutschland engagieren sich ehrenamtlich: in Sportvereinen, bei der Feuerwehr, in Nachbarschaftshilfe oder Kulturprojekten. Ohne dieses Engagement würden viele Angebote gar nicht existieren.
+
+Dennoch sinkt in manchen Bereichen die Zahl der Freiwilligen. Junge Leute haben oft wenig Zeit neben Ausbildung und Job. Andere wissen nicht, wo sie mitmachen können. Organisationen reagieren mit flexibleren Formaten: kurze Projekte statt jahrelanger Verpflichtung, digitale Koordination und bessere Anerkennung.
+
+Die Politik diskutiert sogar Anreize wie Freistellungen oder kleine Aufwandsentschädigungen. Wichtiger als Geld sei jedoch, so Experten, dass Ehrenamt sichtbar und wertgeschätzt wird — in der Schule, im Betrieb und in der Öffentlichkeit.`,
+    questions: [
+      { id: "r7q1", question: "Warum ist Ehrenamt wichtig?", questionFr: "Pourquoi le bénévolat est-il important ?", options: ["Viele Angebote existieren sonst nicht", "Es ersetzt alle Berufe", "Es ist Pflicht für alle", "Es bringt immer ein Gehalt"], correct: 0 },
+      { id: "r7q2", question: "Warum sinkt die Zahl der Freiwilligen teils?", questionFr: "Pourquoi le nombre baisse-t-il ?", options: ["Wegen Zeitmangels und fehlender Orientierung", "Weil Vereine verboten wurden", "Weil niemand Sport mag", "Weil es zu viel Geld gibt"], correct: 0 },
+      { id: "r7q3", question: "Wie reagieren Organisationen?", questionFr: "Comment réagissent les organisations ?", options: ["Mit flexibleren, kürzeren Formaten", "Mit weniger Projekten", "Mit höheren Beiträgen", "Mit Verboten"], correct: 0 },
+      { id: "r7q4", question: "Was ist laut Experten besonders wichtig?", questionFr: "Qu’est-ce qui compte surtout ?", options: ["Sichtbarkeit und Wertschätzung", "Nur Geld", "Weniger Schulen", "Keine Betriebe"], correct: 0 },
+    ],
+  },
+  {
+    id: "r8",
+    title: "Lebensmittelverschwendung",
+    level: "B2",
+    text: `In Deutschland landen jährlich Millionen Tonnen Lebensmittel im Müll — oft obwohl sie noch genießbar sind. Gründe sind falsche Lagerung, zu große Einkäufe und das Mindesthaltbarkeitsdatum, das viele zu streng interpretieren.
+
+Supermärkte und Apps versuchen gegenzusteuern: reduzierte Waren kurz vor Ablauf, Foodsharing und Spenden an Tafeln. Auch in Haushalten hilft Planung: Einkaufslisten, Reste verwerten und richtig kühlen.
+
+Experten fordern klarere Kennzeichnung und Bildungsangebote. Wer versteht, dass „mindestens haltbar bis“ nicht automatisch „giftig ab“ bedeutet, wirft weniger weg. Jeder Euro, der nicht im Müll landet, entlastet außerdem den Geldbeutel.`,
+    questions: [
+      { id: "r8q1", question: "Warum werden Lebensmittel oft weggeworfen?", questionFr: "Pourquoi jette-t-on souvent la nourriture ?", options: ["Falsche Lagerung, zu große Einkäufe, Datum falsch verstanden", "Weil Essen verboten ist", "Weil es keine Kühlschränke gibt", "Weil Tafeln alles nehmen"], correct: 0 },
+      { id: "r8q2", question: "Welche Gegenmaßnahme gibt es im Handel?", questionFr: "Quelle mesure dans le commerce ?", options: ["Reduzierte Waren und Spenden", "Höhere Preise immer", "Keine Apps", "Verbot von Listen"], correct: 0 },
+      { id: "r8q3", question: "Was hilft zu Hause?", questionFr: "Qu’est-ce qui aide à la maison ?", options: ["Planung, Reste verwerten, richtig kühlen", "Mehr Impulskäufe", "Nie kochen", "Alles einfrieren ohne Plan"], correct: 0 },
+      { id: "r8q4", question: "Was bedeutet „mindestens haltbar bis“ nicht automatisch?", questionFr: "Que ne signifie pas automatiquement la DDM ?", options: ["Dass das Produkt sofort giftig ist", "Dass es günstiger wird", "Dass man es spenden muss", "Dass Apps nutzlos sind"], correct: 0 },
+    ],
+  },
+  {
+    id: "r9",
+    title: "Mobilität der Zukunft",
+    level: "B2",
+    text: `Autos mit Verbrennungsmotor stehen unter Druck: Städte fördern E-Autos, Fahrräder und den öffentlichen Nahverkehr. Gleichzeitig bleibt das Auto für viele unverzichtbar — besonders auf dem Land, wo Busse selten fahren.
+
+Carsharing und Mitfahrangebote sollen den Individualverkehr reduzieren. Voraussetzung ist eine gute digitale Infrastruktur und Vertrauen unter den Nutzern. Auch Arbeitgeber können beitragen, indem sie Jobtickets oder Fahrradleasing anbieten.
+
+Fachleute sind sich einig: Es gibt nicht die eine Lösung. Eine Mischung aus ÖPNV, Radverkehr, Elektromobilität und smarter Planung sei nötig. Wer Städte nur für Autos baut, produziere Stau — wer Alternativen schafft, gewinne Lebensqualität.`,
+    questions: [
+      { id: "r9q1", question: "Warum bleibt das Auto oft nötig?", questionFr: "Pourquoi la voiture reste-t-elle nécessaire ?", options: ["Besonders auf dem Land mit wenig Bussen", "Weil Fahrräder verboten sind", "Weil niemand E-Autos will", "Weil Städte keine Straßen haben"], correct: 0 },
+      { id: "r9q2", question: "Was sollen Carsharing & Co. bewirken?", questionFr: "Quel but du covoiturage/carsharing ?", options: ["Individualverkehr reduzieren", "Mehr Staus erzeugen", "ÖPNV abschaffen", "Nur Touristen helfen"], correct: 0 },
+      { id: "r9q3", question: "Wie können Arbeitgeber helfen?", questionFr: "Comment les employeurs aident-ils ?", options: ["Mit Jobtickets oder Fahrradleasing", "Mit Pflichtautos", "Mit weniger Homeoffice", "Mit Parkverboten nur für Kunden"], correct: 0 },
+      { id: "r9q4", question: "Welche Schlussfolgerung zieht der Text?", questionFr: "Quelle conclusion ?", options: ["Es braucht eine Mischung aus Lösungen", "Nur E-Autos reichen", "Nur Fahrräder reichen", "Man sollte nur für Autos bauen"], correct: 0 },
+    ],
+  },
+  {
+    id: "r10",
+    title: "Prüfungsangst",
+    level: "B2",
+    text: `Kurz vor einer wichtigen Prüfung schläft man schlecht, vergisst Vokabeln und hat das Gefühl, nichts zu können — auch wenn man monatelang gelernt hat. Prüfungsangst ist weit verbreitet und kein Zeichen von Schwäche.
+
+Hilfreich sind realistische Lernpläne, Bewegung und Techniken zur Beruhigung: langsame Atmung, kurze Pausen, positive Selbstgespräche. Wer die Prüfungssituation vorher simuliert, fühlt sich am Testtag oft sicherer.
+
+Auch die Art der Vorbereitung zählt. Passives Wiederlesen beruhigt kurzfristig, bringt aber weniger als aktives Abrufen: Karteikarten, Probeaufgaben, Erklären vor einer anderen Person. Wer frühzeitig übt, reduziert nicht nur Wissenslücken, sondern auch Angst.`,
+    questions: [
+      { id: "r10q1", question: "Was sagt der Text über Prüfungsangst?", questionFr: "Que dit le texte sur le trac ?", options: ["Sie ist verbreitet und kein Zeichen von Schwäche", "Nur Schwache haben sie", "Sie bedeutet, dass man nichts gelernt hat", "Sie tritt nie bei B2 auf"], correct: 0 },
+      { id: "r10q2", question: "Was hilft laut Text?", questionFr: "Qu’est-ce qui aide ?", options: ["Lernpläne, Bewegung und Beruhigungstechniken", "Nur die Nacht vor der Prüfung lernen", "Gar nicht üben", "Kaffee ohne Pause"], correct: 0 },
+      { id: "r10q3", question: "Welche Vorbereitung ist wirksamer?", questionFr: "Quelle préparation est plus efficace ?", options: ["Aktives Abrufen statt nur Wiederlesen", "Nur Texte anschauen", "Nur markieren", "Nur hören ohne Notizen"], correct: 0 },
+      { id: "r10q4", question: "Was bewirkt frühes Üben zusätzlich?", questionFr: "Que fait aussi le fait de s’entraîner tôt ?", options: ["Es reduziert auch die Angst", "Es erhöht die Angst immer", "Es ersetzt den Schlaf", "Es macht Pläne nutzlos"], correct: 0 },
+    ],
+  },
+  {
+    id: "r11",
+    title: "Künstliche Intelligenz im Alltag",
+    level: "B2",
+    text: `Spracherkennung, Übersetzungsapps und Empfehlungssysteme — künstliche Intelligenz ist längst Teil des Alltags. Viele schätzen den Komfort: schnellere Suche, personalisierte Vorschläge, automatische Untertitel. Gleichzeitig wächst die Sorge um Datenschutz und Arbeitsplätze.
+
+Unternehmen nutzen KI, um Prozesse zu beschleunigen. Kritiker warnen jedoch vor Fehlentscheidungen, wenn Algorithmen unbemerkt diskriminieren. Deshalb fordern Fachleute mehr Transparenz: Nutzerinnen und Nutzer sollten wissen, wann und wie KI eingesetzt wird.
+
+Bildung spielt eine Schlüsselrolle. Wer versteht, wie Systeme lernen, kann Ergebnisse besser einordnen. KI ersetze kein kritisches Denken — sie könne es aber unterstützen, wenn man sie bewusst einsetzt.`,
+    questions: [
+      { id: "r11q1", question: "Was schätzen viele an KI?", questionFr: "Qu’est-ce que beaucoup apprécient ?", options: ["Komfort und schnellere Hilfe", "Weniger Transparenz", "Mehr Diskriminierung", "Weniger Bildung"], correct: 0 },
+      { id: "r11q2", question: "Wovor warnen Kritiker?", questionFr: "Contre quoi mettent-ils en garde ?", options: ["Vor Fehlentscheidungen und Diskriminierung", "Vor zu viel Bildung", "Vor Untertiteln", "Vor langsameren Apps"], correct: 0 },
+      { id: "r11q3", question: "Was wird gefordert?", questionFr: "Que demande-t-on ?", options: ["Mehr Transparenz beim KI-Einsatz", "Keine Apps mehr", "Weniger Schulen", "Nur geheime Algorithmen"], correct: 0 },
+      { id: "r11q4", question: "Welche Rolle hat Bildung?", questionFr: "Quel rôle a l’éducation ?", options: ["Sie hilft, Ergebnisse kritisch einzuordnen", "Sie ersetzt KI komplett", "Sie ist unwichtig", "Sie verbietet Technik"], correct: 0 },
+    ],
+  },
+  {
+    id: "r12",
+    title: "Nachbarschaftshilfe",
+    level: "B2",
+    text: `In manchen Vierteln organisieren sich Nachbarn über Chats: Einkäufe für Ältere, gemeinsame Gartenaktionen oder Hilfe beim Umzug. Solche Netzwerke entlasten nicht nur Einzelne, sie stärken auch das Gefühl von Gemeinschaft.
+
+Allerdings funktioniert Nachbarschaftshilfe nicht überall gleich gut. In anonymen Hochhaussiedlungen kennen sich viele kaum. Misstrauen und Zeitmangel bremsen Engagement. Initiativen setzen deshalb auf niedrige Einstiegshürden: kurze Einsätze, klare Regeln und eine Ansprechperson.
+
+Städte können unterstützen, indem sie Räume für Treffen bereitstellen und Projekte sichtbar machen. Am Ende zählt die Erfahrung: Wer einmal geholfen hat, macht oft wieder mit.`,
+    questions: [
+      { id: "r12q1", question: "Was bewirken Nachbarschaftsnetzwerke?", questionFr: "Que font les réseaux de voisinage ?", options: ["Sie entlasten und stärken Gemeinschaft", "Sie ersetzen den Staat komplett", "Sie erhöhen die Mieten", "Sie verbieten Chats"], correct: 0 },
+      { id: "r12q2", question: "Warum klappt es nicht überall?", questionFr: "Pourquoi ça ne marche pas partout ?", options: ["Anonymität, Misstrauen und Zeitmangel", "Zu viele Treffen", "Zu viel Hilfe", "Zu klare Regeln"], correct: 0 },
+      { id: "r12q3", question: "Was senkt die Einstiegshürde?", questionFr: "Qu’est-ce qui facilite l’entrée ?", options: ["Kurze Einsätze und klare Regeln", "Lange Verträge", "Hohe Gebühren", "Anonyme Pflicht"], correct: 0 },
+      { id: "r12q4", question: "Wie können Städte helfen?", questionFr: "Comment les villes aident-elles ?", options: ["Räume bereitstellen und Projekte sichtbar machen", "Hilfe verbieten", "Nur online kommunizieren", "Nachbarschaft abschaffen"], correct: 0 },
+    ],
+  },
+  {
+    id: "r13",
+    title: "Online-Shopping und Retouren",
+    level: "B2",
+    text: `Kostenloser Versand und einfache Rückgabe machen Online-Shopping bequem — und problematisch. Viele bestellen mehrere Größen „zur Probe“ und schicken den Großteil zurück. Für Händler bedeutet das hohe Kosten und mehr Transportwege.
+
+Manche Anbieter reagieren mit Gebühren für Retouren oder genaueren Größenberatungen. Umweltverbände fordern außerdem bessere Informationen über den CO2-Fußabdruck einer Bestellung. Verbraucher können selbst beitragen: bewusst wählen, Maße prüfen und Sammelbestellungen nutzen.
+
+Experten betonen: Bequemlichkeit und Verantwortung müssen zusammen gedacht werden. Wer nur auf den Preis schaut, übersieht oft die Folgen für Umwelt und Arbeitsbedingungen.`,
+    questions: [
+      { id: "r13q1", question: "Warum sind Retouren problematisch?", questionFr: "Pourquoi les retours sont-ils problématiques ?", options: ["Wegen Kosten und mehr Transport", "Weil Shopping verboten ist", "Weil es keine Größen gibt", "Weil Händler keine Pakete mögen"], correct: 0 },
+      { id: "r13q2", question: "Wie reagieren manche Anbieter?", questionFr: "Comment réagissent certains vendeurs ?", options: ["Mit Retourengebühren oder besserer Beratung", "Mit weniger Informationen", "Mit Verbot von Maßen", "Mit langsameren Lieferungen absichtlich"], correct: 0 },
+      { id: "r13q3", question: "Was können Verbraucher tun?", questionFr: "Que peuvent faire les consommateurs ?", options: ["Bewusst wählen und Maße prüfen", "Immer drei Größen bestellen", "Nie online kaufen müssen", "Nur den Preis beachten"], correct: 0 },
+      { id: "r13q4", question: "Was wird am Ende betont?", questionFr: "Que souligne la fin ?", options: ["Bequemlichkeit und Verantwortung zusammen denken", "Nur den Preis sehen", "Retouren maximieren", "Umwelt ignorieren"], correct: 0 },
+    ],
+  },
+  {
+    id: "r14",
+    title: "Mehrsprachigkeit",
+    level: "B2",
+    text: `Wer mehrere Sprachen spricht, hat oft bessere Chancen auf dem Arbeitsmarkt und mehr Zugang zu Informationen. In Europa ist Mehrsprachigkeit Alltag — in Familien, Schulen und Unternehmen. Dennoch lernen viele Erwachsene eine neue Sprache erst spät und zweifeln an ihren Fähigkeiten.
+
+Forschung zeigt: Auch im Erwachsenenalter sind Fortschritte möglich, wenn Lernen regelmäßig und sinnvoll vernetzt ist. Besonders hilfreich sind echte Kommunikationsanlässe: Gespräche, Reisen, Podcasts und Schreiben ohne Angst vor Fehlern.
+
+Politik und Bildungseinrichtungen können Mehrsprachigkeit fördern, indem sie frühe Angebote schaffen und Herkunftssprachen wertschätzen. Sprachen seien keine Konkurrenz, sondern eine Ressource.`,
+    questions: [
+      { id: "r14q1", question: "Welchen Vorteil hat Mehrsprachigkeit?", questionFr: "Quel avantage ?", options: ["Bessere Jobchancen und Informationszugang", "Weniger Reisen", "Keine Fehler mehr", "Weniger Lernen"], correct: 0 },
+      { id: "r14q2", question: "Was hilft Erwachsenen besonders?", questionFr: "Qu’est-ce qui aide surtout les adultes ?", options: ["Regelmäßiges Lernen und echte Kommunikation", "Nur einmal im Jahr üben", "Fehler komplett vermeiden", "Nur Grammatikbücher ohne Sprechen"], correct: 0 },
+      { id: "r14q3", question: "Wie können Institutionen fördern?", questionFr: "Comment les institutions peuvent-elles aider ?", options: ["Frühe Angebote und Wertschätzung von Herkunftssprachen", "Sprachen verbieten", "Nur eine Sprache erlauben", "Podcasts verbieten"], correct: 0 },
+      { id: "r14q4", question: "Wie werden Sprachen am Ende beschrieben?", questionFr: "Comment les langues sont-elles décrites ?", options: ["Als Ressource, nicht als Konkurrenz", "Als Problem", "Als unnötig", "Als nur für Kinder"], correct: 0 },
+    ],
+  },
+  {
+    id: "r15",
+    title: "Bezahlbarer Sport",
+    level: "B2",
+    text: `Sport hält gesund — doch Mitgliedschaften in Studios und Vereinsbeiträge sind für manche zu teuer. Städte reagieren mit kostenlosen Angeboten im Park, mit Leihrädern und offenen Sportflächen. Auch Arbeitgeber testen Zuschüsse.
+
+Trotzdem bleibt der Zugang ungleich. Wer Schicht arbeitet oder Kinder betreut, hat oft keine Zeit für feste Kurse. Flexiblere Formate und kurze Einheiten könnten helfen. Wichtig sei, Sport nicht als Luxus zu behandeln, sondern als Teil der Gesundheitsvorsorge.
+
+Kritik gibt es an Projekten, die nach kurzer Zeit wieder enden. Nachhaltige Finanzierung und gute Erreichbarkeit entscheiden darüber, ob Angebote wirklich genutzt werden.`,
+    questions: [
+      { id: "r15q1", question: "Warum ist Sport nicht für alle leicht zugänglich?", questionFr: "Pourquoi le sport n’est-il pas accessible à tous ?", options: ["Wegen Kosten und Zeitproblemen", "Weil Parks verboten sind", "Weil niemand Sport mag", "Weil es keine Vorteile gibt"], correct: 0 },
+      { id: "r15q2", question: "Was bieten Städte an?", questionFr: "Que proposent les villes ?", options: ["Kostenlose Angebote, Leihräder, offene Flächen", "Nur teure Studios", "Keine Sportflächen", "Nur Online-Fitnesspflicht"], correct: 0 },
+      { id: "r15q3", question: "Welche Formate könnten helfen?", questionFr: "Quels formats pourraient aider ?", options: ["Flexiblere und kurze Einheiten", "Nur Kurse um Mitternacht", "Nur Jahresverträge", "Keine Betreuung"], correct: 0 },
+      { id: "r15q4", question: "Was entscheidet über den Erfolg von Angeboten?", questionFr: "Qu’est-ce qui décide du succès ?", options: ["Nachhaltige Finanzierung und Erreichbarkeit", "Nur Werbung", "Nur einmalige Events", "Höhere Preise"], correct: 0 },
+    ],
+  },
+  {
+    id: "r16",
+    title: "Teure Hobbys",
+    level: "B2",
+    text: `Ob Fitnessstudio, Musikunterricht oder Reisen — viele Hobbys kosten Geld. Gerade junge Menschen mit kleinem Budget müssen priorisieren. Manche teilen Abos, leihen Geräte oder nutzen kostenlose Angebote der Stadt.
+
+Gleichzeitig ist Freizeit wichtig für die Gesundheit. Wer nur arbeitet und spart, riskiert Stress. Experten raten zu einem Mittelweg: ein bezahlbares Haupt-Hobby und gelegentliche „besondere“ Aktivitäten. Wichtig sei Ehrlichkeit gegenüber dem eigenen Budget.
+
+Online-Vergleiche und Studentenrabatte helfen. Wer plant statt impulsiv zu buchen, gibt oft weniger aus — und hat mehr Freude an dem, was übrig bleibt.`,
+    questions: [
+      { id: "r16q1", question: "Was tun Menschen mit kleinem Budget oft?", questionFr: "Que font-ils souvent ?", options: ["Priorisieren, teilen, leihen, kostenlose Angebote nutzen", "Alles kaufen", "Nur arbeiten ohne Pause", "Nie Freizeit haben müssen"], correct: 0 },
+      { id: "r16q2", question: "Welchen Mittelweg empfehlen Experten?", questionFr: "Quel juste milieu ?", options: ["Ein bezahlbares Haupt-Hobby plus gelegentliche Extras", "Nur teure Reisen", "Keine Hobbys", "Nur Online-Spiele ohne Plan"], correct: 0 },
+      { id: "r16q3", question: "Was hilft beim Sparen?", questionFr: "Qu’est-ce qui aide à économiser ?", options: ["Vergleiche, Rabatte und Planung", "Impulsbuchungen", "Mehr Abos", "Nie Preise checken"], correct: 0 },
+      { id: "r16q4", question: "Warum ist Freizeit trotzdem wichtig?", questionFr: "Pourquoi les loisirs comptent ?", options: ["Wegen der Gesundheit und gegen Stress", "Weil sie immer gratis sind", "Weil Arbeit verboten ist", "Weil Experten Hobbys verbieten"], correct: 0 },
+    ],
+  },
+  {
+    id: "r17",
+    title: "Barrierefreiheit",
+    level: "B2",
+    text: `Barrierefreiheit bedeutet, dass Menschen mit und ohne Behinderung öffentliche Räume, Websites und Verkehrsmittel nutzen können. Rampen, Aufzüge, klare Beschilderung und Untertitel sind Beispiele.
+
+Viele Gebäude sind jedoch noch nicht angepasst. Das führt zu Ausschluss im Alltag — beim Arzt, im Theater oder im Job. Gesetze verlangen Fortschritte, aber die Umsetzung dauert.
+
+Digitale Barrierefreiheit wird oft vergessen: Kontraste, Screenreader und einfache Sprache helfen allen, nicht nur Menschen mit Behinderung. Wer inklusiv plant, verbessert die Qualität für die ganze Gesellschaft.`,
+    questions: [
+      { id: "r17q1", question: "Was bedeutet Barrierefreiheit?", questionFr: "Que signifie l’accessibilité ?", options: ["Zugang für Menschen mit und ohne Behinderung", "Nur teure Gebäude", "Nur Online-Shops", "Nur Autos"], correct: 0 },
+      { id: "r17q2", question: "Was passiert ohne Anpassung?", questionFr: "Que se passe-t-il sans adaptation ?", options: ["Ausschluss im Alltag", "Mehr Inklusion", "Schnellere Züge", "Weniger Gesetze"], correct: 0 },
+      { id: "r17q3", question: "Was gehört zur digitalen Barrierefreiheit?", questionFr: "Qu’est-ce qui fait partie de l’accessibilité numérique ?", options: ["Kontraste, Screenreader, einfache Sprache", "Nur Werbung", "Nur Passwörter", "Nur Videos ohne Untertitel"], correct: 0 },
+      { id: "r17q4", question: "Wen verbessert inklusive Planung?", questionFr: "Qui en bénéficie ?", options: ["Die ganze Gesellschaft", "Nur eine Firma", "Nur Touristen", "Niemanden"], correct: 0 },
+    ],
+  },
+  {
+    id: "r18",
+    title: "Nachtarbeit",
+    level: "B2",
+    text: `Krankenpflege, Logistik, Polizei — viele Berufe verlangen Nachtarbeit. Sie sichert den Betrieb rund um die Uhr, belastet aber den Schlafrhythmus und das Privatleben.
+
+Studien zeigen höheres Risiko für gesundheitliche Probleme, wenn Erholung fehlt. Gute Schichtpläne, Pausenräume und faire Zuschläge sind deshalb zentral. Auch der Weg zur Arbeit nachts muss sicher sein.
+
+Nicht jede Nachtarbeit lässt sich vermeiden. Aber Unternehmen können Bedingungen verbessern und Beschäftigte in die Planung einbeziehen. Wer mitredet, akzeptiert Schichten oft besser.`,
+    questions: [
+      { id: "r18q1", question: "Welche Folge kann Nachtarbeit haben?", questionFr: "Quelle conséquence ?", options: ["Belastung von Schlaf und Privatleben", "Immer bessere Gesundheit", "Weniger Verantwortung", "Keine Zuschläge nötig"], correct: 0 },
+      { id: "r18q2", question: "Was ist laut Text zentral?", questionFr: "Qu’est-ce qui est central ?", options: ["Gute Pläne, Pausen, faire Zuschläge", "Nur längere Nächte", "Keine Pausen", "Nur Homeoffice"], correct: 0 },
+      { id: "r18q3", question: "Was sollten Unternehmen tun?", questionFr: "Que devraient faire les entreprises ?", options: ["Bedingungen verbessern und Beschäftigte einbeziehen", "Nachtarbeit verdoppeln", "Mitbestimmung verbieten", "Sicherheit ignorieren"], correct: 0 },
+      { id: "r18q4", question: "Warum hilft Mitbestimmung?", questionFr: "Pourquoi la participation aide-t-elle ?", options: ["Schichten werden eher akzeptiert", "Man arbeitet nie nachts", "Gesetze entfallen", "Schlaf wird unwichtig"], correct: 0 },
+    ],
+  },
+  {
+    id: "r19",
+    title: "Lebensmittel-Trends",
+    level: "B2",
+    text: `Vegan, regional, proteinreich — Ernährungstrends kommen und gehen. Manche verbessern die Gesundheit, andere sind vor allem Marketing. Wer sich informiert, erkennt den Unterschied zwischen Mode und sinnvollen Veränderungen.
+
+Regional und saisonal einkaufen reduziert oft Transportwege. Gleichzeitig müssen Lebensmittel für alle bezahlbar bleiben. Billigprodukte mit fragwürdiger Herkunft lösen das Nachhaltigkeitsproblem nicht.
+
+Ernährungsbildung in der Schule könnte helfen. Wer versteht, was hinter Labels steckt, trifft bewusstere Entscheidungen — ohne sich von jedem Trend treiben zu lassen.`,
+    questions: [
+      { id: "r19q1", question: "Was ist bei Trends wichtig?", questionFr: "Qu’est-ce qui compte avec les tendances ?", options: ["Mode und sinnvolle Änderungen unterscheiden", "Jedem Trend folgen", "Nur Marketing glauben", "Nie regional kaufen"], correct: 0 },
+      { id: "r19q2", question: "Was bringt regionales Einkaufen oft?", questionFr: "Que permet souvent l’achat local ?", options: ["Weniger Transportwege", "Immer niedrigere Preise garantiert", "Keine Labels", "Mehr Fast Food"], correct: 0 },
+      { id: "r19q3", question: "Welches Problem bleibt?", questionFr: "Quel problème reste ?", options: ["Bezahlbarkeit für alle", "Zu viele Schulen", "Keine Trends", "Zu wenig Marketing"], correct: 0 },
+      { id: "r19q4", question: "Was würde laut Text helfen?", questionFr: "Qu’est-ce qui aiderait ?", options: ["Ernährungsbildung in der Schule", "Alle Labels verbieten", "Nur Trends kaufen", "Nie hinterfragen"], correct: 0 },
+    ],
+  },
+  {
+    id: "r20",
+    title: "Lernen in Gruppen",
+    level: "B2",
+    text: `Lerngruppen können Motivation und Verständnis steigern: Man erklärt sich gegenseitig, entdeckt Lücken und hält Termine besser ein. Für Sprachprüfungen eignen sich Rollenspiele und gemeinsames Korrigieren besonders gut.
+
+Allerdings funktionieren Gruppen nur mit klaren Regeln. Wenn jemand unvorbereitet kommt oder nur Smalltalk macht, sinkt der Nutzen. Feste Ziele, Zeitlimits und abwechselnde Rollen helfen.
+
+Digitales Lernen ergänzt Treffen: gemeinsame Dokumente, kurze Calls, Karteikarten-Apps. Die Mischung aus allein üben und gemeinsam anwenden bringt oft die besten Fortschritte.`,
+    questions: [
+      { id: "r20q1", question: "Welche Vorteile haben Lerngruppen?", questionFr: "Quels avantages ?", options: ["Motivation, Erklärung, bessere Termine", "Weniger Lernen nötig", "Keine Regeln", "Nur Smalltalk"], correct: 0 },
+      { id: "r20q2", question: "Was braucht eine gute Gruppe?", questionFr: "De quoi a besoin un bon groupe ?", options: ["Klare Regeln und Ziele", "Nur unvorbereitete Treffen", "Keine Zeitlimits", "Eine Person die alles macht"], correct: 0 },
+      { id: "r20q3", question: "Was eignet sich für Sprachprüfungen?", questionFr: "Qu’est-ce qui convient pour les examens de langue ?", options: ["Rollenspiele und gemeinsames Korrigieren", "Nur stille Einzelarbeit ohne Feedback", "Nur Filme ohne Sprechen", "Keine Übungen"], correct: 0 },
+      { id: "r20q4", question: "Welche Mischung gilt als wirksam?", questionFr: "Quel mix est efficace ?", options: ["Allein üben und gemeinsam anwenden", "Nur in der Gruppe ohne Solo", "Nur digital ohne Treffen", "Nur einmal im Jahr lernen"], correct: 0 },
+    ],
+  },
+];

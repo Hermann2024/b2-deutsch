@@ -462,4 +462,987 @@ Chefin: Ja, wenn du die nächsten zwei Wochen so weiterarbeitest. Das Abschlussg
     ],
   },
 
+
+  {
+    id: "h31",
+    title: "Bahnstreik Info",
+    titleFr: "Info grève train",
+    type: "Durchsage",
+    script: `Achtung Reisende: Aufgrund eines Warnstreiks fallen heute zwischen 10 und 14 Uhr mehrere Regionalzüge aus. Bitte nutzen Sie die Ersatzbusse ab Gleis 1. Fernverkehr rollt mit etwa 20 Minuten Verspätung. Aktuelle Verbindungen finden Sie in der App oder am Schalter.`,
+    questions: [
+      { id: "h31q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Bahnstreik Info", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h31q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Achtung Reisende: Aufgrund eines Warnstreiks fallen heute zwischen 10 und 14 Uhr mehrere R", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h31q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Achtung Reisende: Aufgrund eines Warnstreiks fallen heute zwischen 10 und 14 Uhr mehrere R", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h32",
+    title: "Arzt Termin verschieben",
+    titleFr: "Report RDV médecin",
+    type: "Dialog",
+    script: `Patient: Guten Tag, ich muss meinen Termin am Donnerstag verschieben, ich habe Grippe.
+Praxis: Passt Ihnen Montag um 9:30?
+Patient: Ja. Brauche ich ein neues Rezept für mein Asthmaspray?
+Praxis: Bringen Sie die Packung mit. Kommen Sie bitte 10 Minuten früher.`,
+    questions: [
+      { id: "h32q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Arzt Termin verschieben", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h32q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Praxis: Passt Ihnen Montag um 9:30?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h32q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Praxis: Bringen Sie die Packung mit. Kommen Sie bitte 10 Minuten früher.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h33",
+    title: "Supermarkt Durchsage",
+    titleFr: "Annonce supermarché",
+    type: "Durchsage",
+    script: `Liebe Kunden, in Gang 3 gibt es Obst zum Aktionspreis. Die Käsetheke schließt heute um 19 Uhr. Pfandflaschen bitte am Automaten am Eingang. Unser Personal hilft bei schweren Einkäufen bis zum Parkplatz.`,
+    questions: [
+      { id: "h33q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Supermarkt Durchsage", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h33q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Liebe Kunden, in Gang 3 gibt es Obst zum Aktionspreis. Die Käsetheke schließt heute um 19 ", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h33q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Liebe Kunden, in Gang 3 gibt es Obst zum Aktionspreis. Die Käsetheke schließt heute um 19 ", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h34",
+    title: "IT Helpdesk",
+    titleFr: "Support informatique",
+    type: "Dialog",
+    script: `Mitarbeiter: Mein Laptop startet seit heute früh nicht richtig.
+Support: Haben Sie Updates installiert?
+Mitarbeiter: Ja, gestern Abend.
+Support: Starten Sie im abgesicherten Modus und notieren Sie die Meldung. Anleitung per Mail. Sonst Gerät bis 16 Uhr in Raum 2.12.`,
+    questions: [
+      { id: "h34q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["IT Helpdesk", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h34q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Support: Haben Sie Updates installiert?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h34q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Support: Starten Sie im abgesicherten Modus und notieren Sie die Meldung. Anleitung per Ma", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h35",
+    title: "Fitnessstudio Abo",
+    titleFr: "Abonnement salle",
+    type: "Dialog",
+    script: `Beraterin: Das Flex-Abo kostet 39 Euro, Pause möglich ab dem zweiten Monat.
+Kunde: Sind Handtücher inklusive?
+Beraterin: Nein, Verleih für 1 Euro. Einführungstraining gratis in der ersten Woche.
+Kunde: Kann ich heute starten?
+Beraterin: Ja, nach den Gesundheitsfragen.`,
+    questions: [
+      { id: "h35q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Fitnessstudio Abo", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h35q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Kunde: Sind Handtücher inklusive?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h35q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Beraterin: Ja, nach den Gesundheitsfragen.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h36",
+    title: "Hotel Check-in",
+    titleFr: "Check-in hôtel",
+    type: "Dialog",
+    script: `Rezeption: Zimmer 412, Frühstück 6:30 bis 10. WLAN-Passwort liegt auf dem Tisch.
+Gast: Parkplatz?
+Rezeption: 12 Euro pro Nacht in der Tiefgarage. Sauna bis 21 Uhr.
+Gast: Wecken um 6:45?
+Rezeption: Ich notiere das.`,
+    questions: [
+      { id: "h36q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Hotel Check-in", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h36q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Gast: Parkplatz?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h36q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Rezeption: Ich notiere das.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h37",
+    title: "Uni Einschreibung",
+    titleFr: "Inscription univ.",
+    type: "Dialog",
+    script: `Student: Ich möchte mich für den Sprachkurs B2 nachträglich anmelden.
+Sekretariat: Plätze sind knapp. Einstufungstest?
+Student: Ja, 68 Punkte.
+Sekretariat: Warteliste Kurs C. Bestätigung bis Freitag. Gebühr 120 Euro bei Zusage.`,
+    questions: [
+      { id: "h37q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Uni Einschreibung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h37q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Sekretariat: Plätze sind knapp. Einstufungstest?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h37q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Sekretariat: Warteliste Kurs C. Bestätigung bis Freitag. Gebühr 120 Euro bei Zusage.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h38",
+    title: "Wetter Warnung Stadt",
+    titleFr: "Alerte météo ville",
+    type: "Durchsage",
+    script: `Die Stadt warnt vor Glätte ab Mitternacht. Bitte Tempo reduzieren und ÖPNV nutzen. Stadtbusse im 20-Minuten-Takt. Schulen bleiben geöffnet. Infos unter stadt.de/wetter.`,
+    questions: [
+      { id: "h38q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Wetter Warnung Stadt", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h38q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Die Stadt warnt vor Glätte ab Mitternacht. Bitte Tempo reduzieren und ÖPNV nutzen. Stadtbu", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h38q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Die Stadt warnt vor Glätte ab Mitternacht. Bitte Tempo reduzieren und ÖPNV nutzen. Stadtbu", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h39",
+    title: "Friseur Termin",
+    titleFr: "RDV coiffeur",
+    type: "Dialog",
+    script: `Kundin: Haben Sie morgen früh Schnitt und Farbe?
+Friseur: Um 8:30 frei, Dauer ca. 90 Minuten.
+Kundin: Passt. Ich bringe ein Foto.
+Friseur: Absagen bis 18 Uhr heute, sonst Gebühr.`,
+    questions: [
+      { id: "h39q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Friseur Termin", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h39q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Friseur: Um 8:30 frei, Dauer ca. 90 Minuten.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h39q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Friseur: Absagen bis 18 Uhr heute, sonst Gebühr.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h40",
+    title: "Polizei Fahrrad",
+    titleFr: "Police vélo",
+    type: "Dialog",
+    script: `Polizist: Ihr Licht geht nicht. Normal 20 Euro, heute ein Hinweis wenn Sie es reparieren.
+Fahrer: Ich fahre zur Werkstatt.
+Polizist: Helm empfohlen, keine Pflicht für Erwachsene.`,
+    questions: [
+      { id: "h40q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Polizei Fahrrad", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h40q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Fahrer: Ich fahre zur Werkstatt.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h40q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Polizist: Helm empfohlen, keine Pflicht für Erwachsene.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h41",
+    title: "Mensa Menüänderung",
+    titleFr: "Changement menu",
+    type: "Durchsage",
+    script: `In der Mensa entfällt das Fischmenü. Stattdessen Gemüsecurry mit Reis. Allergene an der Theke. Online-Vorbesteller erhalten Gutschrift in der App innerhalb von 24 Stunden.`,
+    questions: [
+      { id: "h41q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Mensa Menüänderung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h41q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["In der Mensa entfällt das Fischmenü. Stattdessen Gemüsecurry mit Reis. Allergene an der Th", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h41q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["In der Mensa entfällt das Fischmenü. Stattdessen Gemüsecurry mit Reis. Allergene an der Th", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h42",
+    title: "Vermieter Reparatur",
+    titleFr: "Réparation proprio",
+    type: "Dialog",
+    script: `Mieter: Der Boiler liefert nur kaltes Wasser seit gestern.
+Vermieter: Techniker morgen zwischen 10 und 12. Sind Sie da?
+Mieter: Ja. Versicherung?
+Vermieter: Zuerst Ursache klären. Sicherungskasten zugänglich lassen.`,
+    questions: [
+      { id: "h42q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Vermieter Reparatur", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h42q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Vermieter: Techniker morgen zwischen 10 und 12. Sind Sie da?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h42q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Vermieter: Zuerst Ursache klären. Sicherungskasten zugänglich lassen.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h43",
+    title: "Flughafen Gate",
+    titleFr: "Porte aéroport",
+    type: "Durchsage",
+    script: `Flug LH401 nach Berlin: Gate wechselt von A12 auf A18. Boarding in 15 Minuten. Familien und mobilitätseingeschränkte Personen zuerst. Bordkarte und Ausweis bereithalten.`,
+    questions: [
+      { id: "h43q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Flughafen Gate", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h43q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Flug LH401 nach Berlin: Gate wechselt von A12 auf A18. Boarding in 15 Minuten. Familien un", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h43q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Flug LH401 nach Berlin: Gate wechselt von A12 auf A18. Boarding in 15 Minuten. Familien un", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h44",
+    title: "Nachhilfe Absprache",
+    titleFr: "Cours de soutien",
+    type: "Dialog",
+    script: `Lehrerin: Donnerstags 17 Uhr Grammatik, samstags Hörverstehen online.
+Schüler: Schicht — verschieben möglich?
+Lehrerin: 24 Stunden vorher Bescheid. Materialien in der Cloud.`,
+    questions: [
+      { id: "h44q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Nachhilfe Absprache", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h44q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Schüler: Schicht — verschieben möglich?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h44q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Lehrerin: 24 Stunden vorher Bescheid. Materialien in der Cloud.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h45",
+    title: "Stadtbücherei Lesung",
+    titleFr: "Lecture bibliothèque",
+    type: "Monolog",
+    script: `Freitag 19 Uhr liest Mira Kell aus ihrem Roman. Eintritt frei, Anmeldung in der App. Restkarten ab 18:30. Danach Signierstunde im Café. Keine Kinderbetreuung.`,
+    questions: [
+      { id: "h45q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Stadtbücherei Lesung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h45q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Freitag 19 Uhr liest Mira Kell aus ihrem Roman. Eintritt frei, Anmeldung in der App. Restk", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h45q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Freitag 19 Uhr liest Mira Kell aus ihrem Roman. Eintritt frei, Anmeldung in der App. Restk", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h46",
+    title: "Versicherung Schaden",
+    titleFr: "Sinistre assurance",
+    type: "Dialog",
+    script: `Kunde: Handy-Display kaputt, ich habe Geräteversicherung.
+Agentin: Fotos und Rechnung in fünf Tagen. Selbstbeteiligung 50 Euro.
+Kunde: Prüfdauer?
+Agentin: Etwa sieben Werktage, dann SMS.`,
+    questions: [
+      { id: "h46q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Versicherung Schaden", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h46q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Agentin: Fotos und Rechnung in fünf Tagen. Selbstbeteiligung 50 Euro.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h46q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Agentin: Etwa sieben Werktage, dann SMS.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h47",
+    title: "Bus Verspätung",
+    titleFr: "Retard bus",
+    type: "Durchsage",
+    script: `Linie 8 Richtung Hauptbahnhof hat 12 Minuten Verspätung wegen Unfall. Alternative: Linie 3 bis Marktplatz umsteigen. Zeitkarten ohne Aufpreis im Ersatzverkehr.`,
+    questions: [
+      { id: "h47q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Bus Verspätung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h47q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Linie 8 Richtung Hauptbahnhof hat 12 Minuten Verspätung wegen Unfall. Alternative: Linie 3", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h47q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Linie 8 Richtung Hauptbahnhof hat 12 Minuten Verspätung wegen Unfall. Alternative: Linie 3", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h48",
+    title: "Praktikum Zeugnis",
+    titleFr: "Attestation stage",
+    type: "Dialog",
+    script: `Praktikantin: Wann bekomme ich mein Zeugnis?
+Chefin: Entwurf bis Mittwoch, Korrekturen möglich.
+Praktikantin: Stempel und Original?
+Chefin: Abholung Freitag oder Scan am selben Tag.`,
+    questions: [
+      { id: "h48q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Praktikum Zeugnis", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h48q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Chefin: Entwurf bis Mittwoch, Korrekturen möglich.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h48q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Chefin: Abholung Freitag oder Scan am selben Tag.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h49",
+    title: "Konzert Einlass",
+    titleFr: "Entrée concert",
+    type: "Durchsage",
+    script: `Einlass 19 Uhr, Beginn 20 Uhr. Taschen größer als DIN A4 an die Garderobe, 2 Euro. Keine Getränke von außen. Notausgänge sind ausgeschildert.`,
+    questions: [
+      { id: "h49q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Konzert Einlass", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h49q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Einlass 19 Uhr, Beginn 20 Uhr. Taschen größer als DIN A4 an die Garderobe, 2 Euro. Keine G", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h49q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Einlass 19 Uhr, Beginn 20 Uhr. Taschen größer als DIN A4 an die Garderobe, 2 Euro. Keine G", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h50",
+    title: "Steuerberatung Termin",
+    titleFr: "RDV impôts",
+    type: "Dialog",
+    script: `Berater: Ich brauche Lohnsteuerbescheinigung und Mietvertrag.
+Klient: Digital schicken?
+Berater: Ja, bis zum 10. Gespräch ca. 45 Minuten.
+Klient: Kosten?
+Berater: 180 Euro inkl. Einreichung.`,
+    questions: [
+      { id: "h50q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Steuerberatung Termin", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h50q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Klient: Digital schicken?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h50q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Berater: 180 Euro inkl. Einreichung.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h51",
+    title: "Schwimmbad Regeln",
+    titleFr: "Règles piscine",
+    type: "Monolog",
+    script: `Bitte duschen vor dem Becken. Kinder unter 8 mit Aufsicht. Rutsche bis 18 Uhr. Ringe nur im Nichtschwimmerbereich. Fundbüro neben dem Kiosk.`,
+    questions: [
+      { id: "h51q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Schwimmbad Regeln", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h51q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Bitte duschen vor dem Becken. Kinder unter 8 mit Aufsicht. Rutsche bis 18 Uhr. Ringe nur i", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h51q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Bitte duschen vor dem Becken. Kinder unter 8 mit Aufsicht. Rutsche bis 18 Uhr. Ringe nur i", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h52",
+    title: "Job Interview online",
+    titleFr: "Entretien en ligne",
+    type: "Dialog",
+    script: `HR: Video um 10, Kamera an, ruhiger Raum.
+Bewerber: Präsentation teilen?
+HR: Maximal fünf Folien, dann 15 Minuten Fragen.
+Bewerber: Ich teste den Link heute Abend.`,
+    questions: [
+      { id: "h52q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Job Interview online", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h52q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Bewerber: Präsentation teilen?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h52q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Bewerber: Ich teste den Link heute Abend.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h53",
+    title: "Apotheken Notdienst",
+    titleFr: "Pharmacie de garde",
+    type: "Durchsage",
+    script: `Dienstapotheke heute Nacht: Nord-Apotheke, Schillerstraße 5, bis 8 Uhr. Rezepte mitbringen. Notfall 112. Adressen unter apotheken.de.`,
+    questions: [
+      { id: "h53q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Apotheken Notdienst", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h53q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Dienstapotheke heute Nacht: Nord-Apotheke, Schillerstraße 5, bis 8 Uhr. Rezepte mitbringen", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h53q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Dienstapotheke heute Nacht: Nord-Apotheke, Schillerstraße 5, bis 8 Uhr. Rezepte mitbringen", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h54",
+    title: "Umzug Helfer",
+    titleFr: "Aide déménagement",
+    type: "Dialog",
+    script: `Freund: Samstag ab 9 helfen? Pizza gibt’s.
+Helfer: Wie viele Kartons?
+Freund: Etwa 40 plus Sofa. Transporter bis 14 Uhr.
+Helfer: Ich bringe zwei Freunde. Parken im Hof?
+Freund: Ja.`,
+    questions: [
+      { id: "h54q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Umzug Helfer", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h54q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Helfer: Wie viele Kartons?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h54q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Freund: Ja.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h55",
+    title: "Theater Abendkasse",
+    titleFr: "Caisse théâtre",
+    type: "Dialog",
+    script: `Besucher: Noch Karten für heute?
+Kasse: Reihe 12 seitlich, 28 Euro. Ermäßigung mit Studierendenausweis.
+Besucher: Beginn?
+Kasse: 19:30, Einlass 19:00. Pause ca. 20 Minuten.`,
+    questions: [
+      { id: "h55q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Theater Abendkasse", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h55q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Kasse: Reihe 12 seitlich, 28 Euro. Ermäßigung mit Studierendenausweis.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h55q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Kasse: 19:30, Einlass 19:00. Pause ca. 20 Minuten.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h56",
+    title: "Werkstatt Auto",
+    titleFr: "Garage auto",
+    type: "Dialog",
+    script: `Mechatroniker: Bremsbeläge runter, Wechsel ca. 220 Euro.
+Kundin: Dauer?
+Mechatroniker: Zwei Stunden. Leihwagen 15 Euro plus Führerschein.
+Kundin: Bitte machen. Warten möglich?
+Mechatroniker: Ja, WLAN im Warteraum.`,
+    questions: [
+      { id: "h56q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Werkstatt Auto", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h56q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Kundin: Dauer?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h56q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Mechatroniker: Ja, WLAN im Warteraum.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h57",
+    title: "Kindergarten Info",
+    titleFr: "Info crèche",
+    type: "Monolog",
+    script: `Elternabend Dienstag 18 Uhr, Gruppe Sonne. Thema Ausflüge und Allergien. Bring- und Abholzeiten pünktlich. Flohmarkt-Spenden bis Freitag. Fragen an kita@stadt.de.`,
+    questions: [
+      { id: "h57q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Kindergarten Info", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h57q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Elternabend Dienstag 18 Uhr, Gruppe Sonne. Thema Ausflüge und Allergien. Bring- und Abholz", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h57q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Elternabend Dienstag 18 Uhr, Gruppe Sonne. Thema Ausflüge und Allergien. Bring- und Abholz", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h58",
+    title: "Post Filiale",
+    titleFr: "Bureau de poste",
+    type: "Dialog",
+    script: `Kunde: Paket nach Frankreich, wie lange?
+Mitarbeiter: Standard 3–5 Werktage, Express bis 48 Stunden.
+Kunde: Zollpapiere?
+Mitarbeiter: Unter 150 Euro meist nicht, Inhalt deklarieren.`,
+    questions: [
+      { id: "h58q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Post Filiale", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h58q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Mitarbeiter: Standard 3–5 Werktage, Express bis 48 Stunden.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h58q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Mitarbeiter: Unter 150 Euro meist nicht, Inhalt deklarieren.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h59",
+    title: "Sportplatz Buchung",
+    titleFr: "Réservation terrain",
+    type: "Dialog",
+    script: `Spieler: Platz Samstag 10–11?
+Verwalter: Frei, 18 Euro. Kaution 20 Euro.
+Spieler: Flutlicht?
+Verwalter: Ab 17 Uhr plus 5 Euro. Absage bis Freitag 12 Uhr.`,
+    questions: [
+      { id: "h59q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Sportplatz Buchung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h59q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Verwalter: Frei, 18 Euro. Kaution 20 Euro.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h59q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Verwalter: Ab 17 Uhr plus 5 Euro. Absage bis Freitag 12 Uhr.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h60",
+    title: "Campus WLAN Störung",
+    titleFr: "Panne Wi-Fi campus",
+    type: "Durchsage",
+    script: `Campus-WLAN heute 13–15 Uhr eingeschränkt. Gastzugang in Bibliotheken oder mobile Daten. VPN kann betroffen sein. Entschuldigung — IT-Service.`,
+    questions: [
+      { id: "h60q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Campus WLAN Störung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h60q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Campus-WLAN heute 13–15 Uhr eingeschränkt. Gastzugang in Bibliotheken oder mobile Daten. V", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h60q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Campus-WLAN heute 13–15 Uhr eingeschränkt. Gastzugang in Bibliotheken oder mobile Daten. V", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h61",
+    title: "Zahnarzt Kontrolle",
+    titleFr: "Contrôle dentiste",
+    type: "Dialog",
+    script: `Zahnärztin: Kontrolle unauffällig, Reinigung sinnvoll.
+Patient: Kosten?
+Zahnärztin: 80 Euro, Dienstag 8 Uhr frei.
+Patient: Vorher Kaffee?
+Zahnärztin: Besser danach.`,
+    questions: [
+      { id: "h61q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Zahnarzt Kontrolle", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h61q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Patient: Kosten?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h61q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Zahnärztin: Besser danach.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h62",
+    title: "Marktstand Bio",
+    titleFr: "Stand bio marché",
+    type: "Dialog",
+    script: `Verkäufer: Äpfel regional, 3 Euro das Kilo.
+Kundin: Auch Eier?
+Verkäufer: Freiland, 6er 2,80. Karte ab 5 Euro.
+Kundin: Ein Kilo Äpfel und Eier.`,
+    questions: [
+      { id: "h62q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Marktstand Bio", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h62q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Kundin: Auch Eier?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h62q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Kundin: Ein Kilo Äpfel und Eier.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h63",
+    title: "Bahn Sitzplatz",
+    titleFr: "Place assise train",
+    type: "Dialog",
+    script: `Schaffner: Reservierung Wagen 3 Sitz 42. Zug stark besetzt.
+Fahrgast: Anschluss Köln?
+Schaffner: Bei 10 Minuten Verspätung schaffen Sie ihn, sonst über Düsseldorf.`,
+    questions: [
+      { id: "h63q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Bahn Sitzplatz", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h63q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Fahrgast: Anschluss Köln?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h63q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Schaffner: Bei 10 Minuten Verspätung schaffen Sie ihn, sonst über Düsseldorf.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h64",
+    title: "Coaching Termin",
+    titleFr: "Séance coaching",
+    type: "Dialog",
+    script: `Coach: Heute Vorstellungsgespräch üben, 50 Minuten.
+Klientin: Business-Outfit?
+Coach: Ja. Feedback mündlich und als Notiz.
+Klientin: Aufnehmen?
+Coach: Nur privat für dich.`,
+    questions: [
+      { id: "h64q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Coaching Termin", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h64q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Klientin: Business-Outfit?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h64q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Coach: Nur privat für dich.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h65",
+    title: "Stadtfest Absperrung",
+    titleFr: "Festival fermeture",
+    type: "Durchsage",
+    script: `Wegen Stadtfest Hauptstraße Samstag und Sonntag gesperrt. Busse über Ringstraße. Anwohner mit Ausweis durch. Parkhäuser Ost und West frühzeitig nutzen.`,
+    questions: [
+      { id: "h65q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Stadtfest Absperrung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h65q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Wegen Stadtfest Hauptstraße Samstag und Sonntag gesperrt. Busse über Ringstraße. Anwohner ", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h65q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Wegen Stadtfest Hauptstraße Samstag und Sonntag gesperrt. Busse über Ringstraße. Anwohner ", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h66",
+    title: "Laptop Leihe Uni",
+    titleFr: "Prêt laptop univ.",
+    type: "Dialog",
+    script: `Student: Leihgerät für die Prüfung?
+Bib: Gegen Ausweis, Rückgabe 18 Uhr. Keine eigenen Installationen.
+Student: Office drauf?
+Bib: Ja plus Browser. Schaden sofort melden.`,
+    questions: [
+      { id: "h66q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Laptop Leihe Uni", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h66q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Bib: Gegen Ausweis, Rückgabe 18 Uhr. Keine eigenen Installationen.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h66q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Bib: Ja plus Browser. Schaden sofort melden.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h67",
+    title: "Hundeschule Kurs",
+    titleFr: "Cours école canine",
+    type: "Dialog",
+    script: `Trainer: Welpenkurs mittwochs 17 Uhr, sechs Termine, 90 Euro.
+Halterin: Impfungen?
+Trainer: Nachweis erste Stunde. Bei Regen in der Halle.
+Halterin: Ich melde online an.`,
+    questions: [
+      { id: "h67q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Hundeschule Kurs", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h67q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Halterin: Impfungen?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h67q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Halterin: Ich melde online an.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h68",
+    title: "Strom Ablesung",
+    titleFr: "Relève compteur",
+    type: "Durchsage",
+    script: `Stadtwerke bitten um Selbstablesung bis zum 15. Foto in der App. Sonst Schätzung. Hotline 0800-123456, Mo–Fr 8–18.`,
+    questions: [
+      { id: "h68q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Strom Ablesung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h68q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Stadtwerke bitten um Selbstablesung bis zum 15. Foto in der App. Sonst Schätzung. Hotline ", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h68q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Stadtwerke bitten um Selbstablesung bis zum 15. Foto in der App. Sonst Schätzung. Hotline ", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h69",
+    title: "Café Bestellung",
+    titleFr: "Commande café",
+    type: "Dialog",
+    script: `Kellner: Was darf’s sein?
+Gast: Cappuccino und Apfelkuchen zum Mitnehmen.
+Kellner: Mit Sahne?
+Gast: Ohne. Karte?
+Kellner: Ab 5 Euro. Etwa fünf Minuten.`,
+    questions: [
+      { id: "h69q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Café Bestellung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h69q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Gast: Cappuccino und Apfelkuchen zum Mitnehmen.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h69q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Kellner: Ab 5 Euro. Etwa fünf Minuten.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h70",
+    title: "Sicherheitsübung Büro",
+    titleFr: "Exercice sécurité",
+    type: "Durchsage",
+    script: `Um 11 Uhr Evakuierungsübung. Treppenhäuser nutzen, keine Aufzüge. Sammelpunkt Parkplatz Nord. Ca. 15 Minuten. Danke für Mitarbeit.`,
+    questions: [
+      { id: "h70q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Sicherheitsübung Büro", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h70q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Um 11 Uhr Evakuierungsübung. Treppenhäuser nutzen, keine Aufzüge. Sammelpunkt Parkplatz No", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h70q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Um 11 Uhr Evakuierungsübung. Treppenhäuser nutzen, keine Aufzüge. Sammelpunkt Parkplatz No", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h71",
+    title: "Fahrradverleih Tourist",
+    titleFr: "Location vélo",
+    type: "Dialog",
+    script: `Touristin: Zwei Räder für den Tag?
+Verleih: 12 Euro inkl. Schloss, Helm optional 2 Euro. Rückgabe bis 19 Uhr.
+Touristin: Radwege-Karte?
+Verleih: Kostenlos. Pfand 50 Euro oder Ausweis.`,
+    questions: [
+      { id: "h71q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Fahrradverleih Tourist", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h71q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Verleih: 12 Euro inkl. Schloss, Helm optional 2 Euro. Rückgabe bis 19 Uhr.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h71q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Verleih: Kostenlos. Pfand 50 Euro oder Ausweis.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h72",
+    title: "Eltern Sprechstunde",
+    titleFr: "Heure parents",
+    type: "Dialog",
+    script: `Lehrer: Mündlich gut, schriftlich fehlen Konnektoren.
+Mutter: Hilfe zu Hause?
+Lehrer: Kurze Texte und 15 Minuten Lesen täglich.
+Mutter: Nächster Test?
+Lehrer: In zwei Wochen, Themenblatt per Mail.`,
+    questions: [
+      { id: "h72q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Eltern Sprechstunde", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h72q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Mutter: Hilfe zu Hause?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h72q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Lehrer: In zwei Wochen, Themenblatt per Mail.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h73",
+    title: "Lebensmittel Rückruf",
+    titleFr: "Rappel alimentaire",
+    type: "Durchsage",
+    script: `Rückruf: Joghurt FrischTag Charge 22B wegen möglicher Fremdkörper. Nicht verzehren, zurückgeben gegen Erstattung. Hotline 0800-555000.`,
+    questions: [
+      { id: "h73q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Lebensmittel Rückruf", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h73q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Rückruf: Joghurt FrischTag Charge 22B wegen möglicher Fremdkörper. Nicht verzehren, zurück", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h73q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Rückruf: Joghurt FrischTag Charge 22B wegen möglicher Fremdkörper. Nicht verzehren, zurück", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h74",
+    title: "Coworking Tagespass",
+    titleFr: "Pass coworking",
+    type: "Dialog",
+    script: `Gast: Tagespass inkl. WLAN und Kaffee?
+Host: 18 Euro, Meetingraum 5 Euro/Stunde. Ruhezone ab 14 Uhr.
+Gast: Drucken?
+Host: 10 Cent s/w, Anmeldung mit Ausweis.`,
+    questions: [
+      { id: "h74q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Coworking Tagespass", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h74q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Host: 18 Euro, Meetingraum 5 Euro/Stunde. Ruhezone ab 14 Uhr.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h74q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Host: 10 Cent s/w, Anmeldung mit Ausweis.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h75",
+    title: "Nachtbus Info",
+    titleFr: "Bus de nuit",
+    type: "Durchsage",
+    script: `Nachtbus N2 ab 0:30 stündlich Hauptbahnhof bis Uni-Campus. Fahrscheine wie tagsüber. Bei Großveranstaltungen Extra-Kurse in der App. Security an Bord.`,
+    questions: [
+      { id: "h75q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Nachtbus Info", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h75q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Nachtbus N2 ab 0:30 stündlich Hauptbahnhof bis Uni-Campus. Fahrscheine wie tagsüber. Bei G", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h75q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Nachtbus N2 ab 0:30 stündlich Hauptbahnhof bis Uni-Campus. Fahrscheine wie tagsüber. Bei G", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h76",
+    title: "Fotograf Termin",
+    titleFr: "RDV photographe",
+    type: "Dialog",
+    script: `Kundin: Bewerbungsfotos, wann frei?
+Fotograf: Donnerstag 16 Uhr, 45 Minuten, 60 Euro inkl. 4 Retuschen.
+Kundin: Kleidung?
+Fotograf: Unifarben. Bitte 5 Minuten früher.`,
+    questions: [
+      { id: "h76q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Fotograf Termin", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h76q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Fotograf: Donnerstag 16 Uhr, 45 Minuten, 60 Euro inkl. 4 Retuschen.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h76q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Fotograf: Unifarben. Bitte 5 Minuten früher.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h77",
+    title: "Behörden Wartenummer",
+    titleFr: "File administration",
+    type: "Dialog",
+    script: `Bürger: Termin 10:20, wo Nummer ziehen?
+Sachbearbeiterin: Automat links, Kategorie B. Wartezeit ca. 15 Minuten.
+Bürger: Unterlage nachreichen?
+Sachbearbeiterin: Innerhalb einer Woche im Portal.`,
+    questions: [
+      { id: "h77q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Behörden Wartenummer", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h77q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Sachbearbeiterin: Automat links, Kategorie B. Wartezeit ca. 15 Minuten.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h77q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Sachbearbeiterin: Innerhalb einer Woche im Portal.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h78",
+    title: "Festival Camping",
+    titleFr: "Camping festival",
+    type: "Monolog",
+    script: `Campingöffnung Freitag 12 Uhr. Zelte Zone C, Gas max. 5 kg. Duschen 1 Euro. Keine Glasflaschen. Fundbüro neben Bühne 2. Unwetter-Ansagen beachten.`,
+    questions: [
+      { id: "h78q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Festival Camping", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h78q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Campingöffnung Freitag 12 Uhr. Zelte Zone C, Gas max. 5 kg. Duschen 1 Euro. Keine Glasflas", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h78q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Campingöffnung Freitag 12 Uhr. Zelte Zone C, Gas max. 5 kg. Duschen 1 Euro. Keine Glasflas", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h79",
+    title: "Sprachtest Ergebnis",
+    titleFr: "Résultat test langue",
+    type: "Dialog",
+    script: `Prüferin: Mündlich B2, Schreiben Grenze B1+/B2.
+Kandidat: Was üben?
+Prüferin: Formelle E-Mails und Konnektoren. Nächster Termin in acht Wochen.
+Kandidat: Schriftlich?
+Prüferin: PDF heute Abend.`,
+    questions: [
+      { id: "h79q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Sprachtest Ergebnis", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h79q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Kandidat: Was üben?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h79q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Prüferin: PDF heute Abend.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h80",
+    title: "Parkhaus Störung",
+    titleFr: "Panne parking",
+    type: "Durchsage",
+    script: `Ausfahrt Ost wegen Schrankenstörung geschlossen. Bitte Ausfahrt West. Hilfe über Notrufsäule. Gebühren stoppen nach 20 Minuten Stauung — Beleg aufbewahren.`,
+    questions: [
+      { id: "h80q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Parkhaus Störung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h80q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Ausfahrt Ost wegen Schrankenstörung geschlossen. Bitte Ausfahrt West. Hilfe über Notrufsäu", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h80q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Ausfahrt Ost wegen Schrankenstörung geschlossen. Bitte Ausfahrt West. Hilfe über Notrufsäu", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h81",
+    title: "Yoga Probetraining",
+    titleFr: "Cours essai yoga",
+    type: "Dialog",
+    script: `Trainerin: Probetraining 10 Euro, anrechenbar aufs Abo.
+Teilnehmer: Matte?
+Trainerin: Leihmatte da, rutschfeste Socken. Kurs 18:15–19:15.
+Teilnehmer: Knieverletzung?
+Trainerin: Sag Bescheid, Alternativen möglich.`,
+    questions: [
+      { id: "h81q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Yoga Probetraining", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h81q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Teilnehmer: Matte?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h81q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Trainerin: Sag Bescheid, Alternativen möglich.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h82",
+    title: "Firmenfeier Absage",
+    titleFr: "Annulation soirée",
+    type: "Durchsage",
+    script: `Firmenfeier Freitag entfällt wegen Erkrankung. Neuer Termin per Kalender. Geschenke werden eingelagert. Fragen an events@firma.de.`,
+    questions: [
+      { id: "h82q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Firmenfeier Absage", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h82q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Firmenfeier Freitag entfällt wegen Erkrankung. Neuer Termin per Kalender. Geschenke werden", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h82q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Firmenfeier Freitag entfällt wegen Erkrankung. Neuer Termin per Kalender. Geschenke werden", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h83",
+    title: "Schneider Änderung",
+    titleFr: "Retouche couture",
+    type: "Dialog",
+    script: `Kundin: Hose kürzen und Bund enger?
+Schneider: 25 Euro, fertig in drei Tagen.
+Kundin: Express?
+Schneider: Morgen Abend plus 10 Euro.`,
+    questions: [
+      { id: "h83q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Schneider Änderung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h83q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Schneider: 25 Euro, fertig in drei Tagen.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h83q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Schneider: Morgen Abend plus 10 Euro.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h84",
+    title: "Museum Audioguide",
+    titleFr: "Audioguide musée",
+    type: "Monolog",
+    script: `Audioguides gegen Ausweis an der Kasse, 20 Stationen DE/EN/FR. Dauer ca. 70 Minuten. Bitte lautlos. Rückgabe vor dem Verlassen.`,
+    questions: [
+      { id: "h84q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Museum Audioguide", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h84q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Audioguides gegen Ausweis an der Kasse, 20 Stationen DE/EN/FR. Dauer ca. 70 Minuten. Bitte", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h84q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Audioguides gegen Ausweis an der Kasse, 20 Stationen DE/EN/FR. Dauer ca. 70 Minuten. Bitte", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h85",
+    title: "WG Putzplan",
+    titleFr: "Planning ménage coloc",
+    type: "Dialog",
+    script: `Mitbewohner: Küche war diese Woche deine Aufgabe.
+Mitbewohnerin: Mache ich heute Abend. Bad Samstag du?
+Mitbewohner: Ja. Einkauf Sonntag?
+Mitbewohnerin: Liste in der App, Budget 15 Euro.`,
+    questions: [
+      { id: "h85q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["WG Putzplan", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h85q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Mitbewohnerin: Mache ich heute Abend. Bad Samstag du?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h85q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Mitbewohnerin: Liste in der App, Budget 15 Euro.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h86",
+    title: "Taxi Flughafen",
+    titleFr: "Taxi aéroport",
+    type: "Dialog",
+    script: `Fahrer: Terminal 1? Ca. 25 Minuten, Pauschale 32 Euro.
+Gast: Kurz Geldautomat?
+Fahrer: Kurz ja, Meter läuft. Karte oder bar.
+Gast: Karte mit Beleg.`,
+    questions: [
+      { id: "h86q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Taxi Flughafen", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h86q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Gast: Kurz Geldautomat?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h86q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Gast: Karte mit Beleg.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h87",
+    title: "Schulausflug Einverständnis",
+    titleFr: "Autorisation sortie",
+    type: "Durchsage",
+    script: `Einverständnis für Museumsausflug bis Mittwoch abgeben. Treffpunkt 8:15 Haupteingang, Rückkehr ca. 15:30. Lunchpaket, max. 10 Euro bar. Bei Regen indoor.`,
+    questions: [
+      { id: "h87q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Schulausflug Einverständnis", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h87q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Einverständnis für Museumsausflug bis Mittwoch abgeben. Treffpunkt 8:15 Haupteingang, Rück", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h87q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Einverständnis für Museumsausflug bis Mittwoch abgeben. Treffpunkt 8:15 Haupteingang, Rück", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h88",
+    title: "Bank Kontoeröffnung",
+    titleFr: "Ouverture compte",
+    type: "Dialog",
+    script: `Beraterin: Ausweis und Meldebescheinigung nötig.
+Kunde: Online-Banking inkl.?
+Beraterin: Ja, PIN in 3–4 Tagen. Dispo nach Gehalt.
+Kunde: Gebühren?
+Beraterin: 5,90, unter 26 gratis.`,
+    questions: [
+      { id: "h88q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Bank Kontoeröffnung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h88q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Kunde: Online-Banking inkl.?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h88q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Beraterin: 5,90, unter 26 gratis.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h89",
+    title: "Kirmes Sicherheit",
+    titleFr: "Fête foraine sécu",
+    type: "Durchsage",
+    script: `Alkoholverbot unter 16 in der Öffentlichkeit. Rucksäcke stichprobenartig. Fundsachen Infostand. Sanitätscontainer neben dem Riesenrad.`,
+    questions: [
+      { id: "h89q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Kirmes Sicherheit", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h89q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Alkoholverbot unter 16 in der Öffentlichkeit. Rucksäcke stichprobenartig. Fundsachen Infos", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h89q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Alkoholverbot unter 16 in der Öffentlichkeit. Rucksäcke stichprobenartig. Fundsachen Infos", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h90",
+    title: "Übersetzung Auftrag",
+    titleFr: "Commande traduction",
+    type: "Dialog",
+    script: `Kunde: Beglaubigte Zeugnisübersetzung bis Freitag.
+Übersetzerin: 45 Euro pro Seite.
+Kunde: Express bis Mittwoch?
+Übersetzerin: Plus 30 Prozent, Zahlung bei Abgabe.`,
+    questions: [
+      { id: "h90q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Übersetzung Auftrag", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h90q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Übersetzerin: 45 Euro pro Seite.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h90q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Übersetzerin: Plus 30 Prozent, Zahlung bei Abgabe.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h91",
+    title: "Sporthalle Sperrung",
+    titleFr: "Gymnase fermé",
+    type: "Durchsage",
+    script: `Halle Nord wegen Bodenrenovierung bis Monatsende zu. Training in Halle Süd, Eingang Parkplatz B. Helle Sohlen Pflicht. Schließfächer begrenzt.`,
+    questions: [
+      { id: "h91q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Sporthalle Sperrung", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h91q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Halle Nord wegen Bodenrenovierung bis Monatsende zu. Training in Halle Süd, Eingang Parkpl", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h91q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Halle Nord wegen Bodenrenovierung bis Monatsende zu. Training in Halle Süd, Eingang Parkpl", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h92",
+    title: "Podcast Aufnahme",
+    titleFr: "Enregistrement podcast",
+    type: "Dialog",
+    script: `Host: 30 Minuten, Thema Prüfungsangst.
+Gast: Skript oder frei?
+Host: Stichpunkte reichen. Mikro 15 cm Abstand.
+Gast: Wann online?
+Host: Nach Schnitt nächste Woche Dienstag.`,
+    questions: [
+      { id: "h92q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Podcast Aufnahme", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h92q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Gast: Skript oder frei?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h92q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Host: Nach Schnitt nächste Woche Dienstag.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h93",
+    title: "Straßenbahn Streik",
+    titleFr: "Grève tram",
+    type: "Durchsage",
+    script: `Linie 5 heute nur alle 20 Minuten. Ersatzbus SEV Markt–Stadion. Monatskarte ohne Aufpreis. Lage in der VRR-App.`,
+    questions: [
+      { id: "h93q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Straßenbahn Streik", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h93q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Linie 5 heute nur alle 20 Minuten. Ersatzbus SEV Markt–Stadion. Monatskarte ohne Aufpreis.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h93q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Linie 5 heute nur alle 20 Minuten. Ersatzbus SEV Markt–Stadion. Monatskarte ohne Aufpreis.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h94",
+    title: "Bewerbung Nachfassmail",
+    titleFr: "Mail de relance",
+    type: "Dialog",
+    script: `Freund: Nachfassen nach 10 Tagen ohne Antwort?
+Mentorin: Kurze höfliche Mail mit Bezug auf Datum und Stelle.
+Freund: Telefon?
+Mentorin: Erst Mail, nach einer Woche anrufen.`,
+    questions: [
+      { id: "h94q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Bewerbung Nachfassmail", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h94q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Mentorin: Kurze höfliche Mail mit Bezug auf Datum und Stelle.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h94q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Mentorin: Erst Mail, nach einer Woche anrufen.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h95",
+    title: "Camping ban Wetter",
+    titleFr: "Camping mauv. temps",
+    type: "Monolog",
+    script: `Unwetterwarnung: ab 16 Uhr keine Neuanreisen. Angereiste Zelte sichern und ins Gemeinschaftshaus. Strom kann ausfallen. Updates per SMS.`,
+    questions: [
+      { id: "h95q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Camping ban Wetter", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h95q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Unwetterwarnung: ab 16 Uhr keine Neuanreisen. Angereiste Zelte sichern und ins Gemeinschaf", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h95q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Unwetterwarnung: ab 16 Uhr keine Neuanreisen. Angereiste Zelte sichern und ins Gemeinschaf", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h96",
+    title: "Optiker Sehtest",
+    titleFr: "Test vue opticien",
+    type: "Dialog",
+    script: `Optiker: Sehtest 20 Minuten, gratis bei Brillenkauf.
+Kundin: Kontaktlinsen?
+Optiker: Anprobe möglich. Freitag 11 Uhr?
+Kundin: Auto danach?
+Optiker: Ja, keine Tropfen.`,
+    questions: [
+      { id: "h96q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Optiker Sehtest", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h96q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Kundin: Kontaktlinsen?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h96q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Optiker: Ja, keine Tropfen.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h97",
+    title: "Fundbüro Bahnhof",
+    titleFr: "Objets trouvés gare",
+    type: "Dialog",
+    script: `Reisende: Schwarze Tasche im RE verloren.
+Mitarbeiter: Zugnummer und Uhrzeit?
+Reisende: RE 4215 gegen 14 Uhr.
+Mitarbeiter: Telefon und E-Mail hinterlassen. Aufbewahrung 4 Wochen.`,
+    questions: [
+      { id: "h97q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Fundbüro Bahnhof", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h97q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Mitarbeiter: Zugnummer und Uhrzeit?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h97q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Mitarbeiter: Telefon und E-Mail hinterlassen. Aufbewahrung 4 Wochen.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h98",
+    title: "Kanu Verleih",
+    titleFr: "Location canoe",
+    type: "Dialog",
+    script: `Verleiher: Tour 12 km, 3 Stunden, 35 Euro inkl. Westen.
+Gruppe: Erfahrung?
+Verleiher: Grundkenntnisse, Briefing 10 Minuten. Starkregen: Absage mit Gutschein.
+Gruppe: Start 10 Uhr Steg 2.`,
+    questions: [
+      { id: "h98q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Kanu Verleih", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h98q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Gruppe: Erfahrung?", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h98q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Gruppe: Start 10 Uhr Steg 2.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h99",
+    title: "Labor Blutabnahme",
+    titleFr: "Prise de sang",
+    type: "Dialog",
+    script: `Nurse: Nüchtern seit 8 Stunden?
+Patient: Ja, nur Wasser.
+Nurse: Ergebnis in 2–3 Tagen im Portal. Pflaster 20 Minuten.
+Patient: Sport?
+Nurse: Heute leicht, nichts Heben.`,
+    questions: [
+      { id: "h99q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Labor Blutabnahme", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h99q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Patient: Ja, nur Wasser.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h99q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Nurse: Heute leicht, nichts Heben.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
+  {
+    id: "h100",
+    title: "Stadtrad Defekt",
+    titleFr: "Vélo ville HS",
+    type: "Dialog",
+    script: `Nutzer: Stadtrad Display leer, Ausleihe geht nicht.
+Hotline: Foto und Stationsnummer senden. Gutschrift in 24 Stunden. Station 14 meist frei.`,
+    questions: [
+      { id: "h100q1", question: "Worum geht es?", questionFr: "De quoi s’agit-il ?", options: ["Stadtrad Defekt", "Nur Kochkurs ohne Bezug", "Nur Urlaub auf dem Mond", "Nur Musiktheorie"], correct: 0 },
+      { id: "h100q2", question: "Welche Info kommt vor?", questionFr: "Quelle info apparaît ?", options: ["Hotline: Foto und Stationsnummer senden. Gutschrift in 24 Stunden. Station 14 meist frei.", "Alles sei kostenlos und ohne Regeln.", "Der Termin sei erst in zehn Jahren.", "Man brauche keinerlei Dokumente je."], correct: 0 },
+      { id: "h100q3", question: "Was bleibt als Hinweis?", questionFr: "Quel rappel final ?", options: ["Hotline: Foto und Stationsnummer senden. Gutschrift in 24 Stunden. Station 14 meist frei.", "Man solle alles ignorieren.", "Es gebe keine Alternativen je.", "Nur Schweigen ohne Handlung."], correct: 0 },
+    ],
+  },
 ];

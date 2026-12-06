@@ -839,4 +839,1477 @@ export const SPEAKING: SpeakingTopic[] = [
     tip: "Chiffres simples = plus crédible.",
   },
 
+
+  {
+    id: "s37",
+    title: "Carsharing",
+    titleFr: "Autopartage",
+    monologue: [
+      "Nutzen Sie Carsharing?",
+      "Vorteile gegenüber eigenem Auto?",
+      "Probleme in Ihrer Stadt?",
+      "Zukunft der Mobilität?"
+    ],
+    dialogue: [
+      "Plant Carsharing für Uni oder Firma.",
+      "Regeln, Preise, Standorte.",
+      "Einigt euch auf 3 Maßnahmen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s38",
+    title: "Nebenjob",
+    titleFr: "Job étudiant",
+    monologue: [
+      "Wie viele Stunden sind okay?",
+      "Was lernen Sie im Job?",
+      "Konflikte mit Prüfungen?",
+      "Tipps für Balance?"
+    ],
+    dialogue: [
+      "A braucht Geld, B will lernen.",
+      "Findet Wochenplan.",
+      "Kompromiss Schicht und Lernen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s39",
+    title: "Reparaturkultur",
+    titleFr: "Culture réparation",
+    monologue: [
+      "Reparieren Sie selbst?",
+      "Recht auf Reparatur?",
+      "Welche Hürden?",
+      "Ideen für Ihre Stadt?"
+    ],
+    dialogue: [
+      "Organisiert ein Reparaturcafé.",
+      "Rollen und Material.",
+      "Werbung planen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s40",
+    title: "Schultag Rhythmus",
+    titleFr: "Rythme scolaire",
+    monologue: [
+      "Späterer Schulbeginn?",
+      "Wann lernen Sie am besten?",
+      "Pausenqualität?",
+      "Hausaufgabenmenge?"
+    ],
+    dialogue: [
+      "Lehrer vs Schülervertretung.",
+      "Kompromiss Zeiten.",
+      "2 konkrete Regeln."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s41",
+    title: "Tourismus lokal",
+    titleFr: "Tourisme local",
+    monologue: [
+      "Überfüllung in Ihrer Stadt?",
+      "Touristensteuer fair?",
+      "Was zeigen Sie Gästen?",
+      "Nachhaltiger Tourismus?"
+    ],
+    dialogue: [
+      "Plant nachhaltiges Wochenende.",
+      "ÖPNV, Kultur, Essen.",
+      "Budget klein halten."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s42",
+    title: "Wohnheim Leben",
+    titleFr: "Vie en résidence",
+    monologue: [
+      "Vorteile Wohnheim?",
+      "Konflikte?",
+      "Alternative WG?",
+      "Tipps für Neuankömmlinge?"
+    ],
+    dialogue: [
+      "WG-Casting simulieren.",
+      "Fragen stellen.",
+      "Regeln notieren."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s43",
+    title: "Meeting Kultur",
+    titleFr: "Culture réunion",
+    monologue: [
+      "Zu viele Meetings?",
+      "Handy erlaubt?",
+      "Online vs Präsenz?",
+      "Wie moderieren?"
+    ],
+    dialogue: [
+      "Plant 20-Minuten-Besprechung.",
+      "Agenda und Rollen.",
+      "Anti-Ablenkungsregeln."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s44",
+    title: "Minimalismus",
+    titleFr: "Minimalisme",
+    monologue: [
+      "Was aussortieren?",
+      "Konsumdruck jung?",
+      "Second Hand Erfahrung?",
+      "Glück ohne Zeug?"
+    ],
+    dialogue: [
+      "Plant Tauschabend.",
+      "Regeln und Ort.",
+      "Was mit Resten."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s45",
+    title: "Feedback Job",
+    titleFr: "Feedback pro",
+    monologue: [
+      "Wie wichtig ist Feedback?",
+      "Professionell danken?",
+      "Kritik annehmen?",
+      "Ihre Erfahrung?"
+    ],
+    dialogue: [
+      "Übt Feedbackgespräch.",
+      "A positiv, B Verbesserungen.",
+      "Höflicher Abschluss."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s46",
+    title: "Nachtzug",
+    titleFr: "Train de nuit",
+    monologue: [
+      "Bahn statt Flug?",
+      "Komfort vs Preis?",
+      "Erlebnis Nachtzug?",
+      "Was muss besser werden?"
+    ],
+    dialogue: [
+      "Plant klimafreundliche Reise.",
+      "Vergleicht Optionen.",
+      "Entscheidet gemeinsam."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s47",
+    title: "Prüfungsangst",
+    titleFr: "Stress oral",
+    monologue: [
+      "Was löst Angst aus?",
+      "Strategien?",
+      "Hilft Simulation?",
+      "Freunde unterstützen?"
+    ],
+    dialogue: [
+      "Simuliert mündliche Prüfung.",
+      "Feedback geben.",
+      "Tipps notieren."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s48",
+    title: "Lärm Nachbarn",
+    titleFr: "Bruit voisins",
+    monologue: [
+      "Wie ansprechen?",
+      "Wann Eskalation?",
+      "Kompromisse?",
+      "Ihre Geschichte?"
+    ],
+    dialogue: [
+      "Rollenspiel höfliches Gespräch.",
+      "A genervt, B feiert.",
+      "Lösung finden."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s49",
+    title: "KI Ethik Schule",
+    titleFr: "Éthique IA école",
+    monologue: [
+      "KI für Hausaufgaben?",
+      "Was ist Betrug?",
+      "Vorteile Lernen?",
+      "Regeln vorschlagen?"
+    ],
+    dialogue: [
+      "Schule schreibt KI-Regeln.",
+      "A streng, B liberal.",
+      "3 gemeinsame Regeln."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s50",
+    title: "Mode und Klima",
+    titleFr: "Mode et climat",
+    monologue: [
+      "Fast Fashion Problem?",
+      "Faire Labels glaubwürdig?",
+      "Ihr Konsum?",
+      "Was ändern Politik?"
+    ],
+    dialogue: [
+      "Kampagne bewusster Konsum.",
+      "Slogan und Kanäle.",
+      "Zielgruppe Jugend."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s51",
+    title: "Referat Stress",
+    titleFr: "Stress exposé",
+    monologue: [
+      "Wie vorbereiten?",
+      "Lampenfieber Tipps?",
+      "Teamarbeit?",
+      "Feedbackkultur?"
+    ],
+    dialogue: [
+      "Plant Kurzreferat zu zweit.",
+      "Teilt Teile.",
+      "Zeitlimit 3 Minuten."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s52",
+    title: "Mindestlohn",
+    titleFr: "Salaire minimum",
+    monologue: [
+      "Sollte er steigen?",
+      "Auswirkung Firmen?",
+      "Würde der Arbeit?",
+      "Ihre Position?"
+    ],
+    dialogue: [
+      "Podiumsdiskussion.",
+      "Argumente und Gegenargumente.",
+      "Schlussplädoyer."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s53",
+    title: "Podcast Lernen",
+    titleFr: "Podcast apprendre",
+    monologue: [
+      "Lernen per Podcast?",
+      "Welche Formate?",
+      "Ablenkung?",
+      "Selbst produzieren?"
+    ],
+    dialogue: [
+      "Erfindet Lernpodcast.",
+      "Titel, Länge, Rubriken.",
+      "Erste Folge planen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s54",
+    title: "Amt und Sprache",
+    titleFr: "Admin et langue",
+    monologue: [
+      "Schwierigkeiten Behörden?",
+      "Einfache Sprache?",
+      "Digitale Termine?",
+      "Was verbessern?"
+    ],
+    dialogue: [
+      "Simuliert Amtstermin.",
+      "Formulare erklären.",
+      "Höflich nachfragen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s55",
+    title: "Einwegplastik",
+    titleFr: "Plastique jetable",
+    monologue: [
+      "Wo verzichten Sie?",
+      "Verbote sinnvoll?",
+      "Alternativen teuer?",
+      "Tipps unterwegs?"
+    ],
+    dialogue: [
+      "Challenge 7 Tage weniger Plastik.",
+      "Regeln und Kontrolle.",
+      "Belohnung festlegen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s56",
+    title: "WG Demokratie",
+    titleFr: "Démocratie coloc",
+    monologue: [
+      "Putzplan fair?",
+      "Entscheidungen treffen?",
+      "Gäste Regeln?",
+      "Konfliktkultur?"
+    ],
+    dialogue: [
+      "Beschließt 5 WG-Regeln.",
+      "Abstimmung.",
+      "Schriftlich festhalten."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s57",
+    title: "Verein Sponsoring",
+    titleFr: "Sponsoring club",
+    monologue: [
+      "Brauchen Vereine Sponsoren?",
+      "Gegenleistung?",
+      "Ethische Grenzen?",
+      "Ihre Idee?"
+    ],
+    dialogue: [
+      "Pitch an Sponsor.",
+      "Nutzen klar machen.",
+      "Fragen beantworten."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s58",
+    title: "Überwachung Stadt",
+    titleFr: "Surveillance urbaine",
+    monologue: [
+      "Mehr Kameras?",
+      "Privatsphäre?",
+      "Wirkt gegen Kriminalität?",
+      "Alternativen?"
+    ],
+    dialogue: [
+      "Stadtrat-Debatte.",
+      "Sicherheit vs Freiheit.",
+      "Kompromiss finden."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s59",
+    title: "Lernmethoden",
+    titleFr: "Méthodes d’apprentissage",
+    monologue: [
+      "Glauben Sie an Lerntypen?",
+      "Was hilft wirklich?",
+      "Routine vs Talent?",
+      "Ihre Methode?"
+    ],
+    dialogue: [
+      "Tauscht Lernmethoden.",
+      "Testet eine neue.",
+      "Feedbackrunde."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s60",
+    title: "Onlinekauf Rechte",
+    titleFr: "Droits achat en ligne",
+    monologue: [
+      "Probleme Retouren?",
+      "Welche Rechte?",
+      "Fallen erkennen?",
+      "Tipps?"
+    ],
+    dialogue: [
+      "Beschwerde-Rollenspiel.",
+      "Kunde vs Shop.",
+      "Faire Lösung."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s61",
+    title: "Wahlalter 16",
+    titleFr: "Vote à 16 ans",
+    monologue: [
+      "Reif genug?",
+      "Betroffen von Politik?",
+      "Politische Bildung?",
+      "Ihre Stimme?"
+    ],
+    dialogue: [
+      "Klassendebatte.",
+      "Pro und Contra.",
+      "Abstimmung."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s62",
+    title: "Urban Gardening",
+    titleFr: "Jardinage urbain",
+    monologue: [
+      "Gärten in der Stadt?",
+      "Mitmachen?",
+      "Nutzen sozial?",
+      "Hürden?"
+    ],
+    dialogue: [
+      "Plant Beet im Hof.",
+      "Aufgaben teilen.",
+      "Wassern und Ernte."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s63",
+    title: "Empfehlungsschreiben",
+    titleFr: "Lettre de recommandation",
+    monologue: [
+      "Wann bitten?",
+      "Was gehört rein?",
+      "Wie bedanken?",
+      "Online-Netzwerke?"
+    ],
+    dialogue: [
+      "Übt die Bitte höflich.",
+      "A Lehrkraft, B Schüler.",
+      "Frist klären."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s64",
+    title: "Homeschooling",
+    titleFr: "École à la maison",
+    monologue: [
+      "Vorteile?",
+      "Risiken?",
+      "Nur Krise oder Wahl?",
+      "Rolle der Schule?"
+    ],
+    dialogue: [
+      "Eltern-Lehrer Gespräch.",
+      "Sorgen und Chancen.",
+      "Hybridlösung."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s65",
+    title: "Achtsamkeit",
+    titleFr: "Pleine conscience",
+    monologue: [
+      "Hype oder Hilfe?",
+      "Praktiken?",
+      "Für Prüfungen?",
+      "Kritik?"
+    ],
+    dialogue: [
+      "Atemübung erklären.",
+      "Danach reflektieren.",
+      "Alltagsintegration."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s66",
+    title: "Hotel Service",
+    titleFr: "Service hôtel",
+    monologue: [
+      "Was ist guter Service?",
+      "Wie reklamieren?",
+      "Offline vs App?",
+      "Ihre Erwartung?"
+    ],
+    dialogue: [
+      "Reklamation Empfang.",
+      "Höflich aber klar.",
+      "Lösung verhandeln."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s67",
+    title: "Tempolimit",
+    titleFr: "Limitation vitesse",
+    monologue: [
+      "Autobahnlimit?",
+      "Freiheit vs Sicherheit?",
+      "Klimaargument?",
+      "Kompromiss 130?"
+    ],
+    dialogue: [
+      "Talkshow 2 Lager.",
+      "Fakten nennen.",
+      "Publikumsfrage."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s68",
+    title: "Ehrenamt finden",
+    titleFr: "Trouver bénévolat",
+    monologue: [
+      "Welche Themen?",
+      "Zeitbudget?",
+      "Hemmungen?",
+      "Nutzen Lebenslauf?"
+    ],
+    dialogue: [
+      "Matcht Personen zu Projekten.",
+      "Begründet Wahl.",
+      "Ersten Schritt planen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s69",
+    title: "IT Störung",
+    titleFr: "Panne IT",
+    monologue: [
+      "Ablauf bei Störungen?",
+      "Homeoffice Risiken?",
+      "Kommunikation Team?",
+      "Backup-Tipps?"
+    ],
+    dialogue: [
+      "Incident-Call simulieren.",
+      "Rollen Support Nutzer Chef.",
+      "Status updaten."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s70",
+    title: "Schuluniform",
+    titleFr: "Uniforme",
+    monologue: [
+      "Gleichheit oder Zwang?",
+      "Kosten?",
+      "Ausdruck Identität?",
+      "Dresscodes?"
+    ],
+    dialogue: [
+      "Schülerrat entscheidet.",
+      "Umfrage auswerten.",
+      "Vorschlag Direktor."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s71",
+    title: "Digital detox",
+    titleFr: "Détox digitale",
+    monologue: [
+      "Was fällt schwer?",
+      "Regeln realistisch?",
+      "Soziale Kosten?",
+      "Gewinne?"
+    ],
+    dialogue: [
+      "Definiert 48h-Detox.",
+      "Ausnahmen.",
+      "Check-in danach."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s72",
+    title: "Sprachcafé leiten",
+    titleFr: "Animer café langues",
+    monologue: [
+      "Wie motivieren?",
+      "Themen wählen?",
+      "Fehler korrigieren?",
+      "Inklusion Anfänger?"
+    ],
+    dialogue: [
+      "Moderiert Café 5 Minuten.",
+      "Fragen stellen.",
+      "Alle zu Wort."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s73",
+    title: "Haustiere Stadt",
+    titleFr: "Animaux ville",
+    monologue: [
+      "Regeln nötig?",
+      "Hunde vs Nachbarn?",
+      "Gesundheit Vorteile?",
+      "Ihre Haltung?"
+    ],
+    dialogue: [
+      "Nachbarschaftsversammlung.",
+      "Konflikt lösen.",
+      "3 Regeln."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s74",
+    title: "Lernplateau",
+    titleFr: "Plateau d’apprentissage",
+    monologue: [
+      "Kennzeichen?",
+      "Was tun?",
+      "Pause sinnvoll?",
+      "Hilfe holen?"
+    ],
+    dialogue: [
+      "Coaching-Gespräch.",
+      "Ziele neu setzen.",
+      "Wochenplan."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s75",
+    title: "Praktikum Feedback",
+    titleFr: "Feedback stage",
+    monologue: [
+      "Wie oft Feedback?",
+      "Kritik annehmen?",
+      "Zwischenstand mailen?",
+      "Zeugnisgespräch?"
+    ],
+    dialogue: [
+      "Zwischenfeedback üben.",
+      "Stärken und Ziele.",
+      "Nächste 2 Wochen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s76",
+    title: "Alkohol Events",
+    titleFr: "Alcool événements",
+    monologue: [
+      "Verbote in Stadien?",
+      "Jugendschutz?",
+      "Feierkultur?",
+      "Alternativen?"
+    ],
+    dialogue: [
+      "Eventregeln schreiben.",
+      "Sicherheit und Spaß.",
+      "Kontrolle klären."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s77",
+    title: "Land Mobilität",
+    titleFr: "Mobilité rurale",
+    monologue: [
+      "Ohne Auto leben?",
+      "Mitfahrbänke?",
+      "ÖPNV Takt?",
+      "Jugendliche Nachteile?"
+    ],
+    dialogue: [
+      "Plant On-Demand-Bus.",
+      "Zeiten und Preis.",
+      "Zielgruppen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s78",
+    title: "Kurs Feedback",
+    titleFr: "Feedback cours",
+    monologue: [
+      "Warum Feedback wichtig?",
+      "Wie konstruktiv?",
+      "Anonym oder offen?",
+      "Erfahrung?"
+    ],
+    dialogue: [
+      "Gibt Kursfeedback.",
+      "Positiv plus Wunsch.",
+      "Höflich bleiben."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s79",
+    title: "Politiker Social Media",
+    titleFr: "Politiques réseaux",
+    monologue: [
+      "Nähe oder Populismus?",
+      "Ausschluss Älterer?",
+      "Debattenkultur?",
+      "Regeln?"
+    ],
+    dialogue: [
+      "Debatte Pflichtkanal vs Vielfalt.",
+      "Argumente.",
+      "Fazit."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s80",
+    title: "Einsamkeit Stadt",
+    titleFr: "Solitude urbaine",
+    monologue: [
+      "Ursachen?",
+      "Was hilft?",
+      "Nachbarschaft?",
+      "Digitale Kontakte genug?"
+    ],
+    dialogue: [
+      "Plant niederschwelliges Treffen.",
+      "Ort Thema Einladung.",
+      "Inklusion."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s81",
+    title: "Meeting Verspätung",
+    titleFr: "Retard réunion",
+    monologue: [
+      "Wie entschuldigen?",
+      "Kultur Pünktlichkeit?",
+      "Online andere Regeln?",
+      "Tipps?"
+    ],
+    dialogue: [
+      "Entschuldigung plus Zusammenfassung.",
+      "Aufgaben klar.",
+      "Nächster Termin."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s82",
+    title: "Impfpflicht Berufe",
+    titleFr: "Obligation vaccinale",
+    monologue: [
+      "Schutz vs Freiheit?",
+      "Alternativen?",
+      "Vertrauen?",
+      "Ihre Position?"
+    ],
+    dialogue: [
+      "Ethik-Diskussion.",
+      "Beispiel Pflege.",
+      "Nuancierte Position."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s83",
+    title: "Kurzstrecke Flug",
+    titleFr: "Vol courte distance",
+    monologue: [
+      "Verbote Inlandflüge?",
+      "Bahnqualität?",
+      "Geschäftreisen?",
+      "Persönliche Wahl?"
+    ],
+    dialogue: [
+      "Firmenrichtlinie entwerfen.",
+      "Ausnahmen.",
+      "Kommunikation Team."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s84",
+    title: "Barrierefreiheit Event",
+    titleFr: "Accessibilité event",
+    monologue: [
+      "Was oft fehlt?",
+      "Kostenargument?",
+      "Nutzen für alle?",
+      "Ihre Idee?"
+    ],
+    dialogue: [
+      "Checkliste Event.",
+      "Prioritäten.",
+      "Verantwortlich wer."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s85",
+    title: "Kunstrasen Sport",
+    titleFr: "Gazon synthétique",
+    monologue: [
+      "Vorteile Nutzung?",
+      "Umweltkritik?",
+      "Naturrasen Alternative?",
+      "Gemeindeentscheid?"
+    ],
+    dialogue: [
+      "Gemeinderat Abstimmung.",
+      "Pro Contra.",
+      "Entscheidung begründen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s86",
+    title: "Fehler beim Sprechen",
+    titleFr: "Erreurs à l’oral",
+    monologue: [
+      "Angst vor Fehlern?",
+      "Wie korrigieren Freunde?",
+      "Fortschritt messen?",
+      "Mut-Strategien?"
+    ],
+    dialogue: [
+      "Fehlerfreundliche Übung.",
+      "Nur Inhalt zuerst.",
+      "Danach 2 Korrekturen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s87",
+    title: "Einladung absagen",
+    titleFr: "Refuser invitation",
+    monologue: [
+      "Höflich absagen?",
+      "Ehrlich oder ausweichen?",
+      "Beziehung pflegen?",
+      "Alternative anbieten?"
+    ],
+    dialogue: [
+      "Absage telefonisch üben.",
+      "Dank plus Grund.",
+      "Gegenvorschlag."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s88",
+    title: "Grundeinkommen",
+    titleFr: "Revenu de base",
+    monologue: [
+      "Pilotprojekte?",
+      "Motivation Arbeit?",
+      "Finanzierung?",
+      "Utopie oder Chance?"
+    ],
+    dialogue: [
+      "Talkrunde 3 Meinungen.",
+      "Fakten vs Gefühl.",
+      "Offene Fragen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s89",
+    title: "Stadtteilfest",
+    titleFr: "Fête de quartier",
+    monologue: [
+      "Was macht gutes Fest aus?",
+      "Inklusion?",
+      "Lärmkonflikt?",
+      "Ehrenamt organisieren?"
+    ],
+    dialogue: [
+      "Organteam Meeting.",
+      "Programm und Sicherheit.",
+      "Aufgabenliste."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s90",
+    title: "Lieferung ändern",
+    titleFr: "Changer livraison",
+    monologue: [
+      "Erfahrungen Onlinehandel?",
+      "Kundenrechte?",
+      "Umwelt Lieferungen?",
+      "Retouren vermeiden?"
+    ],
+    dialogue: [
+      "Kundenservice Gespräch.",
+      "Adresse ändern.",
+      "Bestätigung."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s91",
+    title: "Kinder Smartphone",
+    titleFr: "Enfants smartphone",
+    monologue: [
+      "Ab welchem Alter?",
+      "Begleitung?",
+      "Schule Regeln?",
+      "Kindheit vs heute?"
+    ],
+    dialogue: [
+      "Elternabend Diskussion.",
+      "Gemeinsame Regeln.",
+      "Ausnahmen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s92",
+    title: "Examenswoche",
+    titleFr: "Semaine d’examens",
+    monologue: [
+      "Wie planen?",
+      "Schlaf opfern?",
+      "Gruppe vs allein?",
+      "Belohnung danach?"
+    ],
+    dialogue: [
+      "Erstellt Wochenplan zu zweit.",
+      "Module verteilen.",
+      "Puffer für Stress."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s93",
+    title: "Nachbarschaftshilfe",
+    titleFr: "Entraide voisinage",
+    monologue: [
+      "Chats nützlich?",
+      "Privatsphäre?",
+      "Grenzen?",
+      "Offline Treffen?"
+    ],
+    dialogue: [
+      "Regeln Nachbarschaftschat.",
+      "Moderation.",
+      "Beispiele Hilfe."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s94",
+    title: "Gesundheit Apps",
+    titleFr: "Apps santé",
+    monologue: [
+      "Tracken Sie Daten?",
+      "Motivation oder Stress?",
+      "Datenschutz?",
+      "Arztersatz?"
+    ],
+    dialogue: [
+      "Pro Contra Wearables.",
+      "Gesunde Mitte.",
+      "2 Regeln Nutzung."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s95",
+    title: "Kultur ohne Geld",
+    titleFr: "Culture sans argent",
+    monologue: [
+      "Freie Angebote?",
+      "Sozialtarife?",
+      "Ihre Tipps?",
+      "Politik fördern?"
+    ],
+    dialogue: [
+      "Stadtführer gratis Kultur.",
+      "3 Orte.",
+      "Bekannt machen."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
+  {
+    id: "s96",
+    title: "Beruf Handwerk",
+    titleFr: "Métiers manuels",
+    monologue: [
+      "Imageproblem?",
+      "Chancen?",
+      "Studium vs Ausbildung?",
+      "Empfehlung?"
+    ],
+    dialogue: [
+      "Beratung Jugendlicher.",
+      "Vorurteile abbauen.",
+      "Konkrete Infos."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Termine par un compromis clair.",
+  },
+  {
+    id: "s97",
+    title: "Klima Alltag",
+    titleFr: "Climat quotidien",
+    monologue: [
+      "Was ändern Sie wirklich?",
+      "Schuldgefühle?",
+      "System vs Individuum?",
+      "Wirksamste Hebel?"
+    ],
+    dialogue: [
+      "Challenge 5 Änderungen.",
+      "Messbar machen.",
+      "Nach 2 Wochen checken."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Monologue structuré : intro → 2 arguments → exemple → conclusion.",
+  },
+  {
+    id: "s98",
+    title: "Freundschaft Distanz",
+    titleFr: "Amitié à distance",
+    monologue: [
+      "Wie halten?",
+      "Digitale Rituale?",
+      "Besuche?",
+      "Wann endet Freundschaft?"
+    ],
+    dialogue: [
+      "Plant Ritual Fernfreundschaft.",
+      "Kanal und Frequenz.",
+      "Erste Aktion."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Utilise des connecteurs B2 : allerdings, deshalb, einerseits…",
+  },
+  {
+    id: "s99",
+    title: "Medienkompetenz",
+    titleFr: "Éducation médias",
+    monologue: [
+      "Fake News erkennen?",
+      "Schule genug?",
+      "Algorithmen?",
+      "Ihre Strategie?"
+    ],
+    dialogue: [
+      "Faktencheck Übung.",
+      "Quelle prüfen.",
+      "Teilen oder nicht."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Reste concret : chiffres, exemples personnels.",
+  },
+  {
+    id: "s100",
+    title: "Zukunft Wohnen",
+    titleFr: "Futur logement",
+    monologue: [
+      "Tiny Houses?",
+      "Mehrgeneration?",
+      "Wohnen und Arbeiten?",
+      "Vision 2035?"
+    ],
+    dialogue: [
+      "Entwirft Wohnprojekt.",
+      "Zielgruppe.",
+      "3 Prinzipien."
+    ],
+    phrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Ein gutes Beispiel ist …", fr: "Un bon exemple est …" },
+      { de: "Da bin ich anderer Meinung", fr: "Je ne suis pas d’accord" },
+      { de: "Können wir uns darauf einigen, dass …?", fr: "Peut-on se mettre d’accord sur … ?" }
+    ],
+    tip: "Dialogue : écoute active + reformulation.",
+  },
 ];

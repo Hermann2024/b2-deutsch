@@ -552,4 +552,1285 @@ export const WRITING: WritingPrompt[] = [
     modelStart: "Die Altersgrenze für soziale Medien wird heiß diskutiert. Meine Meinung dazu …",
   },
 
+
+  {
+    id: "w37",
+    type: "Forum",
+    title: "Carsharing nutzen?",
+    titleFr: "Utiliser l’autopartage ?",
+    situation: "Diskutieren Sie Vor- und Nachteile von Carsharing. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Kosten",
+      "Verfügbarkeit",
+      "Umwelt",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Carsharing nutzen? » teilen …",
+  },
+  {
+    id: "w38",
+    type: "E-Mail",
+    title: "Beschwerde Lieferverzug",
+    titleFr: "Réclamation retard",
+    situation: "Eine Online-Bestellung kommt nicht an. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Bestellnummer",
+      "Frist",
+      "Lösung",
+      "Höflicher Ton"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Beschwerde Lieferverzug » wende ich mich an Sie …",
+  },
+  {
+    id: "w39",
+    type: "Stellungnahme",
+    title: "Schultage später starten",
+    titleFr: "École plus tard",
+    situation: "Sollten Schulen später beginnen? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Schlaf",
+      "Eltern und Job",
+      "ÖPNV",
+      "Kompromiss"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Schultage später starten » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w40",
+    type: "Forum",
+    title: "Reparieren statt neu",
+    titleFr: "Réparer plutôt que neuf",
+    situation: "Forumsbeitrag zur Reparaturkultur. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Geld",
+      "Umwelt",
+      "Hürden",
+      "Tipp"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Reparieren statt neu » teilen …",
+  },
+  {
+    id: "w41",
+    type: "E-Mail",
+    title: "Einladung Jobshadowing",
+    titleFr: "Invitation job shadowing",
+    situation: "Laden Sie eine Schülerin zum Jobshadowing ein. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Tag und Zeit",
+      "Ablauf",
+      "Mitbringen",
+      "Kontakt"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Einladung Jobshadowing » wende ich mich an Sie …",
+  },
+  {
+    id: "w42",
+    type: "Stellungnahme",
+    title: "Touristensteuer",
+    titleFr: "Taxe touristique",
+    situation: "Ist eine Touristensteuer fair? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Einnahmen",
+      "Belastung Gäste",
+      "Anwohner",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Touristensteuer » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w43",
+    type: "Forum",
+    title: "Lerngruppe online",
+    titleFr: "Groupe d’étude en ligne",
+    situation: "Vor- und Nachteile digitaler Lerngruppen. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Flexibilität",
+      "Disziplin",
+      "Technik",
+      "Empfehlung"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Lerngruppe online » teilen …",
+  },
+  {
+    id: "w44",
+    type: "E-Mail",
+    title: "Anfrage Wohnheim",
+    titleFr: "Demande résidence",
+    situation: "Anfrage nach freiem Wohnheimplatz. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Studiengang",
+      "Zeitraum",
+      "Budget",
+      "Unterlagen"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Anfrage Wohnheim » wende ich mich an Sie …",
+  },
+  {
+    id: "w45",
+    type: "Stellungnahme",
+    title: "Handy in Meetings",
+    titleFr: "Téléphone en réunion",
+    situation: "Handys in Meetings verbieten? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Konzentration",
+      "Notfälle",
+      "Kultur",
+      "Regel"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Handy in Meetings » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w46",
+    type: "Forum",
+    title: "Minimalismus Alltag",
+    titleFr: "Minimalisme quotidien",
+    situation: "Erfahrungen mit Weniger-Konsum. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Vorteile",
+      "Grenzen",
+      "Tipps",
+      "Frage"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Minimalismus Alltag » teilen …",
+  },
+  {
+    id: "w47",
+    type: "E-Mail",
+    title: "Dank nach Interview",
+    titleFr: "Remerciement entretien",
+    situation: "Dankesmail nach Vorstellungsgespräch. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Bezug Stelle",
+      "Stärke",
+      "Unterlagen",
+      "Höflichkeit"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Dank nach Interview » wende ich mich an Sie …",
+  },
+  {
+    id: "w48",
+    type: "Stellungnahme",
+    title: "Nachtzüge fördern",
+    titleFr: "Favoriser trains de nuit",
+    situation: "Sollten Staaten Nachtzüge fördern? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Klima",
+      "Komfort Preis",
+      "Investitionen",
+      "Meinung"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Nachtzüge fördern » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w49",
+    type: "Forum",
+    title: "Nebenjob und Studium",
+    titleFr: "Job et études",
+    situation: "Wie viel Nebenjob ist okay? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Geld",
+      "Zeit",
+      "Tipps",
+      "Grenze"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Nebenjob und Studium » teilen …",
+  },
+  {
+    id: "w50",
+    type: "E-Mail",
+    title: "Krankmeldung Kurs",
+    titleFr: "Absence maladie",
+    situation: "Informieren Sie den Kursleiter über Krankheit. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Fehltermin",
+      "Nacharbeit",
+      "Attest",
+      "Rückkehr"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Krankmeldung Kurs » wende ich mich an Sie …",
+  },
+  {
+    id: "w51",
+    type: "Stellungnahme",
+    title: "Werbung an Schulen",
+    titleFr: "Pub à l’école",
+    situation: "Dürfen Firmen an Schulen werben? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Geld Schule",
+      "Beeinflussung",
+      "Regeln",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Werbung an Schulen » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w52",
+    type: "Forum",
+    title: "Fahrradstadt",
+    titleFr: "Ville cyclable",
+    situation: "Was braucht eine gute Fahrradstadt? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Infrastruktur",
+      "Sicherheit",
+      "Kultur",
+      "Beispiel"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Fahrradstadt » teilen …",
+  },
+  {
+    id: "w53",
+    type: "E-Mail",
+    title: "Praktikum verlängern",
+    titleFr: "Prolongation stage",
+    situation: "Bitten Sie um Verlängerung des Praktikums. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Grund",
+      "Dauer",
+      "Nutzen",
+      "Dank"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Praktikum verlängern » wende ich mich an Sie …",
+  },
+  {
+    id: "w54",
+    type: "Stellungnahme",
+    title: "Fleischsteuer",
+    titleFr: "Taxe viande",
+    situation: "Wäre eine Fleischsteuer sinnvoll? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Umwelt",
+      "Gerechtigkeit",
+      "Alternativen",
+      "Position"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Fleischsteuer » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w55",
+    type: "Forum",
+    title: "Prüfungsangst Tipps",
+    titleFr: "Astuces stress examen",
+    situation: "Tipps gegen Prüfungsangst. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Vorbereitung",
+      "Rituale",
+      "Hilfe",
+      "Ermutigung"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Prüfungsangst Tipps » teilen …",
+  },
+  {
+    id: "w56",
+    type: "E-Mail",
+    title: "Nachbar Lärm",
+    titleFr: "Bruit voisin",
+    situation: "Schreiben Sie dem Nachbarn höflich wegen Lärm. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Problem",
+      "Zeit",
+      "Bitte",
+      "Gespräch"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Nachbar Lärm » wende ich mich an Sie …",
+  },
+  {
+    id: "w57",
+    type: "Stellungnahme",
+    title: "KI Hausaufgaben",
+    titleFr: "IA devoirs",
+    situation: "Dürfen Schüler KI nutzen? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Lernen",
+      "Betrug",
+      "Regeln",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « KI Hausaufgaben » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w58",
+    type: "Forum",
+    title: "Second-Hand Mode",
+    titleFr: "Mode seconde main",
+    situation: "Überzeugt Second Hand? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Preis",
+      "Qualität",
+      "Nachhaltigkeit",
+      "Erfahrung"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Second-Hand Mode » teilen …",
+  },
+  {
+    id: "w59",
+    type: "E-Mail",
+    title: "Referat absagen",
+    titleFr: "Annuler exposé",
+    situation: "Sie können Ihr Referat nicht halten. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Grund",
+      "Ersatztermin",
+      "Material",
+      "Entschuldigung"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Referat absagen » wende ich mich an Sie …",
+  },
+  {
+    id: "w60",
+    type: "Stellungnahme",
+    title: "Mindestlohn erhöhen",
+    titleFr: "Augmenter SMIC",
+    situation: "Sollte der Mindestlohn steigen? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Würde",
+      "Firmen",
+      "Inflation",
+      "Meinung"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Mindestlohn erhöhen » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w61",
+    type: "Forum",
+    title: "Podcasts Deutsch",
+    titleFr: "Podcasts allemand",
+    situation: "Podcasts für B2 empfehlen. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Formate",
+      "Methode",
+      "Fallen",
+      "Aufruf"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Podcasts Deutsch » teilen …",
+  },
+  {
+    id: "w62",
+    type: "E-Mail",
+    title: "Amtstermin verlegen",
+    titleFr: "Reporter RDV admin",
+    situation: "Bitten Sie um Verlegung eines Amtstermins. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Alter Termin",
+      "Neuer Wunsch",
+      "Grund",
+      "Unterlagen"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Amtstermin verlegen » wende ich mich an Sie …",
+  },
+  {
+    id: "w63",
+    type: "Stellungnahme",
+    title: "Plastik to go verbieten",
+    titleFr: "Interdiction plastique",
+    situation: "Einwegplastik to go verbieten? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Umwelt",
+      "Kosten",
+      "Alternativen",
+      "Position"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Plastik to go verbieten » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w64",
+    type: "Forum",
+    title: "WG Konflikte",
+    titleFr: "Conflits coloc",
+    situation: "WG-Konflikte fair lösen. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Gespräch",
+      "Regeln",
+      "Mediation",
+      "Humor"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « WG Konflikte » teilen …",
+  },
+  {
+    id: "w65",
+    type: "E-Mail",
+    title: "Sponsoring Verein",
+    titleFr: "Sponsoring club",
+    situation: "Bitten Sie um Sponsoring für den Verein. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Projekt",
+      "Gegenleistung",
+      "Summe",
+      "Dank"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Sponsoring Verein » wende ich mich an Sie …",
+  },
+  {
+    id: "w66",
+    type: "Stellungnahme",
+    title: "Kameras Innenstadt",
+    titleFr: "Caméras centre-ville",
+    situation: "Mehr Kameras in der Innenstadt? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Sicherheit",
+      "Privatsphäre",
+      "Wirksamkeit",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Kameras Innenstadt » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w67",
+    type: "Forum",
+    title: "Früh oder spät lernen",
+    titleFr: "Apprendre tôt ou tard",
+    situation: "Beste Tageszeit zum Lernen? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Früh",
+      "Spät",
+      "Kompromiss",
+      "Tipp"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Früh oder spät lernen » teilen …",
+  },
+  {
+    id: "w68",
+    type: "E-Mail",
+    title: "Rückgabe Onlinekauf",
+    titleFr: "Retour en ligne",
+    situation: "Fordern Sie Rückgabe oder Erstattung. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Artikel",
+      "Grund",
+      "Frist",
+      "Konto"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Rückgabe Onlinekauf » wende ich mich an Sie …",
+  },
+  {
+    id: "w69",
+    type: "Stellungnahme",
+    title: "Wahlalter 16",
+    titleFr: "Vote à 16 ans",
+    situation: "Wahlalter auf 16 senken? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Reife",
+      "Betroffenheit",
+      "Bildung",
+      "Meinung"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Wahlalter 16 » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w70",
+    type: "Forum",
+    title: "Mehr Stadtgrün",
+    titleFr: "Plus de verdure",
+    situation: "Ideen für mehr Grün in Ihrer Stadt. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Orte",
+      "Nutzen",
+      "Mitmachen",
+      "Politik"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Mehr Stadtgrün » teilen …",
+  },
+  {
+    id: "w71",
+    type: "E-Mail",
+    title: "Empfehlung bitten",
+    titleFr: "Demander recommandation",
+    situation: "Bitten Sie um ein Empfehlungsschreiben. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Zweck",
+      "Frist",
+      "Stärken",
+      "Dank"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Empfehlung bitten » wende ich mich an Sie …",
+  },
+  {
+    id: "w72",
+    type: "Stellungnahme",
+    title: "Homeschooling",
+    titleFr: "École à la maison",
+    situation: "Homeschooling nur in Krisen? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Freiheit",
+      "Ungleichheit",
+      "Qualität",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Homeschooling » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w73",
+    type: "Forum",
+    title: "Achtsamkeit Hype",
+    titleFr: "Hype mindfulness",
+    situation: "Hilft Achtsamkeit oder Marketing? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Nutzen",
+      "Kritik",
+      "Praxis",
+      "Frage"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Achtsamkeit Hype » teilen …",
+  },
+  {
+    id: "w74",
+    type: "E-Mail",
+    title: "Hotel Reklamation",
+    titleFr: "Réclamation hôtel",
+    situation: "Beschwerde über Zimmer oder Service. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Aufenthalt",
+      "Problem",
+      "Belege",
+      "Wunsch"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Hotel Reklamation » wende ich mich an Sie …",
+  },
+  {
+    id: "w75",
+    type: "Stellungnahme",
+    title: "Tempolimit Autobahn",
+    titleFr: "Limitation autoroute",
+    situation: "Generelles Tempolimit? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Sicherheit",
+      "Freiheit",
+      "Klima",
+      "Position"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Tempolimit Autobahn » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w76",
+    type: "Forum",
+    title: "Ehrenamt starten",
+    titleFr: "Début bénévolat",
+    situation: "Passendes Ehrenamt finden. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Interessen",
+      "Zeit",
+      "Hürden",
+      "Aufruf"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Ehrenamt starten » teilen …",
+  },
+  {
+    id: "w77",
+    type: "E-Mail",
+    title: "IT Störung melden",
+    titleFr: "Signaler panne IT",
+    situation: "Melden Sie eine IT-Störung intern. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Was",
+      "Seit wann",
+      "Auswirkung",
+      "Erreichbarkeit"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « IT Störung melden » wende ich mich an Sie …",
+  },
+  {
+    id: "w78",
+    type: "Stellungnahme",
+    title: "Schuluniform",
+    titleFr: "Uniforme scolaire",
+    situation: "Schuluniformen einführen? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Gleichheit",
+      "Kosten",
+      "Identität",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Schuluniform » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w79",
+    type: "Forum",
+    title: "Digital detox",
+    titleFr: "Détox digitale",
+    situation: "Digital Detox ausprobiert? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Regeln",
+      "Wirkung",
+      "Rückfall",
+      "Tipp"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Digital detox » teilen …",
+  },
+  {
+    id: "w80",
+    type: "E-Mail",
+    title: "Sprachcafé Einladung",
+    titleFr: "Invitation café langues",
+    situation: "Laden Sie Freunde zum Sprachcafé ein. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Ort Zeit",
+      "Ablauf",
+      "Sprachen",
+      "RSVP"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Sprachcafé Einladung » wende ich mich an Sie …",
+  },
+  {
+    id: "w81",
+    type: "Stellungnahme",
+    title: "Hunde in der Stadt",
+    titleFr: "Chiens en ville",
+    situation: "Strengere Hunderegeln? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Sauberkeit",
+      "Freiheit",
+      "Kompromiss",
+      "Meinung"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Hunde in der Stadt » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w82",
+    type: "Forum",
+    title: "Lernplateau B2",
+    titleFr: "Plateau B2",
+    situation: "Was tun bei Lernplateau? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Ursachen",
+      "Methoden",
+      "Pause",
+      "Ermutigung"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Lernplateau B2 » teilen …",
+  },
+  {
+    id: "w83",
+    type: "E-Mail",
+    title: "Praktikum Zwischenstand",
+    titleFr: "Point stage",
+    situation: "Zwischenbericht an den Betreuer. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Aufgaben",
+      "Gelerntes",
+      "Fragen",
+      "Nächste Schritte"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Praktikum Zwischenstand » wende ich mich an Sie …",
+  },
+  {
+    id: "w84",
+    type: "Stellungnahme",
+    title: "Alkohol in Stadien",
+    titleFr: "Alcool stades",
+    situation: "Alkoholverkauf in Stadien verbieten? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Sicherheit",
+      "Kultur",
+      "Einnahmen",
+      "Position"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Alkohol in Stadien » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w85",
+    type: "Forum",
+    title: "Mitfahrbank Land",
+    titleFr: "Banc covoiturage",
+    situation: "Mitfahrbänke auf dem Land? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Mobilität",
+      "Sicherheit",
+      "Erfahrung",
+      "Idee"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Mitfahrbank Land » teilen …",
+  },
+  {
+    id: "w86",
+    type: "E-Mail",
+    title: "Kurs Feedback positiv",
+    titleFr: "Feedback positif",
+    situation: "Positives Feedback an die Kursleitung. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Was half",
+      "Atmosphäre",
+      "Wunsch",
+      "Dank"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Kurs Feedback positiv » wende ich mich an Sie …",
+  },
+  {
+    id: "w87",
+    type: "Stellungnahme",
+    title: "Politiker nur Social Media",
+    titleFr: "Politiques réseaux seuls",
+    situation: "Nur noch Social Media für Politik? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Nähe",
+      "Fake News",
+      "Ausschluss",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Politiker nur Social Media » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w88",
+    type: "Forum",
+    title: "Kochabend Einsamkeit",
+    titleFr: "Soirée cuisine",
+    situation: "Kochabende gegen Einsamkeit. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Nutzen",
+      "Organisation",
+      "Kosten",
+      "Mitmachen"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Kochabend Einsamkeit » teilen …",
+  },
+  {
+    id: "w89",
+    type: "E-Mail",
+    title: "Meeting Verspätung",
+    titleFr: "Excuse retard",
+    situation: "Entschuldigung für Verspätung plus Zusammenfassung. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Grund",
+      "Kernpunkte",
+      "Aufgaben",
+      "Nächstes Treffen"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Meeting Verspätung » wende ich mich an Sie …",
+  },
+  {
+    id: "w90",
+    type: "Stellungnahme",
+    title: "Impfpflicht Pflege",
+    titleFr: "Vaccination soins",
+    situation: "Pflichtimpfung in Pflegeberufen? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Schutz",
+      "Freiheit",
+      "Alternativen",
+      "Meinung"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Impfpflicht Pflege » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w91",
+    type: "Forum",
+    title: "Bahn statt Flug",
+    titleFr: "Train plutôt qu’avion",
+    situation: "Inland lieber Bahn? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Zeit",
+      "Preis",
+      "Klima",
+      "Tipp"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Bahn statt Flug » teilen …",
+  },
+  {
+    id: "w92",
+    type: "E-Mail",
+    title: "Barrierefreiheit Kurs",
+    titleFr: "Accessibilité cours",
+    situation: "Fragen Sie nach barrierefreiem Zugang. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Bedarf",
+      "Technik",
+      "Frist",
+      "Dank"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Barrierefreiheit Kurs » wende ich mich an Sie …",
+  },
+  {
+    id: "w93",
+    type: "Stellungnahme",
+    title: "Kunstrasen",
+    titleFr: "Gazon synthétique",
+    situation: "Kunstrasen trotz Kritik? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Nutzung",
+      "Mikroplastik",
+      "Alternativen",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Kunstrasen » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w94",
+    type: "Forum",
+    title: "Fehlerkultur Sprache",
+    titleFr: "Culture de l’erreur",
+    situation: "Warum Fehler beim Lernen helfen. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Beispiele",
+      "Angst",
+      "Strategien",
+      "Aufruf"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Fehlerkultur Sprache » teilen …",
+  },
+  {
+    id: "w95",
+    type: "E-Mail",
+    title: "Einladung absagen",
+    titleFr: "Refuser invitation",
+    situation: "Sagen Sie eine Einladung höflich ab. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Dank",
+      "Grund",
+      "Alternative",
+      "Grüße"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Einladung absagen » wende ich mich an Sie …",
+  },
+  {
+    id: "w96",
+    type: "Stellungnahme",
+    title: "Grundeinkommen Test",
+    titleFr: "Revenu de base",
+    situation: "Pilotprojekte ausweiten? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Würde",
+      "Kosten",
+      "Motivation",
+      "Position"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Grundeinkommen Test » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w97",
+    type: "Forum",
+    title: "Stadtteilfest planen",
+    titleFr: "Fête de quartier",
+    situation: "Tipps für inklusives Fest. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Programm",
+      "Budget",
+      "Sicherheit",
+      "Hilfe"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « Stadtteilfest planen » teilen …",
+  },
+  {
+    id: "w98",
+    type: "E-Mail",
+    title: "Lieferadresse ändern",
+    titleFr: "Changer adresse",
+    situation: "Ändern Sie die Lieferadresse. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Bestellnummer",
+      "Neue Adresse",
+      "Frist",
+      "Bestätigung"
+    ],
+    usefulPhrases: [
+      { de: "hiermit möchte ich …", fr: "par la présente je souhaite …" },
+      { de: "Ich bitte Sie um …", fr: "Je vous prie de …" },
+      { de: "Für eine rasche Rückmeldung bin ich dankbar", fr: "Je vous serais reconnaissant d’une réponse rapide" },
+      { de: "Mit freundlichen Grüßen", fr: "Cordialement" }
+    ],
+    modelStart: "Sehr geehrte Damen und Herren,\nbezüglich « Lieferadresse ändern » wende ich mich an Sie …",
+  },
+  {
+    id: "w99",
+    type: "Stellungnahme",
+    title: "Smartphone ab 12",
+    titleFr: "Smartphone dès 12",
+    situation: "Smartphones erst ab 12? Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Schutz",
+      "Realität",
+      "Medienkompetenz",
+      "Fazit"
+    ],
+    usefulPhrases: [
+      { de: "Es lässt sich nicht bestreiten, dass …", fr: "On ne peut nier que …" },
+      { de: "Allerdings sollte man bedenken …", fr: "Toutefois il faut considérer …" },
+      { de: "Im Vergleich dazu …", fr: "En comparaison …" },
+      { de: "Ich komme zu dem Schluss, dass …", fr: "J’en conclus que …" }
+    ],
+    modelStart: "Das Thema « Smartphone ab 12 » wird kontrovers diskutiert. Im Folgenden wäge ich ab …",
+  },
+  {
+    id: "w100",
+    type: "Forum",
+    title: "PrüfungsWoche Plan",
+    titleFr: "Planning examens",
+    situation: "Ihren Wochenplan vor der Prüfung teilen. Schreiben Sie ca. 150–180 Wörter.",
+    points: [
+      "Module",
+      "Pausen",
+      "Fallen",
+      "Feedback"
+    ],
+    usefulPhrases: [
+      { de: "Meiner Meinung nach …", fr: "À mon avis …" },
+      { de: "Einerseits … andererseits …", fr: "D’un côté … de l’autre …" },
+      { de: "Zusammenfassend …", fr: "En résumé …" },
+      { de: "Ein konkreter Vorschlag wäre …", fr: "Une proposition concrète serait …" }
+    ],
+    modelStart: "Hallo zusammen,\nich möchte kurz meine Sicht zu « PrüfungsWoche Plan » teilen …",
+  },
 ];
